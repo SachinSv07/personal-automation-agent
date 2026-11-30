@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Calculator</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:Arial,sans-serif;background:#f0f2f5;display:flex;align-items:center;justify-content:center;height:100vh;}
+  .calculator{background:#fff;border-radius:10px;box-shadow:0 4px 15px rgba(0,0,0,0.2);width:320px;max-width:90%;overflow:hidden;animation:fadeIn 0.5s ease-out;}
+  @keyframes fadeIn{from{opacity:0;} to{opacity:1;}}
+  .display{background:#222;color:#fff;font-size:2em;text-align:right;padding:20px;transition:box-shadow 0.3s;}
+  .display.result{box-shadow:0 0 15px #00aaff;}
+  .buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#999;}
+  button{background:#fff;color:#333;font-size:1.4em;border:none;cursor:pointer;transition:background 0.2s, transform 0.1s;outline:none;padding:20px;}
+  button:hover{background:#e0e0e0;}
+  button.operator{background:#ff9500;color:#fff;}
+  button.operator:hover{background:#ff7f00;}
+  button.equal{background:#00aaff;color:#fff;grid-column:span 2;}
+  button.equal:hover{background:#0099cc;}
+  button.clear{background:#ff3b30;color:#fff;grid-column:span 2;}
+  button.clear:hover{background:#e32e27;}
+  button:active{transform:scale(0.95);} 
+</style>
+</head>
+<body>
+<div class="calculator">
+  <div class="display" id="display"></div>
+  <div class="buttons">
+    <button data-value="7">7</button>
+    <button data-value="8">8</button>
+    <button data-value="9">9</button>
+    <button data-value="/" class="operator">/</button>
+    <button data-value="4">4</button>
+    <button data-value="5">5</button>
+    <button data-value="6">6</button>
+    <button data-value="*" class="operator">*</button>
+    <button data-value="1">1</button>
+    <button data-value="2">2</button>
+    <button data-value="3">3</button>
+    <button data-value="-" class="operator">-</button>
+    <button data-value="0">0</button>
+    <button data-value="." class="operator">.</button>
+    <button id="equals" data-value="=" class="equal">=</button>
+    <button data-value="+" class="operator">+</button>
+    <button id="clear" class="clear">C</button>
+  </div>
+</div>
+<script>
+const displayEl=document.getElementById('display');
+let current='';let operator=null;let operand1=null;
+function update(){displayEl.textContent=current||'0';}
+function compute(){
+  const op2=parseFloat(current);
+  if(isNaN(operand1)||isNaN(op2)) return;
+  let res;
+  if(operator==='+'){res=operand1+op2;}
+  else if(operator==='-'){res=operand1-op2;}
+  else if(operator==='*'){res=operand1*op2;}
+  else if(operator==='/'){res=operand1/op2;}
+  else return;
+  current=res.toString();
+  operand1=null;
+  operator=null;
+  update();
+  displayEl.classList.add('result');
+  setTimeout(()=>displayEl.classList.remove('result'),1000);
+}
+function op(val){
+  if(operand1===null){
+    operand1=parseFloat(current)||0;
+    operator=val;
+    current='';
+  }else{
+    compute();
+    operator=val;
+  }
+}
+function playBeep(){
+  const ctx=new (window.AudioContext||window.webkitAudioContext)();
+  const oscillator=ctx.createOscillator();
+  oscillator.type='sine';
+  oscillator.frequency.setValueAtTime(300,ctx.currentTime);
+  oscillator.connect(ctx.destination);
+  oscillator.start();
+  oscillator.stop(ctx.currentTime+0.1);
+}
+function clickHandler(e){
+  const val=e.target.getAttribute('data-value');
+  if(!val)return;
+  playBeep();
+  if(['+','-','*','/'].includes(val)){
+    op(val);
+  }else if(val==='='){
+    compute();
+  }else{
+    current+=val;
+    update();
+  }
+}
+document.querySelectorAll('.buttons button').forEach(btn=>btn.addEventListener('click',clickHandler));
+document.getElementById('clear').addEventListener('click',()=>{current='';operand1=null;operator=null;update();});
+</script>
+</body>
+</html>
