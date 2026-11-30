@@ -2,6 +2,18 @@
 from pathlib import Path
 from datetime import datetime
 
+from calendar_tools import (
+    calendar_list_calendars,
+    calendar_list_events,
+    calendar_search_events,
+    calendar_get_event,
+    calendar_create_event,
+    calendar_update_event,
+    calendar_delete_event,
+    calendar_suggest_time,
+    calendar_respond_to_event,
+)
+
 from database import (
     save_note,
     fetch_notes,
@@ -899,6 +911,213 @@ TOOL_REGISTRY = {
                         }
                     },
                     "required": ["path", "content"]
+                }
+            }
+        }
+    },
+
+    # --------------------------------
+    # GOOGLE CALENDAR TOOLS
+    # --------------------------------
+
+    "calendar_list_calendars": {
+        "function": calendar_list_calendars,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": "calendar_list_calendars",
+                "description": "List the user's available Google Calendars.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {},
+                    "required": []
+                }
+            }
+        }
+    },
+
+    "calendar_list_events": {
+        "function": calendar_list_events,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": "calendar_list_events",
+                "description": "List calendar events. Use startTime and endTime when the user specifies a date range.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "calendarId": {"type": "string"},
+                        "startTime": {"type": "string"},
+                        "endTime": {"type": "string"},
+                        "pageSize": {"type": "integer"},
+                        "timeZone": {"type": "string"}
+                    },
+                    "required": []
+                }
+            }
+        }
+    },
+
+    "calendar_search_events": {
+        "function": calendar_search_events,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": "calendar_search_events",
+                "description": "Search calendar events by keywords or event details.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "query": {"type": "string"},
+                        "pageSize": {"type": "integer"}
+                    },
+                    "required": ["query"]
+                }
+            }
+        }
+    },
+
+    "calendar_get_event": {
+        "function": calendar_get_event,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": "calendar_get_event",
+                "description": "Retrieve the details of a specific calendar event using its event ID.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "eventId": {"type": "string"},
+                        "calendarId": {"type": "string"}
+                    },
+                    "required": ["eventId"]
+                }
+            }
+        }
+    },
+
+    "calendar_create_event": {
+        "function": calendar_create_event,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": "calendar_create_event",
+                "description": "Create a Google Calendar event. Only create events when the user requests it. Never invent missing dates or times; ask the user first.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "summary": {"type": "string"},
+                        "startTime": {"type": "string"},
+                        "endTime": {"type": "string"},
+                        "description": {"type": "string"},
+                        "location": {"type": "string"},
+                        "calendarId": {"type": "string"},
+                        "timeZone": {"type": "string"},
+                        "attendeeEmails": {
+                            "type": "array",
+                            "items": {"type": "string"}
+                        },
+                        "addGoogleMeetUrl": {"type": "boolean"},
+                        "allDay": {"type": "boolean"}
+                    },
+                    "required": ["summary", "startTime", "endTime"]
+                }
+            }
+        }
+    },
+
+    "calendar_update_event": {
+        "function": calendar_update_event,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": "calendar_update_event",
+                "description": "Update an existing calendar event. Only make changes explicitly requested by the user.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "eventId": {"type": "string"},
+                        "summary": {"type": "string"},
+                        "startTime": {"type": "string"},
+                        "endTime": {"type": "string"},
+                        "description": {"type": "string"},
+                        "location": {"type": "string"},
+                        "calendarId": {"type": "string"},
+                        "timeZone": {"type": "string"}
+                    },
+                    "required": ["eventId"]
+                }
+            }
+        }
+    },
+
+    "calendar_delete_event": {
+        "function": calendar_delete_event,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": "calendar_delete_event",
+                "description": "Delete a specific Google Calendar event. Only do this when the user explicitly asks to delete or cancel that event. Identify the correct event first.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "eventId": {"type": "string"},
+                        "calendarId": {"type": "string"}
+                    },
+                    "required": ["eventId"]
+                }
+            }
+        }
+    },
+
+    "calendar_suggest_time": {
+        "function": calendar_suggest_time,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": "calendar_suggest_time",
+                "description": "Suggest meeting times based on attendee availability within a specified date and time range.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "attendeeEmails": {
+                            "type": "array",
+                            "items": {"type": "string"}
+                        },
+                        "startTime": {"type": "string"},
+                        "endTime": {"type": "string"},
+                        "durationMinutes": {"type": "integer"},
+                        "timeZone": {"type": "string"}
+                    },
+                    "required": [
+                        "attendeeEmails",
+                        "startTime",
+                        "endTime"
+                    ]
+                }
+            }
+        }
+    },
+
+    "calendar_respond_to_event": {
+        "function": calendar_respond_to_event,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": "calendar_respond_to_event",
+                "description": "Accept, decline or tentatively accept a calendar invitation when explicitly requested by the user.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "eventId": {"type": "string"},
+                        "responseStatus": {
+                            "type": "string",
+                            "enum": ["accepted", "declined", "tentative"]
+                        },
+                        "calendarId": {"type": "string"},
+                        "responseComment": {"type": "string"}
+                    },
+                    "required": ["eventId", "responseStatus"]
                 }
             }
         }
