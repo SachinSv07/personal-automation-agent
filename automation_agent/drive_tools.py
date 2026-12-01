@@ -1,8 +1,5 @@
 import asyncio
 import contextvars
-import threading
-import time
-import uuid
 
 import httpx2
 from dotenv import load_dotenv
@@ -12,6 +9,7 @@ from mcp import Client
 from mcp.client.streamable_http import streamable_http_client
 from mcp.types import ElicitResult, Implementation
 from .paths import PROJECT_ROOT
+from .mcp_approvals import McpApprovalRequired, get_mcp_approval_handler
 
 
 load_dotenv(PROJECT_ROOT / ".env")
@@ -21,156 +19,10 @@ TOKEN_FILE = PROJECT_ROOT / "drive_token.json"
 DRIVE_SCOPE = "https://www.googleapis.com/auth/drive"
 PROTOCOL_VERSION = "2026-07-28"
 
-_approval_handler = contextvars.ContextVar("drive_approval_handler", default=None)
 _active_drive_tool = contextvars.ContextVar(
     "active_drive_tool",
     default="Google Drive action"
 )
-_pending_approvals = {}
-_pending_approvals_lock = threading.Lock()
-
-
-class PendingDriveApproval:
-    def __init__(self, approval_id, conversation_id, display):
-        self.approval_id = approval_id
-        self.conversation_id = conversation_id
-        self.display = display
-        self.event = threading.Event()
-        self.input_responses = None
-
-
-def set_drive_approval_handler(handler):
-    return _approval_handler.set(handler)
-
-
-def reset_drive_approval_handler(token):
-    _approval_handler.reset(token)
-
-
-def _build_approval_display(tool_name, input_requests):
-    for request_key, request in input_requests.items():
-        if not isinstance(request, dict) or request.get("method") != "elicitation/create":
-            continue
-
-        params = request.get("params", {})
-        if params.get("mode") != "form":
-            continue
-
-        properties = params.get("requestedSchema", {}).get("properties", {})
-        if len(properties) != 1:
-            continue
-
-        field_name, field_schema = next(iter(properties.items()))
-        enum_values = field_schema.get("enum", [])
-        enum_names = field_schema.get("enumNames", [])
-        if not enum_values:
-            continue
-
-        return {
-            "server": "Google Drive",
-            "tool": tool_name,
-            "message": params.get(
-                "message",
-                "Google Drive requests approval for this action."
-            ),
-            "question": field_schema.get(
-                "title",
-                "Allow this Google Drive action?"
-            ),
-            "requestKey": request_key,
-            "fieldName": field_name,
-            "options": [
-                {
-                    "value": value,
-                    "label": enum_names[index] if index < len(enum_names) else value,
-                    "isDeny": str(value).startswith("DENY")
-                }
-                for index, value in enumerate(enum_values)
-            ]
-        }
-
-    return None
-
-
-def request_drive_approval(
-    tool_name,
-    input_requests,
-    request_state,
-    conversation_id,
-    on_progress,
-    cancel_event=None,
-    timeout_seconds=300
-):
-    display = _build_approval_display(tool_name, input_requests)
-    if display is None or conversation_id is None or on_progress is None:
-        return None
-
-    approval_id = uuid.uuid4().hex
-    pending = PendingDriveApproval(approval_id, conversation_id, display)
-
-    with _pending_approvals_lock:
-        _pending_approvals[approval_id] = pending
-
-    on_progress({
-        "type": "drive_approval_required",
-        "title": "Google Drive approval required",
-        "detail": display["question"],
-        "approval": {"id": approval_id, **display}
-    })
-
-    deadline = time.monotonic() + timeout_seconds
-    while time.monotonic() < deadline:
-        if pending.event.wait(0.25):
-            break
-        if cancel_event is not None and cancel_event.is_set():
-            break
-
-    with _pending_approvals_lock:
-        _pending_approvals.pop(approval_id, None)
-
-    if pending.input_responses is not None:
-        return pending.input_responses
-
-    return {
-        display["requestKey"]: {"action": "cancel"}
-    }
-
-
-def resolve_drive_approval(conversation_id, approval_id, option_value):
-    with _pending_approvals_lock:
-        pending = _pending_approvals.get(approval_id)
-        if pending is None or pending.conversation_id != conversation_id:
-            return False
-
-        option = next(
-            (
-                item for item in pending.display["options"]
-                if item["value"] == option_value
-            ),
-            None
-        )
-        if option is None:
-            return False
-
-        pending.input_responses = {
-            pending.display["requestKey"]: {
-                "action": "accept",
-                "content": {
-                    pending.display["fieldName"]: option_value
-                }
-            }
-        }
-        pending.event.set()
-        return True
-
-
-def get_pending_drive_approvals(conversation_id):
-    with _pending_approvals_lock:
-        return [
-            {"id": pending.approval_id, **pending.display}
-            for pending in _pending_approvals.values()
-            if pending.conversation_id == conversation_id
-        ]
 
 
 def get_drive_credentials():
@@ -211,7 +63,7 @@ async def _drive_elicitation_callback(context, params):
             "params": params.model_dump(by_alias=True, exclude_none=True)
         }
     }
-    handler = _approval_handler.get()
+    handler = get_mcp_approval_handler()
     if handler is None:
         return ElicitResult(action="cancel")
 
@@ -277,6 +129,18 @@ async def _call_drive_tool(tool_name, arguments):
             ]
 
 
+def _format_mcp_error(error):
+    nested_errors = getattr(error, "exceptions", None)
+    if nested_errors:
+        details = "; ".join(
+            _format_mcp_error(nested_error)
+            for nested_error in nested_errors
+        )
+        return f"{type(error).__name__}: {details}"
+
+    return f"{type(error).__name__}: {error}"
+
+
 def call_drive_tool(tool_name, arguments):
     tool_token = _active_drive_tool.set(tool_name)
     try:
@@ -285,11 +149,13 @@ def call_drive_tool(tool_name, arguments):
             "tool": tool_name,
             "result": asyncio.run(_call_drive_tool(tool_name, arguments))
         }
+    except McpApprovalRequired:
+        raise
     except Exception as error:
         return {
             "success": False,
             "tool": tool_name,
-            "error": str(error)
+            "error": _format_mcp_error(error)
         }
     finally:
         _active_drive_tool.reset(tool_token)

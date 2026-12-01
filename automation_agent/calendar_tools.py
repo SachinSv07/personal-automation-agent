@@ -11,6 +11,7 @@ from mcp.types import ElicitRequestParams, ElicitResult
 from mcp.client import ClientRequestContext
 from mcp.client.streamable_http import streamable_http_client
 from .paths import PROJECT_ROOT
+from .mcp_approvals import McpApprovalRequired, get_mcp_approval_handler
 
 
 SERVER_URL = "https://calendarmcp.googleapis.com/mcp/v1"
@@ -23,68 +24,32 @@ async def handle_elicitation(
     context: ClientRequestContext,
     params: ElicitRequestParams
 ) -> ElicitResult:
-
-    print("\n========== CALENDAR CONFIRMATION ==========")
-    print("Google Calendar requests your approval.")
-    print(f"Action: {params.message}")
-
     if params.mode != "form":
-        print("Unsupported confirmation mode.")
-        return ElicitResult(action="decline")
+        return ElicitResult(action="cancel")
 
-    schema = params.requested_schema
-    properties = schema.get("properties", {})
-    content = {}
+    handler = get_mcp_approval_handler()
+    if handler is None:
+        return ElicitResult(action="cancel")
 
-    for name, definition in properties.items():
+    input_requests = {
+        "calendar_approval": {
+            "method": "elicitation/create",
+            "params": params.model_dump(by_alias=True, exclude_none=True)
+        }
+    }
+    input_responses = await asyncio.to_thread(
+        handler,
+        "Google Calendar",
+        input_requests,
+        None,
+        {}
+    )
+    response = input_responses.get("calendar_approval", {})
+    action = response.get("action", "cancel")
+    if action not in {"accept", "decline", "cancel"}:
+        action = "cancel"
 
-        field_type = definition.get("type")
-
-        if "enum" in definition:
-            choices = definition["enum"]
-
-            print("\nAvailable choices:")
-            for index, choice in enumerate(choices, start=1):
-                label = definition.get("enumNames", [])
-                display = label[index - 1] if index <= len(label) else choice
-                print(f"{index}. {display}")
-
-            answer = await asyncio.to_thread(
-                input,
-                "Choose an option (1 to allow, 2 to deny): "
-            )
-
-            if answer.strip() == "1" and "ALLOW_ONCE" in choices:
-                content[name] = "ALLOW_ONCE"
-            else:
-                print("Action declined.")
-                return ElicitResult(action="decline")
-
-        elif field_type == "boolean":
-            answer = await asyncio.to_thread(
-                input,
-                "Approve this action? Type YES or NO: "
-            )
-
-            if answer.strip().upper() != "YES":
-                return ElicitResult(action="decline")
-
-            content[name] = True
-
-        elif field_type == "string":
-            content[name] = await asyncio.to_thread(
-                input,
-                f"Enter {name}: "
-            )
-
-        else:
-            print(f"Unsupported confirmation field: {name}")
-            return ElicitResult(action="decline")
-
-    print("Confirmation accepted.")
-    print("===========================================\n")
-
-    return ElicitResult(action="accept", content=content)
+    return ElicitResult(action=action, content=response.get("content"))
 
 
 async def _call_mcp_tool(tool_name, arguments=None):
@@ -151,6 +116,8 @@ def call_calendar_tool(tool_name, arguments=None):
             _call_mcp_tool(tool_name, arguments)
         )
 
+    except McpApprovalRequired:
+        raise
     except Exception as error:
         print("\n========== CALENDAR MCP ERROR ==========")
         print(f"Tool: {tool_name}")

@@ -3,6 +3,7 @@ venv/
 __pycache__/
 *.pyc
 agent.db
+agent_graph_checkpoints.sqlite*
 node_modules/
 dist/
 calendar_token.json

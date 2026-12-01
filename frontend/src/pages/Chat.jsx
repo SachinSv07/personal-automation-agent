@@ -13,6 +13,8 @@ import {
   Square,
   Moon,
   Sun,
+  Volume2,
+  VolumeX,
   ArrowUp
 } from 'lucide-react'
 
@@ -20,8 +22,28 @@ import {
   getConversation,
   streamConversationMessage,
   stopConversation,
-  respondToDriveApproval
+  respondToMcpApproval
 } from '../services/api.js'
+import { playKeySound, playStreamTick } from '../utils/typingSound.js'
+
+const NON_TYPING_KEYS = new Set([
+  'Shift',
+  'Control',
+  'Alt',
+  'Meta',
+  'CapsLock',
+  'Escape',
+  'Tab',
+  'ArrowUp',
+  'ArrowDown',
+  'ArrowLeft',
+  'ArrowRight',
+  'Home',
+  'End',
+  'PageUp',
+  'PageDown',
+  'Insert'
+])
 
 const SUGGESTIONS = [
   'Read my saved notes.',
@@ -202,6 +224,8 @@ export default function Chat({
   conversationId,
   theme,
   onToggleTheme,
+  soundEnabled,
+  onToggleSound,
   onRefreshTasks,
   onRefreshConversations
 }) {
@@ -214,12 +238,18 @@ export default function Chat({
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
   const [waitingForInput, setWaitingForInput] = useState(false)
-  const [driveApproval, setDriveApproval] = useState(null)
+  const [mcpApproval, setMcpApproval] = useState(null)
+  const [approvalValues, setApprovalValues] = useState({})
   const [approvalSubmitting, setApprovalSubmitting] = useState(false)
 
   const bottomRef = useRef(null)
   const textareaRef = useRef(null)
   const pollingRef = useRef(false)
+  const soundEnabledRef = useRef(soundEnabled)
+
+  useEffect(() => {
+    soundEnabledRef.current = soundEnabled
+  }, [soundEnabled])
 
   // --------------------------------------------------
   // LOAD CONVERSATION AND SAVED ACTIVITY
@@ -236,7 +266,10 @@ export default function Chat({
         data.conversation?.status
 
       setWaitingForInput(status === 'waiting_for_user')
-      setDriveApproval(data.pendingApprovals?.[0] || null)
+      const pendingApproval = data.pendingApprovals?.[0] || null
+      setMcpApproval((current) => (
+        current?.id === pendingApproval?.id ? current : pendingApproval
+      ))
 
       const persistedActivities = getPersistedActivities(data)
 
@@ -277,11 +310,27 @@ export default function Chat({
     setBusy(false)
     setStopping(false)
     setWaitingForInput(false)
-    setDriveApproval(null)
+    setMcpApproval(null)
+    setApprovalValues({})
     setApprovalSubmitting(false)
 
     loadConversation()
   }, [loadConversation])
+
+  useEffect(() => {
+    if (!mcpApproval) {
+      setApprovalValues({})
+      return
+    }
+
+    const properties = mcpApproval.schema?.properties || {}
+    setApprovalValues(Object.fromEntries(
+      Object.entries(properties).map(([name, field]) => [
+        name,
+        field.default ?? (field.type === 'boolean' ? false : '')
+      ])
+    ))
+  }, [mcpApproval])
 
   // --------------------------------------------------
   // POLL ACTIVE TASK AFTER REFRESH
@@ -324,12 +373,15 @@ export default function Chat({
     if (event.type === 'assistant_delta') {
       if (typeof event.content === 'string') {
         setStreamingResponse((previous) => previous + event.content)
+        if (event.content && soundEnabledRef.current) {
+          playStreamTick()
+        }
       }
       return
     }
 
-    if (event.type === 'drive_approval_required') {
-      setDriveApproval(event.approval)
+    if (event.type === 'mcp_approval_required') {
+      setMcpApproval(event.approval)
       return
     }
 
@@ -409,21 +461,30 @@ export default function Chat({
     })
   }
 
-  const handleDriveApproval = async (optionValue) => {
-    if (!driveApproval || approvalSubmitting) return
+  const handleMcpApproval = async (action) => {
+    if (!mcpApproval || approvalSubmitting) return
 
     setApprovalSubmitting(true)
     setError('')
 
     try {
-      await respondToDriveApproval(
-        conversationId,
-        driveApproval.id,
-        optionValue
+      const properties = mcpApproval.schema?.properties || {}
+      const content = Object.fromEntries(
+        Object.entries(approvalValues).filter(([name, value]) => (
+          properties[name]?.type === 'boolean' || value !== '' && value !== undefined
+        ))
       )
-      setDriveApproval(null)
+
+      await respondToMcpApproval(
+        conversationId,
+        mcpApproval.id,
+        action,
+        action === 'accept' ? content : {}
+      )
+      setMcpApproval(null)
+      setBusy(true)
     } catch (err) {
-      setError(err.message || 'Could not submit Drive approval.')
+      setError(err.message || 'Could not submit approval.')
     } finally {
       setApprovalSubmitting(false)
     }
@@ -545,6 +606,20 @@ export default function Chat({
   // --------------------------------------------------
 
   const handleKeyDown = (event) => {
+    const isModifiedShortcut =
+      (event.ctrlKey || event.metaKey || event.altKey) &&
+      event.key !== 'Backspace' &&
+      event.key !== 'Delete'
+
+    if (
+      soundEnabledRef.current &&
+      !isModifiedShortcut &&
+      !NON_TYPING_KEYS.has(event.key) &&
+      !/^F\d{1,2}$/.test(event.key)
+    ) {
+      playKeySound(event.key)
+    }
+
     if (event.key === 'Enter' && !event.shiftKey) {
       event.preventDefault()
       submit(event)
@@ -569,11 +644,29 @@ export default function Chat({
   const runningActionCount = activities.filter(
     (event) => event.activityStatus === 'running'
   ).length
+  const approvalRequiredFields = mcpApproval?.schema?.required || []
+  const approvalCanBeAccepted = approvalRequiredFields.every((name) => (
+    approvalValues[name] !== undefined &&
+    approvalValues[name] !== null &&
+    approvalValues[name] !== ''
+  ))
 
   return (
     <div className="flex h-[calc(100dvh-12rem)] min-h-[26rem] w-full flex-col lg:h-auto lg:min-h-0 lg:flex-1">
 
-      <div className="mx-auto mb-2 flex h-9 w-full max-w-[50rem] shrink-0 justify-end">
+      <div className="mx-auto mb-2 flex h-9 w-full max-w-[50rem] shrink-0 justify-end gap-2">
+        <button
+          type="button"
+          onClick={onToggleSound}
+          aria-label={soundEnabled ? 'Mute typing sounds' : 'Enable typing sounds'}
+          title={soundEnabled ? 'Typing sounds on' : 'Typing sounds off'}
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line bg-white text-muted transition-colors hover:bg-canvas hover:text-ink"
+        >
+          {soundEnabled
+            ? <Volume2 className="h-4 w-4" />
+            : <VolumeX className="h-4 w-4" />}
+        </button>
+
         <button
           type="button"
           onClick={onToggleTheme}
@@ -673,15 +766,15 @@ export default function Chat({
           </details>
         )}
 
-        {driveApproval && (
-          <section className="rounded-lg border border-amber-300 bg-amber-50 p-4" aria-label="Google Drive approval">
+        {mcpApproval && (
+          <section className="rounded-lg border border-amber-300 bg-amber-50 p-4" aria-label={`${mcpApproval.server} approval`}>
             <div className="flex items-start justify-between gap-3">
               <div>
                 <p className="text-sm font-semibold text-ink">
-                  Google Drive approval
+                  {mcpApproval.server} approval
                 </p>
                 <p className="mt-1 text-xs text-muted">
-                  Requested action: <span className="font-medium text-ink">{driveApproval.tool}</span>
+                  Requested action: <span className="font-medium text-ink">{mcpApproval.tool}</span>
                 </p>
               </div>
               <span className="shrink-0 rounded bg-white px-2 py-1 text-[11px] font-medium text-muted">
@@ -689,37 +782,106 @@ export default function Chat({
               </span>
             </div>
 
-            {driveApproval.message && (
+            {mcpApproval.message && (
               <div className="prose prose-sm mt-3 max-w-none break-words rounded border border-amber-200 bg-white p-3
                 prose-headings:my-2 prose-p:my-1 prose-ul:my-1 prose-li:my-0.5
                 prose-a:text-accent prose-a:underline">
                 <ReactMarkdown remarkPlugins={[remarkGfm]}>
-                  {driveApproval.message}
+                  {mcpApproval.message}
                 </ReactMarkdown>
               </div>
             )}
 
-            <p className="mt-3 text-sm font-medium text-ink">
-              {driveApproval.question}
-            </p>
+            <div className="mt-3 space-y-3">
+              {Object.entries(mcpApproval.schema?.properties || {}).map(([name, field]) => {
+                const required = mcpApproval.schema?.required?.includes(name)
+                const controlClass = 'mt-1 w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink dark:bg-[#222220]'
 
-            <div className="mt-3 flex flex-wrap justify-end gap-2">
-              {driveApproval.options?.map((option) => (
-                <button
-                  key={option.value}
-                  type="button"
-                  onClick={() => handleDriveApproval(option.value)}
-                  disabled={approvalSubmitting}
-                  className={option.isDeny
-                    ? 'rounded-md border border-line bg-white px-3 py-2 text-sm font-medium text-ink hover:bg-gray-50 disabled:opacity-50'
-                    : 'rounded-md bg-accent px-3 py-2 text-sm font-medium text-white hover:opacity-90 disabled:opacity-50'}
-                >
-                  {approvalSubmitting && !option.isDeny ? 'Submitting...' : option.label}
-                </button>
-              ))}
+                return (
+                  <label key={name} className="block text-sm text-ink">
+                    <span className="font-medium">
+                      {field.title || name}{required ? ' *' : ''}
+                    </span>
+                    {field.description && (
+                      <span className="mt-0.5 block text-xs text-muted">
+                        {field.description}
+                      </span>
+                    )}
+
+                    {Array.isArray(field.enum) ? (
+                      <select
+                        required={required}
+                        value={approvalValues[name] ?? ''}
+                        onChange={(event) => setApprovalValues((values) => ({
+                          ...values,
+                          [name]: event.target.value
+                        }))}
+                        className={controlClass}
+                      >
+                        <option value="" disabled>Select an option</option>
+                        {field.enum.map((option, index) => (
+                          <option key={option} value={option}>
+                            {field.enumNames?.[index] || option}
+                          </option>
+                        ))}
+                      </select>
+                    ) : field.type === 'boolean' ? (
+                      <input
+                        type="checkbox"
+                        checked={Boolean(approvalValues[name])}
+                        onChange={(event) => setApprovalValues((values) => ({
+                          ...values,
+                          [name]: event.target.checked
+                        }))}
+                        className="ml-2 accent-accent"
+                      />
+                    ) : (
+                      <input
+                        type={field.type === 'number' || field.type === 'integer' ? 'number' : 'text'}
+                        required={required}
+                        value={approvalValues[name] ?? ''}
+                        onChange={(event) => setApprovalValues((values) => ({
+                          ...values,
+                          [name]: field.type === 'number' || field.type === 'integer'
+                            ? event.target.value === '' ? '' : Number(event.target.value)
+                            : event.target.value
+                        }))}
+                        className={controlClass}
+                      />
+                    )}
+                  </label>
+                )
+              })}
+            </div>
+
+            <div className="mt-4 flex flex-wrap justify-end gap-2">
+              <button
+                type="button"
+                onClick={() => handleMcpApproval('cancel')}
+                disabled={approvalSubmitting}
+                className="rounded-md border border-line bg-white px-3 py-2 text-sm font-medium text-ink hover:bg-gray-50 disabled:opacity-50 dark:bg-[#30302d]"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                onClick={() => handleMcpApproval('decline')}
+                disabled={approvalSubmitting}
+                className="rounded-md border border-line bg-white px-3 py-2 text-sm font-medium text-ink hover:bg-gray-50 disabled:opacity-50 dark:bg-[#30302d]"
+              >
+                Decline
+              </button>
+              <button
+                type="button"
+                onClick={() => handleMcpApproval('accept')}
+                disabled={approvalSubmitting || !approvalCanBeAccepted}
+                className="rounded-md bg-accent px-3 py-2 text-sm font-medium text-white hover:opacity-90 disabled:opacity-50"
+              >
+                {approvalSubmitting ? 'Submitting...' : 'Approve and continue'}
+              </button>
             </div>
             <p className="mt-2 text-right text-xs text-muted">
-              The Drive action will resume only after you choose an option.
+              The action will continue only after you approve it.
             </p>
           </section>
         )}
@@ -749,7 +911,7 @@ export default function Chat({
 
       <form
         onSubmit={submit}
-        className="mx-auto mt-3 flex w-full max-w-[50rem] shrink-0 items-end gap-2 rounded-[18px] border border-line bg-white px-3 py-2 shadow-sm transition-colors focus-within:border-muted/60 dark:bg-[#30302d]"
+        className="mx-auto mt-3 flex w-full max-w-[50rem] shrink-0 items-end gap-2 rounded-[18px] border border-[#383836] bg-[#30302d] px-3 py-2 shadow-sm transition-colors focus-within:border-[#555550]"
       >
         <textarea
           ref={textareaRef}
@@ -759,7 +921,7 @@ export default function Chat({
           placeholder={waitingForInput ? 'Answer the agent to continue...' : 'Message your agent...'}
           rows={1}
           disabled={busy || loading}
-          className="max-h-40 min-h-8 min-w-0 flex-1 resize-none overflow-y-auto bg-transparent text-[15px] leading-7 text-ink outline-none placeholder:text-muted disabled:opacity-50"
+          className="max-h-40 min-h-8 min-w-0 flex-1 resize-none overflow-y-auto bg-transparent text-[15px] leading-7 text-white outline-none placeholder:text-[#aaa9a3] disabled:opacity-50"
         />
 
         <div className="flex shrink-0 items-center gap-2">
@@ -770,7 +932,7 @@ export default function Chat({
               disabled={stopping}
               aria-label={stopping ? 'Stopping response' : 'Stop response'}
               title={stopping ? 'Stopping' : 'Stop response'}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-line text-muted transition-colors hover:bg-canvas hover:text-ink disabled:cursor-not-allowed disabled:opacity-50"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-[#4a4a46] text-[#d0cfca] transition-colors hover:bg-[#3c3c38] hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
             >
               {stopping ? (
                 <LoaderCircle className="h-4 w-4 animate-spin" />
@@ -785,7 +947,7 @@ export default function Chat({
             disabled={!text.trim() || busy || loading}
             aria-label="Send message"
             title="Send message"
-            className="flex h-9 w-9 items-center justify-center rounded-full bg-ink text-white transition-opacity hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-30 dark:bg-[#e8e7e2] dark:text-[#252525]"
+            className="flex h-9 w-9 items-center justify-center rounded-full bg-[#e8e7e2] text-[#252525] transition-opacity hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-30"
           >
             {busy ? (
               <LoaderCircle className="h-4 w-4 animate-spin" />

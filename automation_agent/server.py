@@ -28,10 +28,12 @@ from .database import (
 
 from .agent import run_agent
 from .scheduler import scheduler_loop
-from .drive_tools import (
-    get_pending_drive_approvals,
-    resolve_drive_approval
+from .mcp_approvals import (
+    get_pending_mcp_approvals,
+    resolve_mcp_approval,
+    validate_mcp_approval_content
 )
+from .graph_agent import get_graph_pending_approval, resume_graph_agent
 
 
 app = FastAPI(title="Personal Automation Agent")
@@ -119,9 +121,10 @@ class MessageRequest(BaseModel):
     message: str
 
 
-class DriveApprovalRequest(BaseModel):
+class McpApprovalRequest(BaseModel):
     approval_id: str
-    option_value: str
+    action: str
+    content: dict | None = None
 
 
 # --------------------------------------------------
@@ -466,7 +469,12 @@ def get_conversation_details(conversation_id: int):
     with active_runs_lock:
         is_running = conversation_id in active_runs
 
-    pending_approvals = get_pending_drive_approvals(conversation_id)
+    pending_approvals = get_pending_mcp_approvals(conversation_id)
+    if not pending_approvals and not is_running:
+        persisted_approval = get_graph_pending_approval(conversation_id)
+        if persisted_approval:
+            pending_approvals = [persisted_approval]
+    is_running = is_running or bool(pending_approvals)
 
     return {
         "conversation": format_conversation(conversation),
@@ -532,10 +540,10 @@ async def send_conversation_message(
     )
 
 
-@app.post("/api/conversations/{conversation_id}/approvals/drive")
-def respond_to_drive_approval(
+@app.post("/api/conversations/{conversation_id}/approvals")
+def respond_to_mcp_approval(
     conversation_id: int,
-    request: DriveApprovalRequest
+    request: McpApprovalRequest
 ):
     conversation = fetch_conversation(conversation_id)
     if not conversation:
@@ -544,18 +552,66 @@ def respond_to_drive_approval(
             detail="Conversation not found."
         )
 
-    resolved = resolve_drive_approval(
-        conversation_id,
-        request.approval_id,
-        request.option_value
-    )
-    if not resolved:
+    if request.action not in {"accept", "decline", "cancel"}:
         raise HTTPException(
-            status_code=404,
-            detail="This Drive approval is no longer active."
+            status_code=400,
+            detail="Approval action must be accept, decline, or cancel."
         )
 
-    return {"success": True}
+    content = request.content or {}
+    persisted_approval = get_graph_pending_approval(conversation_id)
+    if request.action == "accept" and persisted_approval:
+        if persisted_approval.get("id") == request.approval_id and not validate_mcp_approval_content(
+            persisted_approval,
+            content
+        ):
+            raise HTTPException(
+                status_code=422,
+                detail="Approval fields do not match the requested schema."
+            )
+
+    resolved = resolve_mcp_approval(
+        conversation_id,
+        request.approval_id,
+        request.action,
+        content
+    )
+    if resolved:
+        return {"success": True, "resuming": True}
+
+    if not persisted_approval or persisted_approval.get("id") != request.approval_id:
+        raise HTTPException(
+            status_code=404,
+            detail="This MCP approval is no longer active."
+        )
+
+    cancel_event = Event()
+    with active_runs_lock:
+        if conversation_id in active_runs:
+            raise HTTPException(
+                status_code=409,
+                detail="This conversation is already resuming."
+            )
+        active_runs[conversation_id] = cancel_event
+
+    def resume_saved_run():
+        try:
+            resume_graph_agent(
+                conversation_id,
+                request.approval_id,
+                {"action": request.action, "content": content},
+                cancel_event=cancel_event,
+            )
+        except Exception as error:
+            print(f"Could not resume conversation {conversation_id}: {error}")
+        finally:
+            with active_runs_lock:
+                if active_runs.get(conversation_id) is cancel_event:
+                    active_runs.pop(conversation_id, None)
+
+    Thread(target=resume_saved_run, daemon=True).start()
+
+    return {"success": True, "resuming": True}
 
 
 @app.post("/api/conversations/{conversation_id}/stop")

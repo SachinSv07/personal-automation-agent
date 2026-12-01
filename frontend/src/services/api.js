@@ -188,13 +188,14 @@ export async function streamConversationMessage(
   return readEventStream(response, onEvent);
 }
 
-export async function respondToDriveApproval(
+export async function respondToMcpApproval(
   conversationId,
   approvalId,
-  optionValue
+  action,
+  content = {}
 ) {
   const response = await fetch(
-    `${API_BASE_URL}/conversations/${conversationId}/approvals/drive`,
+    `${API_BASE_URL}/conversations/${conversationId}/approvals`,
     {
       method: "POST",
       headers: {
@@ -202,12 +203,13 @@ export async function respondToDriveApproval(
       },
       body: JSON.stringify({
         approval_id: approvalId,
-        option_value: optionValue,
+        action,
+        content,
       }),
     }
   );
 
-  return handleResponse(response, "Could not submit Drive approval.");
+  return handleResponse(response, "Could not submit MCP approval.");
 }
 
 // Request cancellation of the active agent run.

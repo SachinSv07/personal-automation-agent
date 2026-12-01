@@ -43,18 +43,20 @@ Built with Python, Groq, FastAPI, and React, the agent can interact with files, 
              FastAPI
                   |
                   v
-             Groq LLM
+             FastAPI API
                   |
-          Tool Selection
-                  |
-                  v
-          Python Tool System
-          /      |       \
-       Files    Notes    Research
-                  |
-             SQLite DB
-                  |
-          Background Scheduler
+            LangGraph flow
+             /          \
+          Groq       Tool node
+                        |
+              Python and MCP tools
+                 /          \
+        SQLite task DB   MCP approval
+                         interrupt
+                             |
+                         Chat UI
+
+       Background scheduler invokes the same graph
 ```
 
 ## Project Structure
@@ -70,6 +72,7 @@ personal-automation-agent/
 │   ├── database.py
 │   ├── drive_auth.py
 │   ├── drive_tools.py
+│   ├── graph_agent.py
 │   ├── main.py
 │   ├── paths.py
 │   ├── playwright_tools.py
@@ -122,7 +125,7 @@ python -m venv venv
 Install Python dependencies:
 
 ```powershell
-pip install groq python-dotenv fastapi uvicorn requests beautifulsoup4 ddgs httpx2 mcp google-auth google-auth-oauthlib
+pip install groq python-dotenv fastapi uvicorn requests beautifulsoup4 ddgs httpx2 mcp google-auth google-auth-oauthlib langgraph==1.2.25 langgraph-checkpoint-sqlite==3.1.3
 ```
 
 ### 3. Configure environment variables
@@ -177,6 +180,13 @@ python -m automation_agent.main
 5. Tool results are returned to the model for further processing when needed.
 6. The final response is displayed in the dashboard.
 7. Task information and execution results are stored in SQLite.
+
+LangGraph controls model/tool iteration while the existing Groq client, tool
+registry, and task/message persistence remain in place. Graph checkpoints and
+approval interrupts are stored in the separate root-level
+`agent_graph_checkpoints.sqlite` database; the existing `agent.db` is not used
+for graph checkpoints. Keep the `.env`, `agent.db`, Calendar token, and Drive
+token in the repository root.
 
 Scheduled tasks are monitored by a background scheduler while the backend is running.
 

@@ -1,23 +1,27 @@
 
 import { useCallback, useEffect, useState } from 'react'
-import { Menu, Settings as SettingsIcon } from 'lucide-react'
+import { Menu } from 'lucide-react'
 
 import Sidebar from './components/Sidebar.jsx'
 import TaskDetails from './components/TaskDetails.jsx'
-import EmptyState from './components/EmptyState.jsx'
 import Chat from './pages/Chat.jsx'
 import TaskHistory from './pages/TaskHistory.jsx'
 import Notes from './pages/Notes.jsx'
 import Scripts from './pages/Scripts.jsx'
 import * as api from './services/api.js'
+import { playKeySound } from './utils/typingSound.js'
 
 const SELECTED_CONVERSATION_KEY = 'automation-agent-selected-conversation'
 const THEME_KEY = 'automation-agent-theme'
+const TYPING_SOUND_KEY = 'automation-agent-typing-sound'
 
 export default function App() {
   const [page, setPage] = useState('overview')
   const [theme, setTheme] = useState(() => (
     localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light'
+  ))
+  const [typingSound, setTypingSound] = useState(() => (
+    localStorage.getItem(TYPING_SOUND_KEY) !== 'false'
   ))
 
   const [tasks, setTasks] = useState([])
@@ -36,6 +40,18 @@ export default function App() {
     document.documentElement.classList.toggle('dark', theme === 'dark')
     localStorage.setItem(THEME_KEY, theme)
   }, [theme])
+
+  useEffect(() => {
+    localStorage.setItem(TYPING_SOUND_KEY, String(typingSound))
+  }, [typingSound])
+
+  const toggleTypingSound = useCallback(() => {
+    setTypingSound((previous) => {
+      const next = !previous
+      if (next) playKeySound('Enter')
+      return next
+    })
+  }, [])
 
   const refreshTasks = useCallback(async () => {
     const data = await api.getTasks()
@@ -249,6 +265,8 @@ export default function App() {
                 conversationId={selectedConversationId}
                 theme={theme}
                 onToggleTheme={() => setTheme((current) => current === 'dark' ? 'light' : 'dark')}
+                soundEnabled={typingSound}
+                onToggleSound={toggleTypingSound}
                 onRefreshTasks={refreshTasks}
                 onRefreshConversations={refreshConversations}
                 onSelectTask={selectTask}
@@ -276,12 +294,80 @@ export default function App() {
             )}
 
             {page === 'settings' && (
-              <div className="mx-auto max-w-2xl">
-                <EmptyState
-                  icon={SettingsIcon}
-                  title="Settings"
-                  description="Settings are a placeholder in this version."
-                />
+              <div className="mx-auto w-full max-w-3xl">
+                <h1 className="mb-6 text-xl font-semibold tracking-tight text-ink">
+                  Settings
+                </h1>
+
+                <div className="divide-y divide-line overflow-hidden rounded-lg border border-line bg-white">
+                  <div className="flex items-center justify-between gap-4 px-5 py-4">
+                    <div className="min-w-0">
+                      <p className="text-sm font-medium text-ink">
+                        Typing sounds
+                      </p>
+                      <p className="mt-0.5 text-xs text-muted">
+                        Play soft, subtle keystroke sounds while typing and receiving replies.
+                      </p>
+                    </div>
+
+                    <div className="flex shrink-0 items-center gap-3">
+                      {typingSound && (
+                        <button
+                          type="button"
+                          onClick={() => playKeySound('a')}
+                          className="rounded-md border border-line px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:bg-canvas hover:text-ink"
+                        >
+                          Test
+                        </button>
+                      )}
+
+                      <button
+                        type="button"
+                        role="switch"
+                        aria-checked={typingSound}
+                        aria-label="Toggle typing sounds"
+                        onClick={toggleTypingSound}
+                        className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full transition-colors ${
+                          typingSound ? 'bg-accent' : 'bg-gray-300 dark:bg-gray-600'
+                        }`}
+                      >
+                        <span
+                          className={`inline-block h-4 w-4 transform rounded-full bg-white shadow transition-transform ${
+                            typingSound ? 'translate-x-6' : 'translate-x-1'
+                          }`}
+                        />
+                      </button>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center justify-between gap-4 px-5 py-4">
+                    <div className="min-w-0">
+                      <p className="text-sm font-medium text-ink">
+                        Dark mode
+                      </p>
+                      <p className="mt-0.5 text-xs text-muted">
+                        Switch between light and dark workspace appearance.
+                      </p>
+                    </div>
+
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={theme === 'dark'}
+                      aria-label="Toggle dark mode"
+                      onClick={() => setTheme((current) => current === 'dark' ? 'light' : 'dark')}
+                      className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full transition-colors ${
+                        theme === 'dark' ? 'bg-accent' : 'bg-gray-300 dark:bg-gray-600'
+                      }`}
+                    >
+                      <span
+                        className={`inline-block h-4 w-4 transform rounded-full bg-white shadow transition-transform ${
+                          theme === 'dark' ? 'translate-x-6' : 'translate-x-1'
+                        }`}
+                      />
+                    </button>
+                  </div>
+                </div>
               </div>
             )}
           </>
