@@ -20,6 +20,10 @@ body {
   transition: background-color 180ms ease, color 180ms ease;
 }
 
+.safe-area-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
 .dark {
   color-scheme: dark;
   --color-canvas: #191918;

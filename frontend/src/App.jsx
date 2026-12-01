@@ -207,9 +207,11 @@ export default function App() {
   // --------------------------------------------------
 
   return (
-    <div className="min-h-screen lg:flex lg:h-screen lg:overflow-hidden">
+    <div className={page === 'overview'
+      ? 'flex h-dvh flex-col overflow-hidden lg:flex-row'
+      : 'min-h-dvh lg:flex lg:h-dvh lg:overflow-hidden'}>
 
-      <header className="sticky top-0 z-30 flex items-center gap-2 border-b border-line bg-white px-3 py-2 lg:hidden">
+      <header className="sticky top-0 z-30 flex h-12 shrink-0 items-center gap-2 border-b border-line bg-white px-3 py-2 lg:hidden">
         <button
           onClick={() => setMenuOpen(true)}
           aria-label="Open menu"
@@ -245,7 +247,9 @@ export default function App() {
         />
       </aside>
 
-      <main className="min-w-0 flex-1 px-4 py-8 sm:px-8 sm:py-12 lg:flex lg:h-screen lg:flex-col lg:overflow-hidden">
+      <main className={page === 'overview'
+        ? 'flex min-h-0 min-w-0 flex-1 flex-col overflow-hidden px-3 py-3 sm:px-8 sm:py-12 lg:h-dvh'
+        : 'min-w-0 flex-1 px-3 py-5 sm:px-8 sm:py-12 lg:flex lg:h-dvh lg:flex-col lg:overflow-hidden'}>
 
         {error && (
           <div className="mx-auto mb-5 max-w-3xl rounded-md border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">

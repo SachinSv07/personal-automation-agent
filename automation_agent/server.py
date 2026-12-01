@@ -1,6 +1,7 @@
 
 import asyncio
 import json
+import os
 
 from queue import Queue, Empty
 from threading import Thread, Event, Lock
@@ -38,13 +39,19 @@ from .graph_agent import get_graph_pending_approval, resume_graph_agent
 
 app = FastAPI(title="Personal Automation Agent")
 
+frontend_origins = {
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+}
+frontend_origins.update(
+    origin.strip().rstrip("/")
+    for origin in os.getenv("FRONTEND_ORIGINS", "").split(",")
+    if origin.strip()
+)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173"
-    ],
+    allow_origins=sorted(frontend_origins),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

@@ -383,6 +383,8 @@ def get_relevant_tool_schemas(messages):
     categories = set()
     patterns = {
         "drive": r"\b(google\s+drive|drives?|files?|folders?|pdfs?|resumes?|docx|docs?|documents?|spreadsheets?|sheets?|presentations?|slides?)\b",
+        "docs": r"\b(google\s+docs?|docs?|documents?|word\s+documents?)\b",
+        "sheets": r"\b(google\s+sheets?|sheets?|spreadsheets?|workbooks?)\b",
         "calendar": r"\b(calendar|events?|meetings?|appointments?|invitations?)\b",
         "browser": r"\b(browser|website|webpage|web\s+page|click|navigate|tabs?)\b",
         "research": r"\b(research|latest|news|compare|investigate|sources?)\b",
@@ -402,6 +404,8 @@ def get_relevant_tool_schemas(messages):
     def is_relevant(name):
         return (
             ("drive" in categories and name.startswith("drive_"))
+            or ("docs" in categories and name.startswith("docs_"))
+            or ("sheets" in categories and name.startswith("sheets_"))
             or ("calendar" in categories and name.startswith("calendar_"))
             or ("browser" in categories and name.startswith("browser_"))
             or ("research" in categories and name == "conduct_research")

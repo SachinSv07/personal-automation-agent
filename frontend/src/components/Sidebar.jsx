@@ -20,7 +20,7 @@ function NavButton({ icon: Icon, label, active, onClick }) {
   return (
     <button
       onClick={onClick}
-      className={`flex w-full items-center gap-2.5 rounded-md px-2.5 py-1.5 text-sm transition-colors ${
+      className={`flex min-h-10 w-full items-center gap-2.5 rounded-md px-2.5 py-2 text-sm transition-colors ${
         active
           ? 'bg-canvas font-medium text-ink'
           : 'text-muted hover:bg-canvas hover:text-ink'
@@ -52,7 +52,7 @@ export default function Sidebar({
 
       <button
         onClick={handleNewChat}
-        className="mb-3 flex w-full items-center gap-2.5 rounded-md border border-line bg-white px-2.5 py-2 text-sm font-medium shadow-sm transition-colors hover:border-accent"
+        className="mb-3 flex min-h-11 w-full items-center gap-2.5 rounded-md border border-line bg-white px-2.5 py-2 text-sm font-medium shadow-sm transition-colors hover:border-accent"
       >
         <Plus className="h-4 w-4 text-accent" />
         New Chat

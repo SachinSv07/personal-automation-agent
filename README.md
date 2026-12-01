@@ -16,6 +16,8 @@ Built with Python, Groq, FastAPI, and React, the agent can interact with files, 
 - **Task History** – Track executions, results, and scheduled tasks through a React dashboard.
 - **Google Calendar MCP** – Manage calendars and events, find availability, and respond to invitations.
 - **Google Drive MCP** – Search, read, create, copy, move, and manage Drive files, with approval for sensitive actions.
+- **Google Docs MCP** – Read document structure and apply requested document updates.
+- **Google Sheets MCP** – Read spreadsheet values and metadata, and apply requested cell or sheet updates.
 - **Browser Automation** – Navigate webpages, inspect content, interact with forms, and capture screenshots through Playwright MCP.
 
 ## Tech Stack
@@ -27,7 +29,7 @@ Built with Python, Groq, FastAPI, and React, the agent can interact with files, 
 | Frontend | React, Vite |
 | Styling | Tailwind CSS |
 | Database | SQLite |
-| Integrations | Google Calendar MCP, Google Drive MCP, Playwright MCP |
+| Integrations | Google Calendar, Drive, Docs, and Sheets MCP; Playwright MCP |
 | Web Research | DDGS, Requests, BeautifulSoup |
 | API Communication | REST API, Server-Sent Events |
 
@@ -139,7 +141,7 @@ GOOGLE_CLIENT_SECRET=your_google_oauth_client_secret
 ```
 
 Get an API key from [Groq Console](https://console.groq.com/keys).
-Google OAuth values are needed only when setting up Calendar or Drive access.
+Google OAuth values are needed when setting up Calendar, Drive, Docs, or Sheets access.
 
 ### 4. Start the backend
 
@@ -224,9 +226,46 @@ agent is instructed not to scan Drive broadly. If the agent reads or downloads
 a file, its extracted content is sent to the configured Groq model. Google
 determines when approval is required based on the action and resource policies.
 
+## Google Docs and Sheets MCP Setup
+
+The agent also connects to Google's official Docs and Sheets MCP services at
+`https://docsmcp.googleapis.com/mcp/v1` and
+`https://sheetsmcp.googleapis.com/mcp/v1`. These expose document read/update
+operations and spreadsheet read, value/formula, append, clear, dimension, copy,
+and batch-update operations. Sensitive writes continue to use Google's MCP
+approval prompts.
+
+1. In Google Cloud, enable the Google Docs API, Docs MCP API, Google Sheets API,
+        and Sheets MCP API. Configure the OAuth client for an AI-powered agent as
+        described in Google's [Workspace MCP setup guide](https://developers.google.com/workspace/guides/configure-mcp-servers).
+2. The existing `drive_token.json` is reused. Its
+        `https://www.googleapis.com/auth/drive` scope is accepted by the Docs and
+        Sheets MCP tools; authorize again with `python -m automation_agent.drive_auth`
+        if that token is missing or invalid.
+3. Restart the backend. Requests mentioning Docs or Sheets can now use their
+        service-specific MCP tools, while Drive remains responsible for file search
+        and creating new Google Workspace files.
+
 ## Current Status
 
-The application currently supports task execution, web research, file operations, notes, script generation, background scheduling, Google Calendar and Drive MCP integrations, and Playwright browser automation.
+The application currently supports task execution, web research, file operations, notes, script generation, background scheduling, Google Calendar, Drive, Docs, and Sheets MCP integrations, and Playwright browser automation.
+
+## Deploying the Web App
+
+For a Vercel frontend and Render backend, configure these service environment
+variables after deployment:
+
+- **Vercel frontend:** `VITE_API_BASE_URL` = the Render backend URL followed by
+        `/api`, for example `https://your-agent.onrender.com/api`.
+- **Render backend:** `FRONTEND_ORIGINS` = the Vercel site origin, for example
+        `https://your-agent.vercel.app`. Include any additional custom domain as a
+        comma-separated origin. Do not include `/api` or a trailing slash.
+
+Vite embeds its environment variables at build time, so redeploy the frontend
+after changing `VITE_API_BASE_URL`. Restart or redeploy the backend after
+changing `FRONTEND_ORIGINS`. These settings enable browser requests between the
+two services but do not authenticate users or protect the API; add backend
+authentication before exposing private agent data or actions publicly.
 
 ## Security Notes
 

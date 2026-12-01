@@ -257,6 +257,8 @@ def _build_graph(on_progress, cancel_event, checkpointer, resumed_approval_id=No
                     research_count += 1
                 approval_server = (
                     "Google Drive" if function_name.startswith("drive_")
+                    else "Google Docs" if function_name.startswith("docs_")
+                    else "Google Sheets" if function_name.startswith("sheets_")
                     else "Google Calendar" if function_name.startswith("calendar_")
                     else "MCP"
                 )
@@ -267,8 +269,12 @@ def _build_graph(on_progress, cancel_event, checkpointer, resumed_approval_id=No
 
                 def approval_handler(*callback_args, resume_response=None):
                     requested_server = (
-                        "Google Calendar"
-                        if callback_args and callback_args[0] == "Google Calendar"
+                        callback_args[0]
+                        if callback_args and callback_args[0] in {
+                            "Google Calendar",
+                            "Google Docs",
+                            "Google Sheets",
+                        }
                         else approval_server
                     )
                     return request_mcp_approval(

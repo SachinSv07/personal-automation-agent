@@ -227,6 +227,22 @@ class GraphWorkflowTests(unittest.TestCase):
         self.assertEqual(calls, ["called"])
         graph_agent.log_tool_execution.assert_called_once()
 
+    def test_google_docs_and_sheets_tools_are_registered_and_routed(self):
+        docs_schemas = get_relevant_tool_schemas([
+            {"role": "user", "content": "Read the Google Doc with this ID."}
+        ])
+        sheets_schemas = get_relevant_tool_schemas([
+            {"role": "user", "content": "Read cells from this Google Sheet."}
+        ])
+
+        docs_names = {schema["function"]["name"] for schema in docs_schemas}
+        sheets_names = {schema["function"]["name"] for schema in sheets_schemas}
+
+        self.assertIn("docs_read_doc", docs_names)
+        self.assertIn("docs_update_doc", docs_names)
+        self.assertIn("sheets_get_values", sheets_names)
+        self.assertIn("sheets_update_values", sheets_names)
+
     def test_identical_failed_tool_call_is_not_executed_twice(self):
         calls = []
         failed_result = {

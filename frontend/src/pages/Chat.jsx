@@ -652,15 +652,15 @@ export default function Chat({
   ))
 
   return (
-    <div className="flex h-[calc(100dvh-12rem)] min-h-[26rem] w-full flex-col lg:h-auto lg:min-h-0 lg:flex-1">
+    <div className="flex h-full min-h-0 w-full flex-col lg:h-auto lg:flex-1">
 
-      <div className="mx-auto mb-2 flex h-9 w-full max-w-[50rem] shrink-0 justify-end gap-2">
+      <div className="mx-auto mb-2 flex h-10 w-full max-w-[50rem] shrink-0 justify-end gap-2">
         <button
           type="button"
           onClick={onToggleSound}
           aria-label={soundEnabled ? 'Mute typing sounds' : 'Enable typing sounds'}
           title={soundEnabled ? 'Typing sounds on' : 'Typing sounds off'}
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line bg-white text-muted transition-colors hover:bg-canvas hover:text-ink"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line bg-white text-muted transition-colors hover:bg-canvas hover:text-ink"
         >
           {soundEnabled
             ? <Volume2 className="h-4 w-4" />
@@ -672,7 +672,7 @@ export default function Chat({
           onClick={onToggleTheme}
           aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
           title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line bg-white text-muted transition-colors hover:bg-canvas hover:text-ink"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line bg-white text-muted transition-colors hover:bg-canvas hover:text-ink"
         >
           {theme === 'dark'
             ? <Sun className="h-4 w-4" />
@@ -680,8 +680,8 @@ export default function Chat({
         </button>
       </div>
 
-      <div className="chat-scrollbar min-h-0 flex-1 overflow-y-auto px-1 pb-8">
-        <div className="mx-auto min-h-full w-full max-w-[50rem] space-y-8">
+      <div className="chat-scrollbar min-h-0 flex-1 overflow-y-auto px-0 pb-5 sm:px-1 sm:pb-8">
+        <div className="mx-auto min-h-full w-full max-w-[50rem] space-y-6 sm:space-y-8">
 
         {loading ? (
           <div className="py-12 text-center text-sm text-muted">
@@ -911,7 +911,7 @@ export default function Chat({
 
       <form
         onSubmit={submit}
-        className="mx-auto mt-3 flex w-full max-w-[50rem] shrink-0 items-end gap-2 rounded-[18px] border border-[#383836] bg-[#30302d] px-3 py-2 shadow-sm transition-colors focus-within:border-[#555550]"
+        className="safe-area-bottom mx-auto mt-2 flex w-full max-w-[50rem] shrink-0 items-end gap-2 rounded-[18px] border border-[#383836] bg-[#30302d] px-3 py-2 shadow-sm transition-colors focus-within:border-[#555550] sm:mt-3"
       >
         <textarea
           ref={textareaRef}
@@ -920,6 +920,7 @@ export default function Chat({
           onKeyDown={handleKeyDown}
           placeholder={waitingForInput ? 'Answer the agent to continue...' : 'Message your agent...'}
           rows={1}
+          enterKeyHint="send"
           disabled={busy || loading}
           className="max-h-40 min-h-8 min-w-0 flex-1 resize-none overflow-y-auto bg-transparent text-[15px] leading-7 text-white outline-none placeholder:text-[#aaa9a3] disabled:opacity-50"
         />

@@ -57,6 +57,19 @@ from .drive_tools import (
     drive_upload_file_revision,
     drive_trash_file
 )
+from .google_workspace_tools import (
+    docs_read_doc,
+    docs_update_doc,
+    sheets_get_spreadsheet,
+    sheets_get_values,
+    sheets_update_spreadsheet,
+    sheets_update_values,
+    sheets_update_formulas,
+    sheets_insert_dimension,
+    sheets_copy_sheet_to_another_spreadsheet,
+    sheets_batch_clear_values,
+    sheets_append_values,
+)
 
 from .research import research_web as collect_research
 from .research_analyzer import analyze_research
@@ -1286,6 +1299,156 @@ TOOL_REGISTRY = {
     }
 
 }
+
+
+# --------------------------------
+# GOOGLE DOCS AND SHEETS TOOLS
+# --------------------------------
+
+def register_workspace_tool(name, function, description, properties, required):
+    TOOL_REGISTRY[name] = {
+        "function": function,
+        "schema": {
+            "type": "function",
+            "function": {
+                "name": name,
+                "description": description,
+                "parameters": {
+                    "type": "object",
+                    "properties": properties,
+                    "required": required,
+                },
+            },
+        },
+    }
+
+
+register_workspace_tool(
+    "docs_read_doc",
+    docs_read_doc,
+    "Read a Google Doc's text and structure by document ID. Use this instead of downloading or exporting a native Google Doc.",
+    {
+        "documentId": {"type": "string"},
+        "commentsIncluded": {"type": "boolean"},
+    },
+    ["documentId"],
+)
+register_workspace_tool(
+    "docs_update_doc",
+    docs_update_doc,
+    "Apply Google Docs batchUpdate requests to a document. Only change document content or formatting when the user explicitly requests it; Google may require approval.",
+    {
+        "documentId": {"type": "string"},
+        "requests": {"type": "array", "items": {"type": "object"}},
+        "writeControl": {"type": "object"},
+    },
+    ["documentId", "requests"],
+)
+register_workspace_tool(
+    "sheets_get_spreadsheet",
+    sheets_get_spreadsheet,
+    "Get Google Sheets spreadsheet metadata, sheet names, and optionally selected grid data.",
+    {
+        "spreadsheetId": {"type": "string"},
+        "includeGridData": {"type": "boolean"},
+        "fields": {"type": "array", "items": {"type": "string"}},
+        "ranges": {"type": "array", "items": {"type": "string"}},
+        "commentsIncluded": {"type": "boolean"},
+    },
+    ["spreadsheetId"],
+)
+register_workspace_tool(
+    "sheets_get_values",
+    sheets_get_values,
+    "Read cell values from a Google Sheet using an A1 or R1C1 range, such as Sheet1!A1:C20.",
+    {
+        "spreadsheetId": {"type": "string"},
+        "range": {"type": "string"},
+    },
+    ["spreadsheetId", "range"],
+)
+register_workspace_tool(
+    "sheets_update_spreadsheet",
+    sheets_update_spreadsheet,
+    "Apply Google Sheets batchUpdate requests for spreadsheet structure, formatting, rows, columns, or other supported spreadsheet changes. Only modify a sheet when the user explicitly requests it; Google may require approval.",
+    {
+        "spreadsheetId": {"type": "string"},
+        "requests": {"type": "array", "items": {"type": "object"}},
+        "writeControl": {"type": "object"},
+    },
+    ["spreadsheetId", "requests"],
+)
+register_workspace_tool(
+    "sheets_update_values",
+    sheets_update_values,
+    "Write a two-dimensional array of values to a Google Sheet range. Only write values when the user explicitly requests it; Google may require approval.",
+    {
+        "spreadsheetId": {"type": "string"},
+        "range": {"type": "string"},
+        "values": {"type": "array", "items": {"type": "array"}},
+    },
+    ["spreadsheetId", "range", "values"],
+)
+register_workspace_tool(
+    "sheets_update_formulas",
+    sheets_update_formulas,
+    "Set formulas in a Google Sheet range. Only write formulas when the user explicitly requests it; Google may require approval.",
+    {
+        "spreadsheetId": {"type": "string"},
+        "range": {"type": "string"},
+        "formulas": {
+            "type": "array",
+            "items": {"type": "array", "items": {"type": "string"}},
+        },
+    },
+    ["spreadsheetId", "range", "formulas"],
+)
+register_workspace_tool(
+    "sheets_insert_dimension",
+    sheets_insert_dimension,
+    "Insert rows or columns into a Google Sheet at zero-based indexes. Only make structural changes when the user explicitly requests them; Google may require approval.",
+    {
+        "spreadsheetId": {"type": "string"},
+        "sheetId": {"type": "integer"},
+        "dimension": {"type": "string", "enum": ["ROWS", "COLUMNS"]},
+        "startIndex": {"type": "integer"},
+        "endIndex": {"type": "integer"},
+        "inheritFromBefore": {"type": "boolean"},
+    },
+    ["spreadsheetId", "sheetId", "dimension", "startIndex", "endIndex"],
+)
+register_workspace_tool(
+    "sheets_copy_sheet_to_another_spreadsheet",
+    sheets_copy_sheet_to_another_spreadsheet,
+    "Copy one sheet tab into another spreadsheet. Only copy when the user explicitly requests it; Google may require approval.",
+    {
+        "spreadsheetId": {"type": "string"},
+        "sheetId": {"type": "integer"},
+        "destinationSpreadsheetId": {"type": "string"},
+    },
+    ["spreadsheetId", "sheetId", "destinationSpreadsheetId"],
+)
+register_workspace_tool(
+    "sheets_batch_clear_values",
+    sheets_batch_clear_values,
+    "Clear values from one or more Google Sheet ranges. Destructive: only clear data when the user explicitly requests it; Google may require approval.",
+    {
+        "spreadsheetId": {"type": "string"},
+        "ranges": {"type": "array", "items": {"type": "string"}},
+    },
+    ["spreadsheetId", "ranges"],
+)
+register_workspace_tool(
+    "sheets_append_values",
+    sheets_append_values,
+    "Append rows of values after the last row in a Google Sheet table. Only append when the user explicitly requests it; Google may require approval.",
+    {
+        "spreadsheetId": {"type": "string"},
+        "range": {"type": "string"},
+        "values": {"type": "array", "items": {"type": "array"}},
+    },
+    ["spreadsheetId", "range", "values"],
+)
 
 
 # --------------------------------
