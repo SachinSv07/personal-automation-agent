@@ -255,14 +255,15 @@ The application currently supports task execution, web research, file operations
 For a Vercel frontend and Render backend, configure these service environment
 variables after deployment:
 
-- **Vercel frontend:** `VITE_API_BASE_URL` = the Render backend URL followed by
+- **Vercel frontend:** `API_BASE_URL` = the Render backend URL followed by
         `/api`, for example `https://your-agent.onrender.com/api`.
 - **Render backend:** `FRONTEND_ORIGINS` = the Vercel site origin, for example
         `https://your-agent.vercel.app`. Include any additional custom domain as a
         comma-separated origin. Do not include `/api` or a trailing slash.
 
-Vite embeds its environment variables at build time, so redeploy the frontend
-after changing `VITE_API_BASE_URL`. Restart or redeploy the backend after
+Vite embeds the API URL in the frontend bundle at build time, so this value is
+visible to visitors and must not contain secrets. Redeploy the frontend after
+changing `API_BASE_URL`. Restart or redeploy the backend after
 changing `FRONTEND_ORIGINS`. These settings enable browser requests between the
 two services but do not authenticate users or protect the API; add backend
 authentication before exposing private agent data or actions publicly.
