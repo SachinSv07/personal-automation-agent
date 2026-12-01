@@ -221,6 +221,26 @@ confirmation, chat pauses and presents Google's approval choices.
 4. Restart the backend. The agent can then use the registered Drive tools
         when explicitly requested.
 
+### Using Google Drive on Render
+
+Render does not receive the local `drive_token.json` from Git, and the local
+browser authorization flow cannot run on the hosted service. To provide the
+token without committing it:
+
+1. Run the Drive authorization command locally as above.
+2. Open the generated `drive_token.json` locally and copy its complete JSON
+        contents. Treat this value like a password; do not paste it into chat or
+        commit it.
+3. In the Render backend service's **Environment** settings, add
+        `GOOGLE_DRIVE_TOKEN_JSON` and paste the JSON contents as its value.
+4. Save the setting and redeploy the Render backend. The backend uses that
+        token when the local token file is absent and refreshes it when required.
+
+The token grants access to the authorized Google account. If it is exposed,
+revoke it in the Google Account security settings and authorize again. This
+setup provides Drive access; Calendar uses a separate token and needs its own
+hosted configuration.
+
 The Drive scope grants broad access to the signed-in account's Drive. The
 agent is instructed not to scan Drive broadly. If the agent reads or downloads
 a file, its extracted content is sent to the configured Groq model. Google

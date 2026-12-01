@@ -1,5 +1,7 @@
 import asyncio
 import contextvars
+import json
+import os
 
 import httpx2
 from dotenv import load_dotenv
@@ -26,13 +28,25 @@ _active_drive_tool = contextvars.ContextVar(
 
 
 def get_drive_credentials():
-    if not TOKEN_FILE.exists():
+    token_json = os.getenv("GOOGLE_DRIVE_TOKEN_JSON")
+    if TOKEN_FILE.exists():
+        credentials = Credentials.from_authorized_user_file(str(TOKEN_FILE))
+    elif token_json:
+        try:
+            token_info = json.loads(token_json)
+            credentials = Credentials.from_authorized_user_info(
+                token_info,
+                scopes=[DRIVE_SCOPE],
+            )
+        except (json.JSONDecodeError, ValueError, TypeError) as error:
+            raise RuntimeError(
+                "GOOGLE_DRIVE_TOKEN_JSON is not a valid Google OAuth token JSON value."
+            ) from error
+    else:
         raise RuntimeError(
             "Google Drive is not connected. Run "
             "'python -m automation_agent.drive_auth' to authorize it."
         )
-
-    credentials = Credentials.from_authorized_user_file(str(TOKEN_FILE))
 
     if not credentials.has_scopes([DRIVE_SCOPE]):
         raise RuntimeError(
@@ -42,7 +56,11 @@ def get_drive_credentials():
 
     if credentials.expired and credentials.refresh_token:
         credentials.refresh(Request())
-        TOKEN_FILE.write_text(credentials.to_json(), encoding="utf-8")
+        try:
+            TOKEN_FILE.write_text(credentials.to_json(), encoding="utf-8")
+        except OSError:
+            if not token_json:
+                raise
 
     if not credentials.valid:
         raise RuntimeError(
