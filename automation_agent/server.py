@@ -1,0 +1,665 @@
+
+import asyncio
+import json
+
+from queue import Queue, Empty
+from threading import Thread, Event, Lock
+
+from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import StreamingResponse
+from pydantic import BaseModel
+
+from .database import (
+    initialize_database,
+    fetch_tasks,
+    fetch_notes,
+    fetch_scripts,
+    fetch_scheduled_tasks,
+    save_note,
+    create_conversation,
+    fetch_conversations,
+    fetch_conversation,
+    fetch_conversation_messages,
+    fetch_conversation_activity,
+    conversation_title_from_message,
+    update_conversation
+)
+
+from .agent import run_agent
+from .scheduler import scheduler_loop
+from .drive_tools import (
+    get_pending_drive_approvals,
+    resolve_drive_approval
+)
+
+
+app = FastAPI(title="Personal Automation Agent")
+
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173"
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+
+# --------------------------------------------------
+# ACTIVE AGENT RUNS
+# --------------------------------------------------
+
+active_runs = {}
+
+active_runs_lock = Lock()
+
+
+# --------------------------------------------------
+# STARTUP / SHUTDOWN
+# --------------------------------------------------
+
+@app.on_event("startup")
+async def startup():
+
+    initialize_database()
+
+    app.state.scheduler_task = asyncio.create_task(
+        scheduler_loop()
+    )
+
+
+@app.on_event("shutdown")
+async def shutdown():
+
+    # Signal all active conversation runs to stop.
+    with active_runs_lock:
+
+        for cancel_event in active_runs.values():
+            cancel_event.set()
+
+    scheduler_task = getattr(
+        app.state,
+        "scheduler_task",
+        None
+    )
+
+    if scheduler_task:
+
+        scheduler_task.cancel()
+
+        try:
+            await scheduler_task
+
+        except asyncio.CancelledError:
+            pass
+
+
+# --------------------------------------------------
+# REQUEST MODELS
+# --------------------------------------------------
+
+class TaskRequest(BaseModel):
+    instruction: str
+
+
+class NoteRequest(BaseModel):
+    title: str
+    content: str
+
+
+class ConversationRequest(BaseModel):
+    title: str = "New conversation"
+
+
+class MessageRequest(BaseModel):
+    message: str
+
+
+class DriveApprovalRequest(BaseModel):
+    approval_id: str
+    option_value: str
+
+
+# --------------------------------------------------
+# RESPONSE FORMATTERS
+# --------------------------------------------------
+
+def format_task(task):
+
+    status_map = {
+        "Running": "running",
+        "Completed": "completed",
+        "Partially Completed": "partial",
+        "Failed": "failed",
+        "Waiting for Input": "waiting_for_user",
+        "Cancelled": "cancelled"
+    }
+
+    return {
+        "id": task[0],
+        "description": task[1],
+        "status": status_map.get(
+            task[2],
+            task[2].lower()
+        ),
+        "response": task[3],
+        "createdAt": task[4] if len(task) > 4 else None,
+        "completedAt": task[5] if len(task) > 5 else None
+    }
+
+
+def format_scheduled_task(task):
+
+    status_map = {
+        "Scheduled": "scheduled",
+        "Running": "running",
+        "Completed": "completed",
+        "Failed": "failed",
+        "Cancelled": "cancelled"
+    }
+
+    return {
+        "id": task[0],
+        "instruction": task[1],
+        "scheduledAt": task[2],
+        "status": status_map.get(
+            task[3],
+            task[3].lower()
+        ),
+        "result": task[4],
+        "createdAt": task[5],
+        "completedAt": task[6]
+    }
+
+
+def format_note(note):
+
+    return {
+        "id": note[0],
+        "title": note[1],
+        "content": note[2],
+        "createdAt": note[3] if len(note) > 3 else None
+    }
+
+
+def format_script(script):
+
+    return {
+        "id": script[0],
+        "title": script[1],
+        "version": script[2],
+        "content": script[3],
+        "createdAt": script[4] if len(script) > 4 else None
+    }
+
+
+def format_conversation(conversation):
+
+    return {
+        "id": conversation[0],
+        "title": conversation[1],
+        "status": conversation[2],
+        "createdAt": conversation[3],
+        "updatedAt": conversation[4]
+    }
+
+
+def format_activity(activity):
+
+    return {
+        "id": activity["id"],
+        "taskId": activity["task_id"],
+        "tool": activity["tool"],
+        "arguments": activity["arguments"],
+        "result": activity["result"],
+        "status": activity["status"],
+        "createdAt": activity["created_at"]
+    }
+
+
+# --------------------------------------------------
+# STREAMING HELPER
+# --------------------------------------------------
+
+def create_agent_stream(
+    instruction,
+    conversation_id=None
+):
+
+    event_queue = Queue()
+    finished = object()
+
+    cancel_event = Event()
+
+    # Register this run before starting its worker.
+    if conversation_id is not None:
+
+        with active_runs_lock:
+
+            if conversation_id in active_runs:
+
+                raise HTTPException(
+                    status_code=409,
+                    detail="An agent is already running in this conversation."
+                )
+
+            active_runs[conversation_id] = cancel_event
+
+    def progress_callback(event):
+
+        event_queue.put(event)
+
+    def execute_agent():
+
+        try:
+
+            result = run_agent(
+                instruction,
+                on_progress=progress_callback,
+                conversation_id=conversation_id,
+                cancel_event=cancel_event
+            )
+
+            event_queue.put({
+                "type": "result",
+                "result": result
+            })
+
+        except Exception as error:
+
+            event_queue.put({
+                "type": "failed",
+                "title": "Backend error",
+                "detail": str(error)
+            })
+
+        finally:
+
+            # Remove only this run's cancellation event.
+            if conversation_id is not None:
+
+                with active_runs_lock:
+
+                    if active_runs.get(conversation_id) is cancel_event:
+                        active_runs.pop(conversation_id, None)
+
+            event_queue.put(finished)
+
+    async def event_generator():
+
+        worker = Thread(
+            target=execute_agent,
+            daemon=True
+        )
+
+        worker.start()
+
+        try:
+
+            while True:
+
+                try:
+
+                    event = await asyncio.to_thread(
+                        event_queue.get,
+                        True,
+                        1
+                    )
+
+                except Empty:
+
+                    yield ": keep-alive\n\n"
+                    continue
+
+                if event is finished:
+                    break
+
+                yield (
+                    "data: "
+                    + json.dumps(
+                        event,
+                        ensure_ascii=False,
+                        default=str
+                    )
+                    + "\n\n"
+                )
+
+        finally:
+            # The agent worker is allowed to finish independently.
+            # A disconnected browser does not silently cancel its task.
+            pass
+
+    return StreamingResponse(
+        event_generator(),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache",
+            "Connection": "keep-alive",
+            "X-Accel-Buffering": "no"
+        }
+    )
+
+
+# --------------------------------------------------
+# HOME
+# --------------------------------------------------
+
+@app.get("/")
+def home():
+
+    return {
+        "message": "Automation Agent API is running"
+    }
+
+
+# --------------------------------------------------
+# EXISTING TASK ENDPOINTS
+# --------------------------------------------------
+
+@app.post("/api/tasks")
+def create_task_endpoint(request: TaskRequest):
+
+    instruction = request.instruction.strip()
+
+    if not instruction:
+        raise HTTPException(
+            status_code=400,
+            detail="Task instruction cannot be empty."
+        )
+
+    run_agent(instruction)
+
+    tasks = fetch_tasks()
+
+    if not tasks:
+        raise HTTPException(
+            status_code=500,
+            detail="Task could not be retrieved."
+        )
+
+    return format_task(tasks[0])
+
+
+@app.post("/api/tasks/stream")
+async def create_task_stream(request: TaskRequest):
+
+    instruction = request.instruction.strip()
+
+    if not instruction:
+        raise HTTPException(
+            status_code=400,
+            detail="Task instruction cannot be empty."
+        )
+
+    return create_agent_stream(instruction)
+
+
+@app.get("/api/tasks")
+def get_tasks():
+
+    tasks = fetch_tasks()
+
+    return [
+        format_task(task)
+        for task in tasks
+    ]
+
+
+# --------------------------------------------------
+# CONVERSATION ENDPOINTS
+# --------------------------------------------------
+
+@app.post("/api/conversations")
+def new_conversation(request: ConversationRequest):
+
+    title = request.title.strip()
+
+    if not title:
+        title = "New conversation"
+
+    conversation_id = create_conversation(title)
+
+    conversation = fetch_conversation(
+        conversation_id
+    )
+
+    return format_conversation(conversation)
+
+
+@app.get("/api/conversations")
+def get_conversations():
+
+    conversations = fetch_conversations()
+
+    return [
+        format_conversation(conversation)
+        for conversation in conversations
+    ]
+
+
+@app.get("/api/conversations/{conversation_id}")
+def get_conversation_details(conversation_id: int):
+
+    conversation = fetch_conversation(
+        conversation_id
+    )
+
+    if not conversation:
+
+        raise HTTPException(
+            status_code=404,
+            detail="Conversation not found."
+        )
+
+    messages = fetch_conversation_messages(
+        conversation_id
+    )
+
+    activities = fetch_conversation_activity(
+        conversation_id
+    )
+
+    with active_runs_lock:
+        is_running = conversation_id in active_runs
+
+    pending_approvals = get_pending_drive_approvals(conversation_id)
+
+    return {
+        "conversation": format_conversation(conversation),
+        "messages": messages,
+        "activities": [
+            format_activity(activity)
+            for activity in activities
+        ],
+        "isRunning": is_running,
+        "pendingApprovals": pending_approvals
+    }
+
+
+@app.post("/api/conversations/{conversation_id}/messages/stream")
+async def send_conversation_message(
+    conversation_id: int,
+    request: MessageRequest
+):
+
+    message = request.message.strip()
+
+    if not message:
+
+        raise HTTPException(
+            status_code=400,
+            detail="Message cannot be empty."
+        )
+
+    conversation = fetch_conversation(
+        conversation_id
+    )
+
+    if not conversation:
+
+        raise HTTPException(
+            status_code=404,
+            detail="Conversation not found."
+        )
+
+    # Reject another message if this conversation is busy.
+    with active_runs_lock:
+
+        if conversation_id in active_runs:
+
+            raise HTTPException(
+                status_code=409,
+                detail="An agent is already running in this conversation."
+            )
+
+    conversation_title = None
+    if conversation[1] == "New conversation":
+        conversation_title = conversation_title_from_message(message)
+
+    update_conversation(
+        conversation_id,
+        "active",
+        title=conversation_title
+    )
+
+    return create_agent_stream(
+        message,
+        conversation_id=conversation_id
+    )
+
+
+@app.post("/api/conversations/{conversation_id}/approvals/drive")
+def respond_to_drive_approval(
+    conversation_id: int,
+    request: DriveApprovalRequest
+):
+    conversation = fetch_conversation(conversation_id)
+    if not conversation:
+        raise HTTPException(
+            status_code=404,
+            detail="Conversation not found."
+        )
+
+    resolved = resolve_drive_approval(
+        conversation_id,
+        request.approval_id,
+        request.option_value
+    )
+    if not resolved:
+        raise HTTPException(
+            status_code=404,
+            detail="This Drive approval is no longer active."
+        )
+
+    return {"success": True}
+
+
+@app.post("/api/conversations/{conversation_id}/stop")
+def stop_conversation(conversation_id: int):
+
+    conversation = fetch_conversation(
+        conversation_id
+    )
+
+    if not conversation:
+
+        raise HTTPException(
+            status_code=404,
+            detail="Conversation not found."
+        )
+
+    with active_runs_lock:
+
+        cancel_event = active_runs.get(
+            conversation_id
+        )
+
+        if cancel_event is None:
+
+            return {
+                "success": False,
+                "message": "No active agent run was found."
+            }
+
+        cancel_event.set()
+
+    return {
+        "success": True,
+        "message": "Stop requested. The agent will stop at its next safe checkpoint."
+    }
+
+
+# --------------------------------------------------
+# SCHEDULED TASKS
+# --------------------------------------------------
+
+@app.get("/api/scheduled-tasks")
+def get_scheduled_tasks():
+
+    tasks = fetch_scheduled_tasks()
+
+    return [
+        format_scheduled_task(task)
+        for task in tasks
+    ]
+
+
+# --------------------------------------------------
+# NOTES
+# --------------------------------------------------
+
+@app.get("/api/notes")
+def get_notes():
+
+    notes = fetch_notes()
+
+    return [
+        format_note(note)
+        for note in notes
+    ]
+
+
+@app.post("/api/notes")
+def create_note(request: NoteRequest):
+
+    title = request.title.strip()
+    content = request.content.strip()
+
+    if not title or not content:
+
+        raise HTTPException(
+            status_code=400,
+            detail="Title and content are required."
+        )
+
+    save_note(title, content)
+
+    notes = fetch_notes()
+
+    if not notes:
+
+        raise HTTPException(
+            status_code=500,
+            detail="Note was saved but could not be retrieved."
+        )
+
+    return format_note(notes[-1])
+
+
+# --------------------------------------------------
+# SCRIPTS
+# --------------------------------------------------
+
+@app.get("/api/scripts")
+def get_scripts():
+
+    scripts = fetch_scripts()
+
+    return [
+        format_script(script)
+        for script in scripts
+    ]

@@ -1,0 +1,338 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - link "Sachin S V" [ref=f1e5]:
+      - /url: "#home"
+    - generic [ref=f1e6]:
+      - generic [ref=f1e7]: Software Engineer
+      - generic [ref=f1e8]: Available for interesting problems
+    - button "Open menu" [ref=f1e9] [cursor=pointer]
+  - generic [aria-hidden]:
+    - complementary:
+      - paragraph:
+        - generic: "00"
+        - text: Site index
+      - navigation:
+        - link:
+          - /url: "#home"
+          - text: Index
+        - link:
+          - /url: "#about"
+          - text: About
+        - link:
+          - /url: "#work"
+          - text: Projects
+        - link:
+          - /url: "#practice"
+          - text: Expertise
+        - link:
+          - /url: "#leetcode"
+          - text: LeetCode
+        - link:
+          - /url: "#experience"
+          - text: Experience
+        - link:
+          - /url: "#experiments"
+          - text: Beyond Engineering
+        - link:
+          - /url: "#contact"
+          - text: Contact
+      - generic:
+        - link:
+          - /url: https://github.com/SachinSv07
+          - text: GitHub
+        - link:
+          - /url: https://www.linkedin.com/in/sachin-sv-
+          - text: LinkedIn
+        - link:
+          - /url: https://www.instagram.com/madmaxzin/
+          - text: Instagram
+  - main [ref=f1e11]:
+    - generic [ref=f1e12]:
+      - generic [ref=f1e14]:
+        - paragraph [ref=f1e15]: Software Engineer / Product-minded Developer
+        - heading [level=1] [ref=f1e16]:
+          - generic "I engineer ideas" [ref=f1e17]:
+            - generic [aria-hidden] [ref=f1e18]: I
+            - generic [aria-hidden] [ref=f1e19]: engineer
+            - generic [aria-hidden] [ref=f1e20]: ideas
+          - emphasis [ref=f1e21]:
+            - generic "into reality." [ref=f1e22]:
+              - generic [aria-hidden] [ref=f1e23]: into
+              - generic [aria-hidden] [ref=f1e24]: reality.
+        - paragraph [ref=f1e25]: I build software across interfaces, APIs, and backend systems, turning ideas and real-world problems into useful products.
+      - generic [ref=f1e26]:
+        - generic [ref=f1e29]:
+          - img "Portrait of Sachin S V" [ref=f1e30]
+          - generic [ref=f1e31]: BUILTWITH CURIOSITY
+        - generic [ref=f1e33]: 01 / Sachin S VSoftware Engineering / Product Development
+      - generic [ref=f1e34]:
+        - generic [ref=f1e35]: Scroll to inspect
+        - generic [ref=f1e36]: 01 — 05
+    - generic [ref=f1e38]:
+      - generic [ref=f1e39]:
+        - text: Software engineering
+        - generic [ref=f1e40]: +
+      - generic [ref=f1e41]:
+        - text: Product development
+        - generic [ref=f1e42]: +
+      - generic [ref=f1e43]:
+        - text: Backend systems
+        - generic [ref=f1e44]: +
+      - generic [ref=f1e45]:
+        - text: Problem solving
+        - generic [ref=f1e46]: +
+      - generic [ref=f1e47]:
+        - text: Build / test / improve
+        - generic [ref=f1e48]: +
+      - generic [ref=f1e49]:
+        - text: Software engineering
+        - generic [ref=f1e50]: +
+      - generic [ref=f1e51]:
+        - text: Product development
+        - generic [ref=f1e52]: +
+      - generic [ref=f1e53]:
+        - text: Backend systems
+        - generic [ref=f1e54]: +
+      - generic [ref=f1e55]:
+        - text: Problem solving
+        - generic [ref=f1e56]: +
+      - generic [ref=f1e57]:
+        - text: Build / test / improve
+        - generic [ref=f1e58]: +
+    - generic [ref=f1e59]:
+      - generic [ref=f1e60]:
+        - paragraph [ref=f1e62]:
+          - generic [ref=f1e63]: "01"
+          - text: About
+        - generic [ref=f1e64]:
+          - paragraph [ref=f1e65]:
+            - generic "I am a Software Engineer interested in designing and building software that solves meaningful problems." [ref=f1e66]:
+              - generic [aria-hidden] [ref=f1e67]: I
+              - generic [aria-hidden] [ref=f1e68]: am
+              - generic [aria-hidden] [ref=f1e69]: a
+              - generic [aria-hidden] [ref=f1e70]: Software
+              - generic [aria-hidden] [ref=f1e71]: Engineer
+              - generic [aria-hidden] [ref=f1e72]: interested
+              - generic [aria-hidden] [ref=f1e73]: in
+              - generic [aria-hidden] [ref=f1e74]: designing
+              - generic [aria-hidden] [ref=f1e75]: and
+              - generic [aria-hidden] [ref=f1e76]: building
+              - generic [aria-hidden] [ref=f1e77]: software
+              - generic [aria-hidden] [ref=f1e78]: that
+              - generic [aria-hidden] [ref=f1e79]: solves
+              - generic [aria-hidden] [ref=f1e80]: meaningful
+              - generic [aria-hidden] [ref=f1e81]: problems.
+          - paragraph [ref=f1e82]: I enjoy working across the stack, from building intuitive user interfaces to developing backend services, integrating APIs, and working with databases. My approach is driven by curiosity, experimentation, and problem-solving. I like understanding how systems work beneath the surface and turning ideas into functional products.
+          - generic [ref=f1e83]:
+            - generic [ref=f1e84]: Understand
+            - generic [ref=f1e86]: Design
+            - generic [ref=f1e88]: Build
+            - generic [ref=f1e90]: Test
+            - generic [ref=f1e92]: Improve
+          - link "View resume" [ref=f1e93]:
+            - /url: /resume.pdf
+      - generic [ref=f1e97]:
+        - generic [ref=f1e98]: Engineering principle
+        - strong [ref=f1e99]: Understand the problem.Design with purpose.Build with precision.
+        - generic [ref=f1e100]: 01 / 03
+    - generic [ref=f1e101]:
+      - generic [ref=f1e102]:
+        - paragraph [ref=f1e103]:
+          - generic [ref=f1e104]: "02"
+          - text: Selected Projects
+        - generic [ref=f1e105]: Selected engineering work
+      - generic [ref=f1e106]:
+        - generic [ref=f1e107]:
+          - generic "LIVO demo" [ref=f1e109]
+          - generic [ref=f1e110]:
+            - generic [ref=f1e111]:
+              - paragraph [ref=f1e112]: AI / OPERATIONS
+              - heading "LIVO" [level=2] [ref=f1e113]
+            - generic [ref=f1e114]: 01 / 04
+          - paragraph [ref=f1e115]: An AI-powered hotel operations platform that connects guest requests with the right staff through voice interactions and automated workflows.
+          - paragraph [ref=f1e116]:
+            - strong [ref=f1e117]: Contribution
+            - text: Worked on backend integrations and request-processing workflows connecting an AI voice agent, Supabase, and staff notification systems.
+          - generic [ref=f1e118]:
+            - generic [ref=f1e119]: AI voice agent
+            - generic [ref=f1e120]: Supabase
+            - generic [ref=f1e121]: Telegram
+            - generic [ref=f1e122]: React
+        - generic [ref=f1e123]:
+          - paragraph [ref=f1e124]: Project index
+          - button "01 LIVO AI / OPERATIONS" [ref=f1e125] [cursor=pointer]:
+            - generic [ref=f1e126]: "01"
+            - strong [ref=f1e127]: LIVO
+            - generic [ref=f1e128]: AI / OPERATIONS
+          - button "02 AI Traffic Signal COMPUTER VISION" [ref=f1e132] [cursor=pointer]:
+            - generic [ref=f1e133]: "02"
+            - strong [ref=f1e134]: AI Traffic Signal
+            - generic [ref=f1e135]: COMPUTER VISION
+          - button "03 Knowledge Base Generator AUTOMATION / FULL STACK" [ref=f1e139] [cursor=pointer]:
+            - generic [ref=f1e140]: "03"
+            - strong [ref=f1e141]: Knowledge Base Generator
+            - generic [ref=f1e142]: AUTOMATION / FULL STACK
+          - button "04 SentinelAI TELEMETRY / AI" [ref=f1e146] [cursor=pointer]:
+            - generic [ref=f1e147]: "04"
+            - strong [ref=f1e148]: SentinelAI
+            - generic [ref=f1e149]: TELEMETRY / AI
+          - paragraph [ref=f1e153]: Project links are added as they become public. No invented outcomes, only work in progress and real decisions.
+    - generic [ref=f1e154]:
+      - generic [ref=f1e155]:
+        - paragraph [ref=f1e157]:
+          - generic [ref=f1e158]: "03"
+          - text: Technical Expertise
+        - generic [ref=f1e159]:
+          - paragraph [ref=f1e160]: Technologies and concepts I use to design, develop, and improve software.
+          - tablist "Technology groups" [ref=f1e161]:
+            - tab "Languages" [selected] [ref=f1e162] [cursor=pointer]
+            - tab "Frontend" [ref=f1e163] [cursor=pointer]
+            - tab "Backend" [ref=f1e164] [cursor=pointer]
+            - tab "Data" [ref=f1e165] [cursor=pointer]
+            - tab "Tools" [ref=f1e166] [cursor=pointer]
+            - tab "Concepts" [ref=f1e167] [cursor=pointer]
+          - generic [ref=f1e168]:
+            - generic [ref=f1e169]: "01"
+            - heading "Languages" [level=2] [ref=f1e170]
+            - generic [ref=f1e171]:
+              - generic [ref=f1e172]: /C
+              - generic [ref=f1e173]: /C++
+              - generic [ref=f1e174]: /Python
+              - generic [ref=f1e175]: /JavaScript
+      - generic [ref=f1e176]: “The interesting part is rarely the tool. It is the decision about where the tool belongs.”
+    - generic [ref=f1e177]:
+      - generic [ref=f1e178]:
+        - paragraph [ref=f1e179]:
+          - generic [ref=f1e180]: "04"
+          - text: LeetCode Practice
+        - generic [ref=f1e181]: Consistent problem solving
+      - generic [ref=f1e182]:
+        - generic [ref=f1e183]:
+          - generic [ref=f1e184]:
+            - strong [ref=f1e185]: "473"
+            - generic [ref=f1e186]: submissions in the past one year
+          - generic [ref=f1e189]:
+            - generic [ref=f1e190]: "Total active days: 186"
+            - generic [ref=f1e191]: "Max streak: 43"
+            - combobox "Activity period" [ref=f1e192]:
+              - option "Current" [selected]
+              - option "Previous year"
+        - generic [ref=f1e193]:
+          - generic [ref=f1e194]:
+            - generic [ref=f1e195]: All
+            - strong [ref=f1e196]: "378"
+          - generic [ref=f1e197]:
+            - generic [ref=f1e198]: Easy
+            - strong [ref=f1e199]: "136"
+          - generic [ref=f1e200]:
+            - generic [ref=f1e201]: Medium
+            - strong [ref=f1e202]: "180"
+          - generic [ref=f1e203]:
+            - generic [ref=f1e204]: Hard
+            - strong [ref=f1e205]: "62"
+        - generic "LeetCode submission activity for the past year" [ref=f1e206]:
+          - generic [ref=f1e207]:
+            - generic [ref=f1e208]: Nov
+            - generic [ref=f1e251]: Dec
+            - generic [ref=f1e294]: Jan
+            - generic [ref=f1e329]: Feb
+            - generic [ref=f1e372]: Mar
+            - generic [ref=f1e407]: Apr
+            - generic [ref=f1e450]: May
+            - generic [ref=f1e485]: Jun
+            - generic [ref=f1e528]: Jul
+            - generic [ref=f1e563]: Aug
+            - generic [ref=f1e606]: Sep
+            - generic [ref=f1e641]: Oct
+        - generic [ref=f1e668]:
+          - link "View LeetCode profile" [ref=f1e669]:
+            - /url: https://leetcode.com/u/Sachinsv/
+          - generic [ref=f1e673]: Snapshot fallback
+          - generic [ref=f1e674]:
+            - text: "10"
+            - generic [ref=f1e675]: ◇
+    - generic [ref=f1e676]:
+      - generic [ref=f1e677]:
+        - paragraph [ref=f1e678]:
+          - generic [ref=f1e679]: "05"
+          - text: Experience & Professional Development
+        - generic [ref=f1e680]: Training, internships, active study
+      - generic [ref=f1e681]:
+        - generic [ref=f1e682]:
+          - generic [ref=f1e683]: "01"
+          - generic [ref=f1e684]: WEB / DEV
+          - generic [ref=f1e685]:
+            - heading "Web Development Training / Internship" [level=3] [ref=f1e686]
+            - paragraph [ref=f1e687]: Nxtlogic
+          - generic [ref=f1e688]: "2025"
+        - generic [ref=f1e689]:
+          - generic [ref=f1e690]: "02"
+          - generic [ref=f1e691]: AI / ML
+          - generic [ref=f1e692]:
+            - heading "Artificial Intelligence & Machine Learning Internship" [level=3] [ref=f1e693]
+            - paragraph [ref=f1e694]: LST Software Solutions
+          - generic [ref=f1e695]: "2025"
+      - generic [ref=f1e696]:
+        - generic [ref=f1e697]: Continuing study
+        - paragraph [ref=f1e698]: NVIDIA CUDA Python
+        - button "Next certification" [ref=f1e699] [cursor=pointer]
+    - generic [ref=f1e703]:
+      - generic [ref=f1e704]:
+        - paragraph [ref=f1e705]:
+          - generic [ref=f1e706]: "06"
+          - text: Beyond Engineering
+        - generic [ref=f1e707]: Creative interests beyond software development
+      - generic [ref=f1e708]:
+        - generic [ref=f1e709]:
+          - text: Beyond code
+          - heading "Engineering is built on curiosity." [level=2] [ref=f1e710]
+        - generic [ref=f1e712]:
+          - generic [ref=f1e713]:
+            - generic [ref=f1e714]: "01"
+            - strong [ref=f1e715]: Music
+          - generic [ref=f1e716]:
+            - generic [ref=f1e717]: "02"
+            - strong [ref=f1e718]: Graphic design
+          - generic [ref=f1e719]:
+            - generic [ref=f1e720]: "03"
+            - strong [ref=f1e721]: Content creation
+          - generic [ref=f1e722]:
+            - generic [ref=f1e723]: "04"
+            - strong [ref=f1e724]: Exploring new technologies
+          - generic [ref=f1e725]:
+            - generic [ref=f1e726]: "05"
+            - strong [ref=f1e727]: Building experimental projects
+      - generic [ref=f1e728]:
+        - generic [ref=f1e729]: In the mix
+        - strong [ref=f1e730]: HackCrux
+        - strong [ref=f1e731]: Meta PyTorch OpenEnv x Scaler
+        - strong [ref=f1e732]: HackZ24
+        - strong [ref=f1e733]: Code Cubicle 5.0
+    - generic [ref=f1e734]:
+      - generic [ref=f1e735]: LET'S BUILD
+      - paragraph [ref=f1e736]:
+        - generic [ref=f1e737]: "07"
+        - text: Contact
+      - generic [ref=f1e738]:
+        - heading [level=2] [ref=f1e739]:
+          - text: Let's build
+          - emphasis [ref=f1e740]: something meaningful.
+        - paragraph [ref=f1e741]: I'm interested in challenging engineering problems, thoughtful collaborations, and opportunities to build useful software. If you have an idea worth exploring, let's talk.
+        - generic [ref=f1e742]:
+          - link "Send an email" [ref=f1e743]:
+            - /url: mailto:sachin246cr7@gmail.com
+          - button "Copy email" [ref=f1e747] [cursor=pointer]
+      - generic [ref=f1e751]:
+        - generic [ref=f1e752]: sachin246cr7@gmail.com
+        - generic [ref=f1e753]:
+          - link "GitHub" [ref=f1e754]:
+            - /url: https://github.com/SachinSv07
+          - link "LinkedIn" [ref=f1e755]:
+            - /url: https://www.linkedin.com/in/sachin-sv-
+          - link "Instagram" [ref=f1e756]:
+            - /url: https://www.instagram.com/madmaxzin/
+  - contentinfo [ref=f1e757]:
+    - generic [ref=f1e758]: © 2026 Sachin S V
+    - generic [ref=f1e759]: Designed and developed with curiosity and care
+    - link "Back to top ↑" [ref=f1e760]:
+      - /url: "#home"

@@ -1,25 +1,33 @@
-# Automation Agent: Frontend
+# Automation Agent Frontend
 
-Frontend-only foundation for the Personal Automation Agent. It uses mock data and does not run any tasks.
+The React and Vite frontend for the Personal Automation Agent. It communicates with the FastAPI backend through `src/services/api.js`.
 
 ## Run
+
+Start the backend from the repository root:
+
+```powershell
+.\venv\Scripts\python.exe -m uvicorn automation_agent.server:app --reload
+```
+
+Then, from `frontend/`, install dependencies and start Vite:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Build with `npm run build`.
+The frontend runs at `http://localhost:5173` and the backend API at `http://127.0.0.1:8000`.
 
-## Structure
+Create a production build with:
 
-- `src/pages`: Overview, Task History, Notes, Scripts
-- `src/components`: Sidebar, TaskInput, TaskList, TaskItem, StatusIndicator, EmptyState, plus Modal and TaskDetails
-- `src/services/api.js`: the only place that touches data. Each function lists the FastAPI endpoint it will call.
-- `src/data/mockData.js`: mock data, to be removed once the API is connected
+```bash
+npm run build
+```
 
-## Connecting the FastAPI backend
+## Main Source Areas
 
-1. Replace the function bodies in `src/services/api.js` with `fetch` calls (return shapes should stay the same).
-2. Add a dev proxy in `vite.config.js`: `server: { proxy: { '/api': 'http://localhost:8000' } }`.
-3. Task status values used by the UI: `running`, `completed`, `partial`, `failed`.
+- `src/pages`: Chat, Task History, Notes, and Scripts views
+- `src/components`: shared navigation, chat, task, status, and dialog components
+- `src/services/api.js`: FastAPI requests and streamed chat responses
+- `src/data/mockData.js`: legacy sample data; current views use the API instead

@@ -1,0 +1,195 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - heading [level=1] [aria-hidden] [ref=e7]: Cheap flight booking from anywhere, to everywhere
+      - generic [ref=e9]:
+        - generic [ref=e13]:
+          - generic [ref=e14]:
+            - link "Skyscanner" [ref=e16] [cursor=pointer]:
+              - /url: /
+            - navigation "User preferences" [ref=e20]:
+              - list [ref=e21]:
+                - listitem [ref=e22]:
+                  - link "Help" [ref=e23] [cursor=pointer]:
+                    - /url: https://help.skyscanner.net/hc/en-gb?skyCurrency=currency_inr&skyLanguage=lang_en&skyMarket=in_skyscanner
+                - listitem [ref=e25]:
+                  - button "English (UK) IN India ₹ INR" [ref=e27] [cursor=pointer]:
+                    - generic [ref=e28]:
+                      - generic [ref=e29]: English (UK)
+                      - img "IN" [ref=e30]
+                      - generic [ref=e31]: India
+                      - generic [ref=e32]: ₹ INR
+                - listitem [ref=e33]:
+                  - link "Saved flights, hotels and cars" [ref=e34] [cursor=pointer]:
+                    - /url: /profile/saved
+                - listitem [ref=e37]:
+                  - button "Log in" [ref=e38] [cursor=pointer]
+          - navigation "Navigation Tabs" [ref=e41]:
+            - tablist [ref=e42]:
+              - tab "Flights" [selected] [ref=e43] [cursor=pointer]
+              - tab "Stays" [ref=e50] [cursor=pointer]
+              - tab "Cars" [ref=e56] [cursor=pointer]
+        - heading "Millions of cheap flights. One simple search." [level=2] [ref=e64]
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - generic [ref=e70]:
+              - button "Select trip type, Return selected" [ref=e72] [cursor=pointer]:
+                - generic [ref=e73]: Return
+              - generic [ref=e77]: Return selected
+            - button "Bags" [ref=e82] [cursor=pointer]
+          - generic [ref=e89]:
+            - generic [ref=e92]:
+              - group "origin" [ref=e93]:
+                - generic [ref=e95]:
+                  - generic [ref=e98] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e99]: From
+                    - generic [ref=e100]: Enter the city you're flying from, or choose from the options below
+                    - combobox "Chennai (MAA)" [ref=e102]
+                  - generic [ref=e103]: selected
+                - generic [ref=e106] [cursor=pointer]:
+                  - generic [ref=e108]: Add nearby airports
+                  - checkbox "Add nearby airports" [ref=e109]
+              - generic [ref=e111] [cursor=pointer]:
+                - generic [ref=e113]: Direct flights
+                - checkbox "Direct flights" [ref=e114]
+            - generic [ref=e115]:
+              - button "Swap origin and destination" [ref=e118]
+              - group "destination" [ref=e126]:
+                - generic [ref=e128]:
+                  - generic [ref=e131] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e132]: To
+                    - generic [ref=e133]: . Enter your destination, or choose from the options below
+                    - combobox "Country, city or airport" [ref=e135]
+                  - generic [ref=e136]: selected
+                - generic [ref=e139] [cursor=pointer]:
+                  - generic [ref=e141]: Add nearby airports
+                  - checkbox "Add nearby airports" [ref=e142]
+            - generic [ref=e143]:
+              - button "Please select your departure date" [ref=e146] [cursor=pointer]:
+                - generic [ref=e147]: Depart
+                - generic [ref=e149]: Add date
+              - button "Add date. Or skip if you're travelling one way." [ref=e153] [cursor=pointer]:
+                - generic [ref=e154]: Return
+                - generic [ref=e156]: Add date
+            - generic [ref=e158]:
+              - button "Travellers and cabin class 1 Adult, Economy" [ref=e160] [cursor=pointer]:
+                - generic [ref=e161]: Travellers and cabin class
+                - generic [ref=e163]: 1 Adult, Economy
+              - generic [ref=e164]: Travellers and cabin class, 1 Adult, Economy
+            - button "Search" [ref=e166] [cursor=pointer]
+      - generic [ref=e167]:
+        - generic [ref=e172]:
+          - link "Search with AI" [ref=e174] [cursor=pointer]:
+            - /url: /search-with-ai
+          - link "Stays" [ref=e183] [cursor=pointer]:
+            - /url: /hotels
+          - link "Car hire" [ref=e192] [cursor=pointer]:
+            - /url: /carhire
+          - link "Explore everywhere" [ref=e202] [cursor=pointer]:
+            - /url: "#"
+        - link "You don't need to know a guy. Search top travel sites in one place.. Search now" [ref=e213] [cursor=pointer]:
+          - generic [ref=e215]:
+            - heading [level=2] [ref=e216]: You don't need to know a guy
+            - paragraph [ref=e217]: Search top travel sites in one place.
+            - button [ref=e218]: Search now
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - generic [ref=e222]:
+              - heading "Booking flights with Skyscanner" [level=2] [ref=e224]
+              - generic [ref=e225]:
+                - generic [ref=e227]:
+                  - heading [level=3] [ref=e229]:
+                    - button "How does Skyscanner work?" [ref=e230] [cursor=pointer]
+                  - heading [level=3] [ref=e238]:
+                    - button "How can I find the cheapest flight using Skyscanner?" [ref=e239] [cursor=pointer]
+                  - heading [level=3] [ref=e247]:
+                    - button "Where should I book a flight to right now?" [ref=e248] [cursor=pointer]
+                  - heading [level=3] [ref=e256]:
+                    - button "Do I book my flight with Skyscanner?" [ref=e257] [cursor=pointer]
+                  - heading [level=3] [ref=e265]:
+                    - button "What happens after I have booked my flight?" [ref=e266] [cursor=pointer]
+                - generic [ref=e274]:
+                  - heading [level=3] [ref=e276]:
+                    - button "Does Skyscanner do hotels too?" [ref=e277] [cursor=pointer]
+                  - heading [level=3] [ref=e285]:
+                    - button "What about car hire?" [ref=e286] [cursor=pointer]
+                  - heading [level=3] [ref=e294]:
+                    - button "What’s a Price Alert?" [ref=e295] [cursor=pointer]
+                  - heading [level=3] [ref=e303]:
+                    - button "Can I book a flexible flight ticket?" [ref=e304] [cursor=pointer]
+                  - heading [level=3] [ref=e312]:
+                    - button "Can I book flights that emit less CO₂?" [ref=e313] [cursor=pointer]
+            - heading [level=3] [ref=e323]:
+              - button "Our international sites" [ref=e324] [cursor=pointer]
+          - generic [ref=e332]:
+            - heading "Start planning your adventure" [level=3] [ref=e334]
+            - generic [ref=e338]:
+              - checkbox "Airport" [checked] [ref=e339] [cursor=pointer]
+              - checkbox "City" [ref=e340] [cursor=pointer]
+              - checkbox "Region" [ref=e341] [cursor=pointer]
+              - checkbox "Country" [ref=e342] [cursor=pointer]
+            - generic [ref=e343]:
+              - generic [ref=e344]:
+                - link "Cheap car hire at Kochi Airport" [ref=e346] [cursor=pointer]:
+                  - /url: https://www.skyscanner.co.in/car-hire-from/cok/car-hire-from-kochi-airport.html
+                - link "Best car hire at Kuwait Airport" [ref=e348] [cursor=pointer]:
+                  - /url: https://www.skyscanner.co.in/car-hire-from/kwi/car-hire-from-kuwait-airport.html
+                - link "Hotels near Varanasi Airport" [ref=e350] [cursor=pointer]:
+                  - /url: https://www.skyscanner.co.in/hotels/india/varanasi-hotels/near-varanasi/ai-128667716
+                - link "Kolkata Airport car hire" [ref=e352] [cursor=pointer]:
+                  - /url: https://www.skyscanner.co.in/car-hire-from/ccu/car-hire-from-kolkata-airport.html
+                - link "Hotels near Leh Airport" [ref=e354] [cursor=pointer]:
+                  - /url: https://www.skyscanner.co.in/hotels/india/leh-hotels/near-leh/ai-128668380
+                - link "Cheap return flights to Goa Dabolim" [ref=e356] [cursor=pointer]:
+                  - /url: https://www.skyscanner.co.in/flights-to/goi/cheap-flights-to-goa-dabolim-airport.html
+                - link "Best car hire at Chandigarh Airport" [ref=e358] [cursor=pointer]:
+                  - /url: https://www.skyscanner.co.in/car-hire-from/ixc/car-hire-from-chandigarh-airport.html
+                - link "Phu Quoc Airport car hire" [ref=e360] [cursor=pointer]:
+                  - /url: https://www.skyscanner.co.in/car-hire-from/pqc/car-hire-from-phu-quoc-airport.html
+                - link "Plane tickets to Hanoi" [ref=e362] [cursor=pointer]:
+                  - /url: https://www.skyscanner.co.in/flights-to/han/cheap-flights-to-hanoi-airport.html
+              - generic [ref=e364]:
+                - button "Previous page" [disabled] [ref=e365]
+                - generic [ref=e370]:
+                  - button "Go to list 1"
+                  - button "Go to list 2" [ref=e371]
+                  - button "Go to list 3" [ref=e372]
+                  - button "Go to list 4" [ref=e373]
+                  - button "Go to list 5" [ref=e374]
+                  - button "Go to list 6" [ref=e375]
+                  - button "Go to list 7" [ref=e376]
+                  - button "Go to list 8" [ref=e377]
+                  - button "Go to list 9" [ref=e378]
+                  - button "Go to list 10" [ref=e379]
+                - button "Next page" [ref=e380] [cursor=pointer]
+    - generic [ref=e385]:
+      - generic [ref=e386]:
+        - button "Regional settings. Language English (United Kingdom). Indian Rupee. Select to change." [ref=e390] [cursor=pointer]:
+          - generic [ref=e392]:
+            - text: India·English (UK)·
+            - generic [ref=e393]:
+              - generic [ref=e394]: ₹
+              - text: INR
+        - generic [ref=e395]:
+          - link "Help" [ref=e396] [cursor=pointer]:
+            - /url: https://help.skyscanner.net/hc/en-gb?skyCurrency=currency_inr&skyLanguage=lang_en&skyMarket=in_skyscanner
+          - link "Privacy Settings" [ref=e397] [cursor=pointer]:
+            - /url: /privacy-settings
+          - link "Log in" [ref=e398] [cursor=pointer]:
+            - /url: /profile
+        - generic [ref=e399]:
+          - link "Cookie policy" [ref=e400] [cursor=pointer]:
+            - /url: https://www.skyscanner.co.in/media/cookie-policy
+          - link "Privacy policy" [ref=e401] [cursor=pointer]:
+            - /url: https://www.skyscanner.co.in/media/privacy-policy
+          - link "Terms of service" [ref=e402] [cursor=pointer]:
+            - /url: /terms-of-service
+          - link "Company Details" [ref=e403] [cursor=pointer]:
+            - /url: /company-details
+        - generic [ref=e404]:
+          - button "Explore" [ref=e407] [cursor=pointer]
+          - button "Company" [ref=e416] [cursor=pointer]
+          - button "Partners" [ref=e425] [cursor=pointer]
+          - button "Trips" [ref=e434] [cursor=pointer]
+          - button "International Sites" [ref=e443] [cursor=pointer]
+      - generic [ref=e450]: © Skyscanner Ltd 2002 – 2026

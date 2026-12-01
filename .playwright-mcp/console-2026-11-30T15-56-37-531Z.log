@@ -1,0 +1,7 @@
+[    1307ms] [WARNING] [GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://idpassets-ping.uefa.com/200.idp.js:1
+[    1309ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://idpassets-ping.uefa.com/200.idp.js:1
+[    2033ms] [WARNING] AG Grid: error #48 Visit https://www.ag-grid.com/react-data-grid/errors/48?_version_=33.3.2&property=Formatter 
+  Alternatively register the ValidationModule to see the full message in the console. @ https://idpassets-ping.uefa.com/200.idp.js:1
+[   14750ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://idpassets-ping.uefa.com/200.idp.js:1

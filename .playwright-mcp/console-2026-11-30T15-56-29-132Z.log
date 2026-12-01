@@ -1,0 +1,7 @@
+[    3721ms] [WARNING] [GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://idpassets-ping.uefa.com/200.idp.js:1
+[    3732ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://idpassets-ping.uefa.com/200.idp.js:1
+[    4341ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://stories.usestoryteller.com/amp/20261014.1/amp-story-player-v0.js:2
+[    4350ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://stories.usestoryteller.com/amp/20261014.1/amp-story-player-v0.js:2
+[    5870ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://stories.usestoryteller.com/amp/20261014.1/rtv/012610141322000/v0/amp-viewer-integration-0.1.js:2

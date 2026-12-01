@@ -1,0 +1,620 @@
+- generic [ref=f2e2]:
+  - banner [ref=f2e4]:
+    - generic [ref=f2e6]:
+      - generic [ref=f2e7]:
+        - button "Guide" [ref=f2e9] [cursor=pointer]
+        - generic [ref=f2e13]:
+          - link "YouTube Home" [ref=f2e14] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f2e20]: IN
+        - button "Skip navigation" [ref=f2e24] [cursor=pointer]
+      - generic [ref=f2e28]:
+        - search [ref=f2e29]:
+          - generic [ref=f2e31]:
+            - combobox "Search" [ref=f2e34]
+            - button "Search" [ref=f2e35] [cursor=pointer]
+        - generic [ref=f2e40]:
+          - button "Search with your voice" [ref=f2e42] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=f2e47]:
+        - button "Settings" [ref=f2e52] [cursor=pointer]
+        - link "Sign in" [ref=f2e56] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540MrBeast&hl=en&ec=65620
+  - navigation [ref=f2e60]:
+    - generic [ref=f2e61]:
+      - link "Home" [ref=f2e63] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=f2e67] [cursor=pointer]:
+        - /url: /shorts/
+      - link "Subscriptions" [ref=f2e71] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "You" [ref=f2e75] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=f2e78]:
+    - main [ref=f2e79]:
+      - generic [ref=f2e86]:
+        - generic [ref=f2e103]:
+          - heading "MrBeast, Verified" [level=1] [ref=f2e105]:
+            - generic [ref=f2e106]: MrBeast
+          - generic [ref=f2e110]:
+            - group [ref=f2e111]:
+              - generic [ref=f2e112]: "@MrBeast"
+            - generic [aria-hidden] [ref=f2e113]: •
+            - group [ref=f2e114]:
+              - generic "529 million subscribers" [ref=f2e115]: 529M subscribers
+              - generic [aria-hidden] [ref=f2e116]: •
+              - generic [ref=f2e117]: 1K videos
+          - generic [ref=f2e119] [cursor=pointer]:
+            - generic [ref=f2e120]: SUBSCRIBE FOR A COOKIE!
+            - button "Description. SUBSCRIBE FOR A COOKIE!...tap for more." [ref=f2e121]:
+              - generic [ref=f2e122]: ...more
+          - generic [ref=f2e123]:
+            - link "Instagram" [ref=f2e128] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IWXRUSmhVMVU1bHM0NkMxN0tzaGJneHxBQnJ0NjltUklqNnNKUnJWNjFfN19XQVpGUEo5Vjg5MmJHTEdkR19mMmZ1d1RLcm03MU44VzlVZzlhbVZqb0hqVy1oQVhNSVdjeHRVZkdKNGV1MEJQZEJzM1BaR3RlM0Z4OWp5&q=https%3A%2F%2Fwww.instagram.com%2Fmrbeast%2F
+            - button "and 2 more links" [ref=f2e133] [cursor=pointer]
+          - generic [ref=f2e134]:
+            - button "Subscribe" [ref=f2e137] [cursor=pointer]
+            - button "Join this channel" [ref=f2e143] [cursor=pointer]:
+              - generic: Join
+        - tablist [ref=f2e150]:
+          - tablist [ref=f2e154]:
+            - tab "Home" [selected] [ref=f2e155] [cursor=pointer]
+            - tab "Videos" [ref=f2e157] [cursor=pointer]
+            - tab "Shorts" [ref=f2e159] [cursor=pointer]
+            - tab "Shows" [ref=f2e161] [cursor=pointer]
+            - tab "Posts" [ref=f2e163] [cursor=pointer]
+            - button "Search" [ref=f2e168] [cursor=pointer]
+      - generic [ref=f2e177]:
+        - generic [ref=f2e184]:
+          - generic [ref=f2e185]:
+            - heading "Drive Around Earth In Lamborghini, Keep It! 49 minutes" [level=3] [ref=f2e186]:
+              - link "Drive Around Earth In Lamborghini, Keep It!" [ref=f2e187] [cursor=pointer]:
+                - /url: /watch?v=6C-xmYnZ_Rc
+            - generic [ref=f2e190]:
+              - generic [ref=f2e191]: 72,775,545 views
+              - generic [ref=f2e192]: •1d ago
+          - generic [ref=f2e193]:
+            - generic [ref=f2e195]:
+              - text: Want a chance to win this Lambo? Download Whatnot, follow me so you get notified when the 100 car giveaway stream starts. We’re streaming live at 11/29 at 2 PM ET and when we hit 1M viewers we’re giving away the Lambo. So tell your friends and family to join too!
+              - link "https://whatnot.com/invite/mrbeast" [ref=f2e196] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IYjdpR2FNb0V5eGdBSmYwc3dQOHBtQ3xBQnJ0NjlsNC1TN184d0UyUGFmbHh2bmlHdVFuWHhKMTQ2MkhfLVFwb2xkNEk0dlhTdXZGYnk3ajNnMjByLWFHMm9ZSXhJUTRSbDU3Nl9vNHo5bXV6aDVyWXMzMDJxMGRDVm9V&q=https%3A%2F%2Fwhatnot.com%2Finvite%2Fmrbeast
+              - text: WhatnotPartner Special thanks to my friends at Starbucks, find your local coffeehouse here 👉
+              - link "https://starbucks.app.link/MrBeast" [ref=f2e197] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWmh3NzNkX250NWl0cTI1N0NyZHM3S3xBQnJ0NjlsbU1TZmpZc0pQVlZYc0Z2RW51VmVpRFYtRlpoNDJCZklYMHpTVXpFdlRTc09FOXpmYjFBQWNTWW5VaEF0VC1VaTNialQ1aHp6SGxZQ04wa1MteDE3cktwZ0s5NUJH&q=https%3A%2F%2Fstarbucks.app.link%2FMrBeast
+              - text: "StarbucksPartner My MrBeast Lab Mega Tech collection is the perfect holiday gift! Shop now at these retailers: Walmart:"
+              - link "https://www.walmart.com/browse/0?face..." [ref=f2e198] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWkg0c0VQYkdybHRVQVNZNEhBLWY3SXxBQnJ0NjluRU5fTnY1UFdfVVhSOHFENk9Wam9JM3ZXT2hQcjRzSGdBYW5iUUtjRm5feGNSQVN1QWVxSkt5SkV6alBvcGZvV2o2Nm5DUGszTWVjNllTNnRIRVIzaVFGTThkbXFa&q=https%3A%2F%2Fwww.walmart.com%2Fbrowse%2F0%3Ffacet%3Dbrand%253AMrBeast%2BLab%26sort%3Dnew
+              - text: "Target:"
+              - link "https://www.target.com/b/mrbeast-lab/..." [ref=f2e199] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWU5CaFF6azhHVGlHVDVqNVR3VWJOY3xBQnJ0NjltU0VUQUMwb2E3bV82LTdZNlZMRDYyZHNPZUVuallSMW5ieC1zcnE0a3Fad3VfbC1KUzlxMnpPWFA5cXhiTjk1LXNzaTN1NldTR09DNm5PeGdVU3lDY3hSS1N5WWR4&q=https%3A%2F%2Fwww.target.com%2Fb%2Fmrbeast-lab%2F-%2FN-q643leplfr8
+              - text: "Amazon:"
+              - link "https://www.amazon.com/stores/MrBeast..." [ref=f2e200] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWW9pNlE0VTU5SFNjTW1RQWtFOERhRHxBQnJ0NjltWVJnOWpuWW9hcG9OemN0M1NFemU5WHFZZVNaWTFGUHhHUWRMbmNkVTh6bFBkY2d5VjJ0ZFFwX3VzUnUxT0E4Y2NjZVR4dkxnM21mcTRoMlN4UWNNblZCVHAwa0Fj&q=https%3A%2F%2Fwww.amazon.com%2Fstores%2FMrBeastLab%2Fpage%2F014CEE25-218D-402D-9147-023CB9E503D6
+              - text: "Big thanks to Castello Odescalchi:"
+              - link "https://odescalchi.it/il-castello/" [ref=f2e201] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IYkJUTEdCdFRwcndpaXk4emc0elM5SnxBQnJ0NjluQzJpN1djbHpuaHd1OGxnSkJEYmpidncwU2RWbHdTY2ZfSExpSENqcktzNlBNUE45RTVncUU3bG96ajZCVkdRemMxVmhBTk9yc3hvRGdKZ2FjU3ZOZXZqTTRlNms4&q=https%3A%2F%2Fodescalchi.it%2Fil-castello%2F
+              - text: SUB TO ALL CHANNELS
+              - link "www.youtube.com/@UCX6OQ3DkcsbYNE6H8uQ..." [ref=f2e202] [cursor=pointer]:
+                - /url: https://www.youtube.com/@UCX6OQ3DkcsbYNE6H8uQQuVA
+              - link "www.youtube.com/@UC4-79UOlP48-QNGgCko..." [ref=f2e203] [cursor=pointer]:
+                - /url: https://www.youtube.com/@UC4-79UOlP48-QNGgCko5p2g
+              - link "www.youtube.com/@UCIPPMRA040LQr5QPyJE..." [ref=f2e204] [cursor=pointer]:
+                - /url: https://www.youtube.com/@UCIPPMRA040LQr5QPyJEbmXA
+              - link "www.youtube.com/@UCUaT_39o1x6qWjz7K2p..." [ref=f2e205] [cursor=pointer]:
+                - /url: https://www.youtube.com/@UCUaT_39o1x6qWjz7K2pWcgw
+              - link "www.youtube.com/@UCAiLfjNXkNv24uhpzUg..." [ref=f2e206] [cursor=pointer]:
+                - /url: https://www.youtube.com/@UCAiLfjNXkNv24uhpzUgPa6A
+              - link "www.youtube.com/@UCZzvDDvaYti8Dd8bLEi..." [ref=f2e207] [cursor=pointer]:
+                - /url: https://www.youtube.com/@UCZzvDDvaYti8Dd8bLEiSoyQ
+              - text: New Merch -
+              - link "https://mrbeast.store" [ref=f2e208] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWlI2bHhubldmY3Ftb2dtTldlUU5NOXxBQnJ0NjltaG9FVUNrQm9TaGNmY2hJS19xZVNWZTZEelF2QV9BR3EtbFkyd19oTUFhS2hTbHpBU1BTUEt6S2pwck9qQ1czMFJqV0RiSjRsVzdKMnBFV2U4M2NPSmszQnM4dEE2&q=https%3A%2F%2Fmrbeast.store%2F
+              - text: Check out Viewstats! -
+              - link "https://www.viewstats.com/" [ref=f2e209] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWUFlWm5DNkZLWVBwcWF3NlM5VjZDQnxBQnJ0NjlrTmcyMEdJZUs4N216M09jaWNVUEtTdkRrOHdQb1J4N3A3THRVTDRqZEoya0tsTzRrX09aV1JlN21fckFsdmpxVHFqTnZPaTJXcWJ6LUJqaUozeElNRTA4TEhOc2pz&q=https%3A%2F%2Fwww.viewstats.com%2F
+              - text: For any questions or inquiries regarding this video, please reach out to chucky@mrbeastbusiness.com Music Provided by
+              - link "https://www.extrememusic.com" [ref=f2e210] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWXNJMHNsMFBDbGhJUVFJUTNNWE1SaXxBQnJ0NjluS3BLMGNQLXZLdEJscU1mV3pOVERqNlBKTDVrbW8yQ1JqZDA2UFJCTHFyeG9pemphWThJTEt1aDd1dk9NaXJTbTRwZ1Z6dFZiZHBxcjFMRXhJV3FJYkx3S3h3bHk3&q=https%3A%2F%2Fwww.extrememusic.com%2F
+              - text: "---------------------------------------------------------------- follow all of these or i will kick you • Facebook -"
+              - link "https://www.facebook.com/MrBeast/" [ref=f2e211] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IYVJiYVRTS3F6cUE1X05Ba213TExWLXxBQnJ0NjluTXVFZ3VHcHJyX05nbGNqaHVtUldVZ1NPbmVoMlRGdnowT2hVR09oOGs1TFczemtEdk05b3hSdnk4VTNoeV9Ca2s2b0NKbXdHcmg3dzlpTGpYc2VZNmJGTHpVZ0hW&q=https%3A%2F%2Fwww.facebook.com%2FMrBeast%2F
+              - text: • Twitter -
+              - link "https://twitter.com/MrBeast" [ref=f2e212] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWmNsbndoZTVHNm96cGRWeVFwbkdrcHxBQnJ0NjltYndhUFVQZW1UMmRHZmtYdVc1OVB2dC1yejc1cThQc2d1SXBqM0pNS3hUZm1oenJpUjRjMXc5Ny1tYnozV0dvWk5jeEUtMTBEVGhmUU84am1ub3pHbHRfZVEwUEJG&q=https%3A%2F%2Ftwitter.com%2FMrBeast
+              - text: • Instagram -
+              - link "https://www.instagram.com/mrbeast" [ref=f2e213] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWmpTQmN0QTN4MjBPTnZRQXpRTlRLTHxBQnJ0Njlscll3QXVzVEZMbXZ1SDg5TGc0dlJkcnFtWHE5UkFWQWJNQnlVbkhSZHJHb2cxMWNKbG5vUmo1UFlTTHN2Q0lxdkFnVFVxMFFhMG1iekVtc3Bad1BSLW9tOFoyWThT&q=https%3A%2F%2Fwww.instagram.com%2Fmrbeast
+              - text: • Im Hiring! -
+              - link "https://www.mrbeastjobs.com/" [ref=f2e214] [cursor=pointer]:
+                - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IYkNMUmdQMzhja0F2dlpjV0Y0dENCSnxBQnJ0Njlsa1J0YndjTDQ2YW5lNFc4RjN2eDJub2loRktTZmNRNWFlZXVkWGFFSG80UWktZTB1ZEY1ei1TVnpjazcycl82cVUyME0zZlZIdmNoMFA3bWEzSl9hSjFJQVNfQWZP&q=https%3A%2F%2Fwww.mrbeastjobs.com%2F
+            - button [ref=f2e215] [cursor=pointer]:
+              - link "Read more" [ref=f2e217]:
+                - /url: /watch?v=6C-xmYnZ_Rc
+        - generic [ref=f2e221]:
+          - heading [level=2] [ref=f2e224]:
+            - link "New Uploads" [ref=f2e227] [cursor=pointer]:
+              - /url: /playlist?list=PLoSWVnSA9vG9qV0CVCpg5WwEy3LiP7udY
+            - link "Play all" [ref=f2e232] [cursor=pointer]:
+              - /url: /watch?v=6C-xmYnZ_Rc&list=PLoSWVnSA9vG9qV0CVCpg5WwEy3LiP7udY
+          - generic [ref=f2e237]:
+            - generic [ref=f2e240]:
+              - generic [ref=f2e242] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e243]:
+                  - /url: /watch?v=6C-xmYnZ_Rc
+                  - img [ref=f2e249]:
+                    - generic [aria-hidden] [ref=f2e250]: 49:40
+                - generic [ref=f2e252]:
+                  - generic [ref=f2e253]:
+                    - heading [level=3] [ref=f2e254]:
+                      - link "Drive Around Earth In Lamborghini, Keep It! 49 minutes" [ref=f2e255]:
+                        - /url: /watch?v=6C-xmYnZ_Rc
+                        - text: Drive Around Earth In Lamborghini, Keep It!
+                    - generic [ref=f2e257]:
+                      - group [ref=f2e258]:
+                        - link "MrBeast" [ref=f2e261]:
+                          - /url: /@MrBeast
+                        - generic "Verified" [ref=f2e262]
+                      - group [ref=f2e263]:
+                        - generic "72 million views" [ref=f2e265]: 72M
+                        - generic "1 day ago" [ref=f2e266]: 1d ago
+                      - group [ref=f2e267]:
+                        - img "Closed captions" [ref=f2e270]:
+                          - generic [aria-hidden] [ref=f2e271]: CC
+                  - button "More actions" [ref=f2e274]
+              - generic [ref=f2e279] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e280]:
+                  - /url: /watch?v=q6fgVVmdpgY
+                  - img [ref=f2e286]:
+                    - generic [aria-hidden] [ref=f2e287]: 33:58
+                - generic [ref=f2e289]:
+                  - generic [ref=f2e290]:
+                    - heading [level=3] [ref=f2e291]:
+                      - link "Last Person Standing Wins $250,000 33 minutes" [ref=f2e292]:
+                        - /url: /watch?v=q6fgVVmdpgY
+                        - text: Last Person Standing Wins $250,000
+                    - generic [ref=f2e294]:
+                      - group [ref=f2e295]:
+                        - link "MrBeast" [ref=f2e298]:
+                          - /url: /@MrBeast
+                        - generic "Verified" [ref=f2e299]
+                      - group [ref=f2e300]:
+                        - generic "111 million views" [ref=f2e302]: 111M
+                        - generic "2 weeks ago" [ref=f2e303]: 2w ago
+                      - group [ref=f2e304]:
+                        - img "Closed captions" [ref=f2e307]:
+                          - generic [aria-hidden] [ref=f2e308]: CC
+                  - button "More actions" [ref=f2e311]
+              - generic [ref=f2e316] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e317]:
+                  - /url: /watch?v=_c2e1NcI3Sc
+                  - img [ref=f2e323]:
+                    - generic [aria-hidden] [ref=f2e324]: 22:28
+                - generic [ref=f2e326]:
+                  - generic [ref=f2e327]:
+                    - heading [level=3] [ref=f2e328]:
+                      - link "Beat Professional Athlete, Win $100,000 22 minutes" [ref=f2e329]:
+                        - /url: /watch?v=_c2e1NcI3Sc
+                        - text: Beat Professional Athlete, Win $100,000
+                    - generic [ref=f2e331]:
+                      - group [ref=f2e332]:
+                        - link "MrBeast" [ref=f2e335]:
+                          - /url: /@MrBeast
+                        - generic "Verified" [ref=f2e336]
+                      - group [ref=f2e337]:
+                        - generic "107 million views" [ref=f2e339]: 107M
+                        - generic "4 weeks ago" [ref=f2e340]: 4w ago
+                      - group [ref=f2e341]:
+                        - img "Closed captions" [ref=f2e344]:
+                          - generic [aria-hidden] [ref=f2e345]: CC
+                  - button "More actions" [ref=f2e348]
+              - generic [ref=f2e353] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e354]:
+                  - /url: /watch?v=RE3_PGwDwhw
+                  - img [ref=f2e360]:
+                    - generic [aria-hidden] [ref=f2e361]: 43:17
+                - generic [ref=f2e363]:
+                  - generic [ref=f2e364]:
+                    - heading [level=3] [ref=f2e365]:
+                      - link "Lose 150 Lbs Together, Win $250,000 43 minutes" [ref=f2e366]:
+                        - /url: /watch?v=RE3_PGwDwhw
+                        - text: Lose 150 Lbs Together, Win $250,000
+                    - generic [ref=f2e368]:
+                      - group [ref=f2e369]:
+                        - link "MrBeast" [ref=f2e372]:
+                          - /url: /@MrBeast
+                        - generic "Verified" [ref=f2e373]
+                      - group [ref=f2e374]:
+                        - generic "206 million views" [ref=f2e376]: 206M
+                        - generic "1 month ago" [ref=f2e377]: 1mo ago
+                      - group [ref=f2e378]:
+                        - img "Closed captions" [ref=f2e381]:
+                          - generic [aria-hidden] [ref=f2e382]: CC
+                  - button "More actions" [ref=f2e385]
+              - generic [ref=f2e390] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e391]:
+                  - /url: /watch?v=plN7JMbadRg
+                  - img [ref=f2e397]:
+                    - generic [aria-hidden] [ref=f2e398]: 57:59
+                - generic [ref=f2e400]:
+                  - generic [ref=f2e401]:
+                    - heading [level=3] [ref=f2e402]:
+                      - link "Eat Everything In A Grocery Store, Win $1,000,000 57 minutes" [ref=f2e403]:
+                        - /url: /watch?v=plN7JMbadRg
+                        - text: Eat Everything In A Grocery Store, Win $1,000,000
+                    - generic [ref=f2e405]:
+                      - group [ref=f2e406]:
+                        - link "MrBeast" [ref=f2e409]:
+                          - /url: /@MrBeast
+                        - generic "Verified" [ref=f2e410]
+                      - group [ref=f2e411]:
+                        - generic "368 million views" [ref=f2e413]: 368M
+                        - generic "1 month ago" [ref=f2e414]: 1mo ago
+                      - group [ref=f2e415]:
+                        - img "Closed captions" [ref=f2e418]:
+                          - generic [aria-hidden] [ref=f2e419]: CC
+                  - button "More actions" [ref=f2e422]
+              - generic [ref=f2e427] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e428]:
+                  - /url: /watch?v=v9QtM6qnG50
+                  - img [ref=f2e434]:
+                    - generic [aria-hidden] [ref=f2e435]: 19:03
+                - generic [ref=f2e437]:
+                  - generic [ref=f2e438]:
+                    - heading [level=3] [ref=f2e439]:
+                      - link "I Built A City To Save Kids From Illegal Labor 19 minutes" [ref=f2e440]:
+                        - /url: /watch?v=v9QtM6qnG50
+                        - text: I Built A City To Save Kids From Illegal Labor
+                    - generic [ref=f2e442]:
+                      - group [ref=f2e443]:
+                        - link "MrBeast" [ref=f2e446]:
+                          - /url: /@MrBeast
+                        - generic "Verified" [ref=f2e447]
+                      - group [ref=f2e448]:
+                        - generic "132 million views" [ref=f2e450]: 132M
+                        - generic "2 months ago" [ref=f2e451]: 2mo ago
+                      - group [ref=f2e452]:
+                        - img "Closed captions" [ref=f2e455]:
+                          - generic [aria-hidden] [ref=f2e456]: CC
+                  - button "More actions" [ref=f2e459]
+            - button "Next" [ref=f2e465] [cursor=pointer]
+        - generic [ref=f2e472]:
+          - heading [level=2] [ref=f2e475]:
+            - link "Popular videos" [ref=f2e478] [cursor=pointer]:
+              - /url: /@MrBeast/videos?view=0&sort=p&shelf_id=3
+          - generic [ref=f2e481]:
+            - generic [ref=f2e484]:
+              - generic [ref=f2e486] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e487]:
+                  - /url: /watch?v=0e3GPea1Tyg
+                  - img [ref=f2e493]:
+                    - generic [aria-hidden] [ref=f2e494]: 25:42
+                - generic [ref=f2e496]:
+                  - generic [ref=f2e497]:
+                    - heading [level=3] [ref=f2e498]:
+                      - link "$456,000 Squid Game In Real Life! 25 minutes" [ref=f2e499]:
+                        - /url: /watch?v=0e3GPea1Tyg
+                        - text: $456,000 Squid Game In Real Life!
+                    - generic [ref=f2e501]:
+                      - group [ref=f2e502]:
+                        - generic "989 million views" [ref=f2e504]: 989M
+                        - generic "5 years ago" [ref=f2e505]: 5y ago
+                      - group [ref=f2e506]:
+                        - img "Closed captions" [ref=f2e509]:
+                          - generic [aria-hidden] [ref=f2e510]: CC
+                  - button "More actions" [ref=f2e513]
+              - generic [ref=f2e518] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e519]:
+                  - /url: /watch?v=1WEAJ-DFkHE
+                  - img [ref=f2e525]:
+                    - generic [aria-hidden] [ref=f2e526]: 10:31
+                - generic [ref=f2e528]:
+                  - generic [ref=f2e529]:
+                    - heading [level=3] [ref=f2e530]:
+                      - link "$1 vs $500,000 Plane Ticket! 10 minutes, 31 seconds" [ref=f2e531]:
+                        - /url: /watch?v=1WEAJ-DFkHE
+                        - text: $1 vs $500,000 Plane Ticket!
+                    - generic [ref=f2e533]:
+                      - group [ref=f2e534]:
+                        - generic "620 million views" [ref=f2e536]: 620M
+                        - generic "3 years ago" [ref=f2e537]: 3y ago
+                      - group [ref=f2e538]:
+                        - img "Closed captions" [ref=f2e541]:
+                          - generic [aria-hidden] [ref=f2e542]: CC
+                  - button "More actions" [ref=f2e545]
+              - generic [ref=f2e550] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e551]:
+                  - /url: /watch?v=KrLj6nc516A
+                  - img [ref=f2e557]:
+                    - generic [aria-hidden] [ref=f2e558]: 15:37
+                - generic [ref=f2e560]:
+                  - generic [ref=f2e561]:
+                    - heading [level=3] [ref=f2e562]:
+                      - link "$1 vs $100,000,000 Car! 15 minutes" [ref=f2e563]:
+                        - /url: /watch?v=KrLj6nc516A
+                        - text: $1 vs $100,000,000 Car!
+                    - generic [ref=f2e565]:
+                      - group [ref=f2e566]:
+                        - generic "593 million views" [ref=f2e568]: 593M
+                        - generic "3 years ago" [ref=f2e569]: 3y ago
+                      - group [ref=f2e570]:
+                        - img "Closed captions" [ref=f2e573]:
+                          - generic [aria-hidden] [ref=f2e574]: CC
+                  - button "More actions" [ref=f2e577]
+              - generic [ref=f2e582] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e583]:
+                  - /url: /watch?v=48h57PspBec
+                  - img [ref=f2e589]:
+                    - generic [aria-hidden] [ref=f2e590]: 14:47
+                - generic [ref=f2e592]:
+                  - generic [ref=f2e593]:
+                    - heading [level=3] [ref=f2e594]:
+                      - link "$1 vs $1,000,000,000 Yacht! 14 minutes, 47 seconds" [ref=f2e595]:
+                        - /url: /watch?v=48h57PspBec
+                        - text: $1 vs $1,000,000,000 Yacht!
+                    - generic [ref=f2e597]:
+                      - group [ref=f2e598]:
+                        - generic "588 million views" [ref=f2e600]: 588M
+                        - generic "3 years ago" [ref=f2e601]: 3y ago
+                      - group [ref=f2e602]:
+                        - img "Closed captions" [ref=f2e605]:
+                          - generic [aria-hidden] [ref=f2e606]: CC
+                  - button "More actions" [ref=f2e609]
+              - generic [ref=f2e614] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e615]:
+                  - /url: /watch?v=zxYjTTXc-J8
+                  - img [ref=f2e621]:
+                    - generic [aria-hidden] [ref=f2e622]: 17:44
+                - generic [ref=f2e624]:
+                  - generic [ref=f2e625]:
+                    - heading [level=3] [ref=f2e626]:
+                      - link "Last To Leave Circle Wins $500,000 17 minutes" [ref=f2e627]:
+                        - /url: /watch?v=zxYjTTXc-J8
+                        - text: Last To Leave Circle Wins $500,000
+                    - generic [ref=f2e629]:
+                      - group [ref=f2e630]:
+                        - generic "567 million views" [ref=f2e632]: 567M
+                        - generic "5 years ago" [ref=f2e633]: 5y ago
+                      - group [ref=f2e634]:
+                        - img "Closed captions" [ref=f2e637]:
+                          - generic [aria-hidden] [ref=f2e638]: CC
+                  - button "More actions" [ref=f2e641]
+              - generic [ref=f2e646] [cursor=pointer]:
+                - link [aria-hidden] [ref=f2e647]:
+                  - /url: /watch?v=tnTPaLOaHz8
+                  - img [ref=f2e653]:
+                    - generic [aria-hidden] [ref=f2e654]: 19:42
+                - generic [ref=f2e656]:
+                  - generic [ref=f2e657]:
+                    - heading [level=3] [ref=f2e658]:
+                      - link "$10,000 Every Day You Survive In A Grocery Store 19 minutes" [ref=f2e659]:
+                        - /url: /watch?v=tnTPaLOaHz8
+                        - text: $10,000 Every Day You Survive In A Grocery Store
+                    - generic [ref=f2e661]:
+                      - group [ref=f2e662]:
+                        - generic "557 million views" [ref=f2e664]: 557M
+                        - generic "2 years ago" [ref=f2e665]: 2y ago
+                      - group [ref=f2e666]:
+                        - img "Closed captions" [ref=f2e669]:
+                          - generic [aria-hidden] [ref=f2e670]: CC
+                  - button "More actions" [ref=f2e673]
+            - button "Next" [ref=f2e679] [cursor=pointer]
+        - generic [ref=f2e686]:
+          - heading [level=2] [ref=f2e689]:
+            - link "Sub To All Channels For Cookie" [ref=f2e692] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=f2e695]:
+            - generic [ref=f2e698]:
+              - generic [ref=f2e700]:
+                - link "Beast Philanthropy 30.7M subscribers" [ref=f2e701] [cursor=pointer]:
+                  - /url: /@BeastPhilanthropy
+                  - generic [ref=f2e703]: Beast Philanthropy
+                  - generic [ref=f2e704]: 30.7M subscribers
+                - button "Subscribe" [ref=f2e708] [cursor=pointer]
+              - generic [ref=f2e713]:
+                - link "MrBeast Gaming 63M subscribers" [ref=f2e714] [cursor=pointer]:
+                  - /url: /@MrBeastGaming
+                  - generic [ref=f2e716]: MrBeast Gaming
+                  - generic [ref=f2e717]: 63M subscribers
+                - button "Subscribe" [ref=f2e721] [cursor=pointer]
+              - generic [ref=f2e726]:
+                - link "Beast Reacts 37.4M subscribers" [ref=f2e727] [cursor=pointer]:
+                  - /url: /@BeastReacts
+                  - generic [ref=f2e729]: Beast Reacts
+                  - generic [ref=f2e730]: 37.4M subscribers
+                - button "Subscribe" [ref=f2e734] [cursor=pointer]
+              - generic [ref=f2e739]:
+                - link "MrBeast 2 63.6M subscribers" [ref=f2e740] [cursor=pointer]:
+                  - /url: /@MrBeast2
+                  - generic [ref=f2e742]: MrBeast 2
+                  - generic [ref=f2e743]: 63.6M subscribers
+                - button "Subscribe" [ref=f2e747] [cursor=pointer]
+              - generic [ref=f2e752]:
+                - link "Beast Animations 10.1M subscribers" [ref=f2e753] [cursor=pointer]:
+                  - /url: /@beastanimations
+                  - generic [ref=f2e755]: Beast Animations
+                  - generic [ref=f2e756]: 10.1M subscribers
+                - button "Subscribe" [ref=f2e760] [cursor=pointer]
+              - generic [ref=f2e765]:
+                - link "Viewstats 1.54M subscribers" [ref=f2e766] [cursor=pointer]:
+                  - /url: /@Viewstats
+                  - generic [ref=f2e768]: Viewstats
+                  - generic [ref=f2e769]: 1.54M subscribers
+                - button "Subscribe" [ref=f2e773] [cursor=pointer]
+            - button "Next" [ref=f2e779] [cursor=pointer]
+        - generic [ref=f2e786]:
+          - heading [level=2] [ref=f2e789]:
+            - link "Posts" [ref=f2e792] [cursor=pointer]:
+              - /url: /channel/UCX6OQ3DkcsbYNE6H8uQQuVA/posts
+          - generic [ref=f2e795]:
+            - generic [ref=f2e798]:
+              - link "MrBeast • 2 days ago I JUST BOUGHT 100 CARS and this Sunday I’m giving them all away FOR FREE on a Whatnot Livestream! Download Whatnot and tune in Sunday at 2pm Eastern! Its going to be a lot of fun :D https://whatnot.com/invite/mrbeast Like this post along with 175,298 other people tooltip 175K likes Share tooltip 5.8K comments tooltip" [ref=f2e800] [cursor=pointer]:
+                - generic [ref=f2e801]:
+                  - link [aria-hidden] [ref=f2e803]:
+                    - /url: /@MrBeast
+                  - link "MrBeast" [ref=f2e806]:
+                    - /url: /@MrBeast
+                  - generic [ref=f2e807]: •
+                  - link "2 days ago" [ref=f2e809]:
+                    - /url: /post/UgkxJp81dF9CtGKfI1syjQ0osOPpLPfJWaoC
+                - generic [ref=f2e810]:
+                  - generic [ref=f2e812]:
+                    - text: I JUST BOUGHT 100 CARS and this Sunday I’m giving them all away FOR FREE on a Whatnot Livestream! Download Whatnot and tune in Sunday at 2pm Eastern! Its going to be a lot of fun :D
+                    - link "https://whatnot.com/invite/mrbeast" [ref=f2e813]:
+                      - /url: https://www.youtube.com/redirect?event=backstage_event&redir_token=QUlxb01IYndoNE5JTVZYOWhfZm96RkFWLXJBOHxBQnJ0NjlsamVzVm1IVm1ITGctU1lfc19nSmZoMllFMVM5NzBtdFJtR0R6Vm5JYWRUaXZwR1lBSFk0OTJhUVdtN0ZQbXBYNWU4NFJndzhud0dTamxtRWdzSlk3SV9mODhvNkdp&q=https%3A%2F%2Fwhatnot.com%2Finvite%2Fmrbeast
+                  - generic [ref=f2e814]:
+                    - group
+                - generic [ref=f2e820]:
+                  - generic [ref=f2e821]:
+                    - link "Like this post along with 175,298 other people" [ref=f2e823]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252F&hl=en
+                    - tooltip "tooltip"
+                  - generic "175K likes" [ref=f2e827]: 175K
+                  - generic [ref=f2e829]:
+                    - button "Share" [ref=f2e831]
+                    - tooltip "tooltip"
+                  - generic [ref=f2e836]:
+                    - link "5.8K comments" [ref=f2e838]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fpost%252FUgkxJp81dF9CtGKfI1syjQ0osOPpLPfJWaoC&hl=en
+                      - generic: 5.8K
+                    - tooltip "tooltip"
+              - link "MrBeast • 2 weeks ago Hunger Games In Real Life drops on Saturday! We designed custom suits that detect when they’re hit by magnetic foam weapons 👀 Like this post along with 312,516 other people tooltip 312K likes Share tooltip 6.6K comments tooltip" [ref=f2e843] [cursor=pointer]:
+                - generic [ref=f2e844]:
+                  - link [aria-hidden] [ref=f2e846]:
+                    - /url: /@MrBeast
+                  - link "MrBeast" [ref=f2e849]:
+                    - /url: /@MrBeast
+                  - generic [ref=f2e850]: •
+                  - link "2 weeks ago" [ref=f2e852]:
+                    - /url: /post/UgkxIkDHJ9iW7XmjtMbke3Ud7rEiV5jSHDnR
+                - generic [ref=f2e853]:
+                  - generic [ref=f2e854]: Hunger Games In Real Life drops on Saturday! We designed custom suits that detect when they’re hit by magnetic foam weapons 👀
+                  - generic [ref=f2e856]:
+                    - group
+                - generic [ref=f2e864]:
+                  - generic [ref=f2e865]:
+                    - link "Like this post along with 312,516 other people" [ref=f2e867]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252F&hl=en
+                    - tooltip "tooltip"
+                  - generic "312K likes" [ref=f2e871]: 312K
+                  - generic [ref=f2e873]:
+                    - button "Share" [ref=f2e875]
+                    - tooltip "tooltip"
+                  - generic [ref=f2e880]:
+                    - link "6.6K comments" [ref=f2e882]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fpost%252FUgkxIkDHJ9iW7XmjtMbke3Ud7rEiV5jSHDnR&hl=en
+                      - generic: 6.6K
+                    - tooltip "tooltip"
+              - link "MrBeast • 1 month ago These last two videos are the best content we’ve ever made and somehow our next 3 uploads are even better. (The team is cooking) I’m feeling more excited and energized about our videos than ever before, new era of Beast coming up 🥰 Like this post along with 177,618 other people tooltip 177K likes Share tooltip 5.1K comments tooltip" [ref=f2e887] [cursor=pointer]:
+                - generic [ref=f2e888]:
+                  - link [aria-hidden] [ref=f2e890]:
+                    - /url: /@MrBeast
+                  - link "MrBeast" [ref=f2e893]:
+                    - /url: /@MrBeast
+                  - generic [ref=f2e894]: •
+                  - link "1 month ago" [ref=f2e896]:
+                    - /url: /post/Ugkx2lkCYp85jak0n5z7-bq_4ug2Rntk9iWT
+                - generic [ref=f2e897]:
+                  - generic [ref=f2e898]: These last two videos are the best content we’ve ever made and somehow our next 3 uploads are even better. (The team is cooking) I’m feeling more excited and energized about our videos than ever before, new era of Beast coming up 🥰
+                  - generic [ref=f2e900]:
+                    - group
+                - generic [ref=f2e906]:
+                  - generic [ref=f2e907]:
+                    - link "Like this post along with 177,618 other people" [ref=f2e909]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252F&hl=en
+                    - tooltip "tooltip"
+                  - generic "177K likes" [ref=f2e913]: 177K
+                  - generic [ref=f2e915]:
+                    - button "Share" [ref=f2e917]
+                    - tooltip "tooltip"
+                  - generic [ref=f2e922]:
+                    - link "5.1K comments" [ref=f2e924]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fpost%252FUgkx2lkCYp85jak0n5z7-bq_4ug2Rntk9iWT&hl=en
+                      - generic: 5.1K
+                    - tooltip "tooltip"
+              - link "MrBeast • 2 months ago NO MORE WAITING, this Saturday “Eat Everything In A Grocery Store Win $1,000,000” finally goes live! You’ll get to see if Juan and the gang pulled it off :D Like this post along with 326,741 other people tooltip 326K likes Share tooltip 7.6K comments tooltip" [ref=f2e929] [cursor=pointer]:
+                - generic [ref=f2e930]:
+                  - link [aria-hidden] [ref=f2e932]:
+                    - /url: /@MrBeast
+                  - link "MrBeast" [ref=f2e935]:
+                    - /url: /@MrBeast
+                  - generic [ref=f2e936]: •
+                  - link "2 months ago" [ref=f2e938]:
+                    - /url: /post/UgkxHIfkQ3K2my65-kPq4VkRv9KrBRyN7alx
+                - generic [ref=f2e939]:
+                  - generic [ref=f2e940]: NO MORE WAITING, this Saturday “Eat Everything In A Grocery Store Win $1,000,000” finally goes live! You’ll get to see if Juan and the gang pulled it off :D
+                  - generic [ref=f2e942]:
+                    - group
+                - generic [ref=f2e948]:
+                  - generic [ref=f2e949]:
+                    - link "Like this post along with 326,741 other people" [ref=f2e951]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252F&hl=en
+                    - tooltip "tooltip"
+                  - generic "326K likes" [ref=f2e955]: 326K
+                  - generic [ref=f2e957]:
+                    - button "Share" [ref=f2e959]
+                    - tooltip "tooltip"
+                  - generic [ref=f2e964]:
+                    - link "7.6K comments" [ref=f2e966]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fpost%252FUgkxHIfkQ3K2my65-kPq4VkRv9KrBRyN7alx&hl=en
+                      - generic: 7.6K
+                    - tooltip "tooltip"
+              - link "MrBeast • 2 months ago The Most Dangerous Games, my new book with James Patterson, launches tomorrow! To celebrate, I'm giving away $1,000,000 to one person who enters our skill-based contest at https://www.themostdangerousgames.com . It starts Sept.1, your ticket to play is the book! Find it tomorrow wherever you buy books :) Like this post along with 423,853 other people tooltip 423K likes Share tooltip 7.5K comments tooltip" [ref=f2e971] [cursor=pointer]:
+                - generic [ref=f2e972]:
+                  - link [aria-hidden] [ref=f2e974]:
+                    - /url: /@MrBeast
+                  - link "MrBeast" [ref=f2e977]:
+                    - /url: /@MrBeast
+                  - generic [ref=f2e978]: •
+                  - link "2 months ago" [ref=f2e980]:
+                    - /url: /post/UgkxzJ6r7VLAK03TN5Gjq7YpjHmjtee_Rdn9
+                - generic [ref=f2e981]:
+                  - generic [ref=f2e983]:
+                    - text: The Most Dangerous Games, my new book with James Patterson, launches tomorrow! To celebrate, I'm giving away $1,000,000 to one person who enters our skill-based contest at
+                    - link "https://www.themostdangerousgames.com" [ref=f2e984]:
+                      - /url: https://www.youtube.com/redirect?event=backstage_event&redir_token=QUlxb01IYXNjTU1xVzFKbE5GdjBlSm9aVDBES3xBQnJ0Njlta3lFeWJRZVZWUVh4eGlUQ2pCVi13U3RUb1JtalE5WkxzaXFZLXBaTkJ6d21laVJFTDE1UEN4Y3lFYlE3dWpnYlhtcm5vZGlSVk1XWnJicV90dFRNbU5LRk1oUW5R&q=https%3A%2F%2Fwww.themostdangerousgames.com%2F
+                    - text: . It starts Sept.1, your ticket to play is the book! Find it tomorrow wherever you buy books :)
+                  - generic [ref=f2e985]:
+                    - group
+                - generic [ref=f2e993]:
+                  - generic [ref=f2e994]:
+                    - link "Like this post along with 423,853 other people" [ref=f2e996]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252F&hl=en
+                    - tooltip "tooltip"
+                  - generic "423K likes" [ref=f2e1000]: 423K
+                  - generic [ref=f2e1002]:
+                    - button "Share" [ref=f2e1004]
+                    - tooltip "tooltip"
+                  - generic [ref=f2e1009]:
+                    - link "7.5K comments" [ref=f2e1011]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fpost%252FUgkxzJ6r7VLAK03TN5Gjq7YpjHmjtee_Rdn9&hl=en
+                      - generic: 7.5K
+                    - tooltip "tooltip"
+              - link "MrBeast • 4 months ago Some more fun wedding photos 🥰 Like this post along with 3,500,439 other people tooltip 3.5M likes Share tooltip 62K comments tooltip" [ref=f2e1016] [cursor=pointer]:
+                - generic [ref=f2e1017]:
+                  - link [aria-hidden] [ref=f2e1019]:
+                    - /url: /@MrBeast
+                  - link "MrBeast" [ref=f2e1022]:
+                    - /url: /@MrBeast
+                  - generic [ref=f2e1023]: •
+                  - link "4 months ago" [ref=f2e1025]:
+                    - /url: /post/UgkxB7POmB4C7U0I3kIEWRZpYfE2t-ieP9CA
+                - generic [ref=f2e1026]:
+                  - generic [ref=f2e1027]: Some more fun wedding photos 🥰
+                  - generic [ref=f2e1029]:
+                    - group
+                - generic [ref=f2e1037]:
+                  - generic [ref=f2e1038]:
+                    - link "Like this post along with 3,500,439 other people" [ref=f2e1040]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252F&hl=en
+                    - tooltip "tooltip"
+                  - generic "3.5M likes" [ref=f2e1044]: 3.5M
+                  - generic [ref=f2e1046]:
+                    - button "Share" [ref=f2e1048]
+                    - tooltip "tooltip"
+                  - generic [ref=f2e1053]:
+                    - link "62K comments" [ref=f2e1055]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fpost%252FUgkxB7POmB4C7U0I3kIEWRZpYfE2t-ieP9CA&hl=en
+                      - generic: 62K
+                    - tooltip "tooltip"
+            - button "Next" [ref=f2e1061] [cursor=pointer]
+    - text: •

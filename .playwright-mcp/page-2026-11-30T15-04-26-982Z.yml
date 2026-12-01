@@ -1,0 +1,681 @@
+- generic [active] [ref=e1]:
+  - complementary "Choose country or region" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: Choose another country or region to see content specific to your location and shop online.
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - button " India " [ref=e7]:
+            - generic [ref=e8]:
+              - generic [ref=e9]: 
+              - generic [ref=e10]: India
+            - text: 
+          - text: 
+        - button "Continue" [ref=e11] [cursor=pointer]
+        - button "Close country or region selector" [ref=e12] [cursor=pointer]
+  - heading "Apple" [level=1] [ref=e16]
+  - navigation "Global" [ref=e17]:
+    - list [ref=e19]:
+      - listitem [ref=e20]:
+        - link "Apple" [ref=e21] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e22]:
+        - generic [ref=e24]:
+          - list [ref=e26]:
+            - listitem [ref=e27]:
+              - link "Store" [ref=e28] [cursor=pointer]:
+                - /url: /us/shop/goto/store
+            - listitem:
+              - button "Store menu"
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - link "Mac" [ref=e33] [cursor=pointer]:
+                - /url: /mac/
+            - listitem:
+              - button "Mac menu"
+          - list [ref=e36]:
+            - listitem [ref=e37]:
+              - link "iPad" [ref=e38] [cursor=pointer]:
+                - /url: /ipad/
+            - listitem:
+              - button "iPad menu"
+          - list [ref=e41]:
+            - listitem [ref=e42]:
+              - link "iPhone" [ref=e43] [cursor=pointer]:
+                - /url: /iphone/
+            - listitem:
+              - button "iPhone menu"
+          - list [ref=e46]:
+            - listitem [ref=e47]:
+              - link "Watch" [ref=e48] [cursor=pointer]:
+                - /url: /watch/
+            - listitem:
+              - button "Watch menu"
+          - list [ref=e51]:
+            - listitem [ref=e52]:
+              - link "Vision" [ref=e53] [cursor=pointer]:
+                - /url: /apple-vision-pro/
+            - listitem:
+              - button "Vision menu"
+          - list [ref=e56]:
+            - listitem [ref=e57]:
+              - link "AirPods" [ref=e58] [cursor=pointer]:
+                - /url: /airpods/
+            - listitem:
+              - button "AirPods menu"
+          - list [ref=e61]:
+            - listitem [ref=e62]:
+              - link "Home" [ref=e63] [cursor=pointer]:
+                - /url: /home/
+            - listitem:
+              - button "Home menu"
+          - list [ref=e66]:
+            - listitem [ref=e67]:
+              - link "Entertainment" [ref=e68] [cursor=pointer]:
+                - /url: /entertainment/
+            - listitem:
+              - button "Entertainment menu"
+          - list [ref=e71]:
+            - listitem [ref=e72]:
+              - link "Accessories" [ref=e73] [cursor=pointer]:
+                - /url: /us/shop/goto/buy_accessories
+            - listitem:
+              - button "Accessories menu"
+          - list [ref=e76]:
+            - listitem [ref=e77]:
+              - link "Support" [ref=e78] [cursor=pointer]:
+                - /url: https://support.apple.com/?cid=gn-ols-home-hp-tab
+            - listitem:
+              - button "Support menu"
+      - listitem [ref=e80]:
+        - button "Search apple.com" [ref=e81] [cursor=pointer]
+      - listitem [ref=e82]:
+        - button "Shopping Bag" [ref=e84] [cursor=pointer]
+  - main [ref=e85]:
+    - generic [ref=e89]:
+      - generic [ref=e90]:
+        - text: For every purchase made with Apple Pay at Apple, we’re donating $5 to the Global Fund’s fight to end AIDS. Through Dec. 4.
+        - link "Footnote * symbol" [ref=e92] [cursor=pointer]:
+          - /url: "#footnote-asterisk-1"
+          - text: "*"
+      - link "Shop, Red" [ref=e93] [cursor=pointer]:
+        - /url: /us/shop/goto/store
+        - text: Shop 
+    - generic [ref=e94]:
+      - generic [ref=e95]:
+        - link [aria-hidden] [ref=e96] [cursor=pointer]:
+          - /url: /us/shop/goto/gifts/black_friday_event
+        - generic [ref=e97]:
+          - generic:
+            - generic: Offer ends tonight
+            - heading "Last chance to get an Apple Gift Card." [level=2]
+            - paragraph: Up to $300** when you make an eligible purchase during the Apple Store Black Friday Event.
+          - link "Shop, Apple Store Black Friday Event" [ref=e99] [cursor=pointer]:
+            - /url: /us/shop/goto/gifts/black_friday_event
+            - text: Shop
+        - img "Red Apple logo fills with stripe and circle patterns in orange, pink, and burgundy colors, wrapped in a navy blue bow. Color-matching confetti bursts throughout navy blue background" [ref=e102]
+      - generic [ref=e105]:
+        - link [aria-hidden] [ref=e106] [cursor=pointer]:
+          - /url: /red/
+        - generic [ref=e107]:
+          - generic:
+            - heading "(RED) Collection" [level=2]
+            - paragraph:
+              - text: Join us in the fight to end AIDS.
+              - superscript: "1"
+          - generic [ref=e108]:
+            - link "Learn more, Red" [ref=e109] [cursor=pointer]:
+              - /url: /red/
+              - text: Learn more
+            - link "Shop, Red" [ref=e110] [cursor=pointer]:
+              - /url: /us/shop/goto/store
+              - text: Shop
+        - 'img "Apple products, (RED) collection: AirPods Max 2 (RED) in silver with red Digital Crown, Apple Watch Series 12 with Sport Band (RED), HomePod mini 2 (RED), AirPods Pro 3 with Wrist Strap (RED), AirTag with AirTag FineWoven Key Ring (RED)." [ref=e113]'
+      - generic [ref=e114]:
+        - link [aria-hidden] [ref=e115] [cursor=pointer]:
+          - /url: /iphone/
+        - generic [ref=e116]:
+          - generic:
+            - heading "iPhone" [level=2]
+            - paragraph: Meet the most powerful iPhone lineup ever.
+          - generic [ref=e117]:
+            - link "Learn more, iPhone" [ref=e118] [cursor=pointer]:
+              - /url: /iphone/
+              - text: Learn more
+            - link "Shop iPhone" [ref=e119] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_iphone
+        - img "iPhone 18 Pro Max, burgundy color (dark red). iPhone Duo, star white color, unfolded landscape orientation, interior display features Home Screen" [ref=e122]
+    - generic [ref=e123]:
+      - generic [ref=e124]:
+        - link [aria-hidden] [ref=e125] [cursor=pointer]:
+          - /url: /apple-watch-series-12/
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - generic:
+              - heading "Apple Watch Series 12" [level=3]
+          - generic [ref=e128]:
+            - generic:
+              - paragraph:
+                - text: The most accurate heart rate sensing in a wearable.
+                - superscript: "2"
+            - generic [ref=e129]:
+              - link "Learn more, Apple Watch Series 12" [ref=e130] [cursor=pointer]:
+                - /url: /apple-watch-series-12/
+                - text: Learn more
+              - link "Buy, Apple Watch Series 12" [ref=e131] [cursor=pointer]:
+                - /url: /us/shop/goto/buy_watch/apple_watch_series_12
+                - text: Buy
+        - img "Two Apple Watch Series 12 devices, aluminum case, dark bronze color, olive Sport Band, one showing front of watch with Heart Rate app, one showing back of watch with Health Sensing System with glowing green LED lights" [ref=e134]
+      - generic [ref=e135]:
+        - link [aria-hidden] [ref=e136] [cursor=pointer]:
+          - /url: /us/shop/goto/store
+        - generic [ref=e137]:
+          - generic:
+            - heading "Gifts they’ll love." [level=3]
+            - paragraph: Find their perfect match this holiday.
+          - link "Shop gifts, Holiday 2026" [ref=e139] [cursor=pointer]:
+            - /url: /us/shop/goto/store
+            - text: Shop gifts
+      - generic [ref=e141]:
+        - link [aria-hidden] [ref=e142] [cursor=pointer]:
+          - /url: /macbook-neo/
+        - generic [ref=e143]:
+          - generic:
+            - heading "MacBook Neo" [level=3]
+            - paragraph: Amazing Mac. Surprising price.
+          - generic [ref=e144]:
+            - link "Learn more, MacBook Neo 13-inch" [ref=e145] [cursor=pointer]:
+              - /url: /macbook-neo/
+              - text: Learn more
+            - link "Buy, MacBook Neo 13-inch" [ref=e146] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_mac/macbook_neo
+              - text: Buy
+        - img "MacBook Neo in bright citrus color, balanced on fingertips of open hand, screen displaying colorful abstract pattern" [ref=e149]
+      - generic [ref=e150]:
+        - link [aria-hidden] [ref=e151] [cursor=pointer]:
+          - /url: /ipad-11/
+        - generic [ref=e152]:
+          - generic:
+            - heading "iPad" [level=3]
+            - paragraph: Now with the speed of the A16 chip and double the starting storage.
+          - generic [ref=e153]:
+            - link "Learn more, iPad 11" [ref=e154] [cursor=pointer]:
+              - /url: /ipad-11/
+              - text: Learn more
+            - link "Buy, iPad 11" [ref=e155] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_ipad/ipad
+              - text: Buy
+        - img "iPad with Apple Pencil and Magic Keyboard, displaying a colorful app interface, shown alongside color options in blue, pink, yellow, and silver" [ref=e158]
+      - generic [ref=e159]:
+        - link [aria-hidden] [ref=e160] [cursor=pointer]:
+          - /url: /us/shop/goto/apple_upgrade
+        - generic [ref=e161]:
+          - generic:
+            - heading "Apple Upgrade" [level=3]
+            - paragraph:
+              - text: Love it. Lease it. Upgrade it.
+              - superscript: "3"
+          - link "Learn more, Apple Upgrade" [ref=e163] [cursor=pointer]:
+            - /url: /us/shop/goto/apple_upgrade
+            - text: Learn more
+        - img "Apple Upgrade, iPhone 18 Pro appears, iPhone silhouette fans out from behind into spectrum of purple and red colors, iPad Pro appears, iPad Pro silhouette fans into spectrum of colors, MacBook Pro appears, MacBook Pro silhouette fans into spectrum of colors, Apple Watch Series 12 appears, Apple Watch Series 12 silhouette fans into spectrum of colors." [ref=e166]
+      - generic [ref=e169]:
+        - link [aria-hidden] [ref=e170] [cursor=pointer]:
+          - /url: /apple-card/
+        - generic [ref=e171]:
+          - generic:
+            - heading "Apple Card" [level=3]
+            - paragraph: Get up to 3% Daily Cash back with every purchase.
+          - generic [ref=e172]:
+            - link "Learn more, Apple Card" [ref=e173] [cursor=pointer]:
+              - /url: /apple-card/
+              - text: Learn more
+            - link "Apply now, Apple Card" [ref=e174] [cursor=pointer]:
+              - /url: https://card.apple.com/apply/application?referrer=cid%3Dapy-200-10000036&start=false
+              - text: Apply now
+        - img "Apple Card, front, Apple logo in top left, cardholder name in middle left Marisa Robertson, card chip in middle right." [ref=e177]
+    - generic [ref=e179]:
+      - heading "Endless entertainment." [level=2] [ref=e181]
+      - generic [ref=e182]:
+        - tablist [ref=e183]:
+          - tab "Item 1" [selected]
+          - tab "Item 2" [ref=e184] [cursor=pointer]
+          - tab "Item 3" [ref=e186] [cursor=pointer]
+          - tab "Item 4" [ref=e188] [cursor=pointer]
+          - tab "Item 5" [ref=e190] [cursor=pointer]
+          - tab "Item 6" [ref=e192] [cursor=pointer]
+          - tab "Item 7" [ref=e194] [cursor=pointer]
+          - tab "Item 8" [ref=e196] [cursor=pointer]
+          - tab "Item 9" [ref=e198] [cursor=pointer]
+        - button "Play endless entertainment gallery" [ref=e200] [cursor=pointer]
+      - group "Gallery of Apple TV shows, movies, and sports." [ref=e204]:
+        - list [ref=e205]:
+          - tabpanel "Item 1" [ref=e206]:
+            - link "Stream now, Way of the Warrior Kid - Drama - It takes a hero to train one." [ref=e207] [cursor=pointer]:
+              - /url: https://tv.apple.com/us/movie/way-of-the-warrior-kid/umc.cmc.21vzhs44oeejdkoxenkcdmre0?l=en-US?itscg=10000&itsct=atv-apl_hp-stream_now--220622
+              - generic [ref=e211]:
+                - generic [aria-hidden] [ref=e212]: Stream now
+                - paragraph [aria-hidden] [ref=e213]: Drama•It takes a hero to train one.
+          - tabpanel [aria-hidden] [ref=e214]:
+            - link:
+              - /url: https://tv.apple.com/us/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc?l=en-US?itscg=10000&itsct=atv-apl_hp-stream_now--220622
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Stream now
+                  - paragraph [aria-hidden]: Comedy•Take another swing.
+          - tabpanel [aria-hidden] [ref=e215]:
+            - link:
+              - /url: https://tv.apple.com/us/room/formula-1/uts.room.formula-1?itscg=10000&itsct=atv-apl_hp-stream_now--220622
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: F1 on Apple TV
+                  - paragraph [aria-hidden]: Every Grand Prix™, live and on demand—all in one place, all year long.
+          - tabpanel [aria-hidden] [ref=e216]:
+            - link:
+              - /url: https://tv.apple.com/us/show/nocturne/umc.cmc.4cfsq1juke72zutv5xp0pw3rj?l=en-US?itscg=10000&itsct=atv-apl_hp-stream_now--220622
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Stream now
+                  - paragraph [aria-hidden]: Crime•The only way to save a villain’s missing victim is to get close enough to risk becoming one.
+          - tabpanel [aria-hidden] [ref=e217]:
+            - link:
+              - /url: https://tv.apple.com/us/channel/mls/tvs.sbd.7000?itscg=10000&itsct=atv-apl_hp-stream_now--220622
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: MLS on Apple TV
+                  - paragraph [aria-hidden]: Watch every club, every match, live—all season long.
+          - tabpanel [aria-hidden] [ref=e218]:
+            - link:
+              - /url: https://tv.apple.com/us/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh?l=en-US?itscg=10000&itsct=atv-apl_hp-stream_now--220622
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Stream now
+                  - paragraph [aria-hidden]: Crime•12 months to plan. 12 hours to execute. 12 days to escape.
+          - tabpanel [aria-hidden] [ref=e219]:
+            - link:
+              - /url: https://tv.apple.com/us/show/ted-lasso/umc.cmc.vtoh0mn0xn7t3c643xqonfzy?l=en-US?itscg=10000&itsct=atv-apl_hp-stream_now--220622
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Stream now
+                  - paragraph [aria-hidden]: Comedy•The hit comedy is back and Tedder than ever.
+          - tabpanel [aria-hidden] [ref=e220]:
+            - link:
+              - /url: https://tv.apple.com/us/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o?l=en-US?itscg=10000&itsct=atv-apl_hp-stream_now--220622
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Stream now
+                  - paragraph [aria-hidden]: Thriller•MI5’s most unruly spies are back and under attack.
+          - tabpanel [aria-hidden] [ref=e221]:
+            - link:
+              - /url: https://tv.apple.com/us/show/silo/umc.cmc.3yksgc857px0k0rqe5zd4jice?l=en-US?itscg=10000&itsct=atv-apl_hp-stream_now--220622
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Stream now
+                  - paragraph [aria-hidden]: Sci-Fi•The truth lies in the past.
+      - group "Gallery of Apple services, including Fitness Plus, Apple Arcade, and Apple Music" [ref=e222]:
+        - list [ref=e223]:
+          - tabpanel "Item 1" [ref=e224]:
+            - link "Listen now, Best Songs of 2026" [ref=e225] [cursor=pointer]:
+              - /url: https://music.apple.com/us/playlist/best-songs-of-2026/pl.d398088b5b114e038297c05d152ba1e4?itscg=10000&itsct=am-apl_hp-listen_now--240326
+              - generic [ref=e233]:
+                - generic [aria-hidden] [ref=e234]: Listen now
+                - paragraph [aria-hidden] [ref=e235]: Best Songs of 2026
+          - tabpanel [aria-hidden] [ref=e236]:
+            - link [ref=e237] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/hello-kitty-island-adventure/id1553505132?itscg=10000&itsct=aa-apl_hp-play_now--240326
+              - generic [ref=e245]:
+                - generic [aria-hidden] [ref=e246]: Play now
+                - paragraph [aria-hidden] [ref=e247]: Hello Kitty Island Adventure
+          - tabpanel [aria-hidden] [ref=e248]:
+            - link [ref=e249] [cursor=pointer]:
+              - /url: https://fitness.apple.com/us/workout/cycling-with-kym/6825113854?itscg=10000&itsct=afp-apl_hp-watch_now--240326
+              - generic [ref=e257]:
+                - generic [aria-hidden] [ref=e258]: Watch now
+                - paragraph [aria-hidden] [ref=e259]: Cycling with Kym
+          - tabpanel [aria-hidden] [ref=e260]:
+            - link:
+              - /url: https://music.apple.com/us/playlist/new-music-daily/pl.2b0e6e332fdf4b7a91164da3162127b5?itscg=10000&itsct=am-apl_hp-listen_now--240326
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Listen now
+                  - paragraph [aria-hidden]: New Music Daily
+          - tabpanel [aria-hidden] [ref=e261]:
+            - link:
+              - /url: https://apps.apple.com/us/app/powerwash-simulator/id6477445344?itscg=10000&itsct=aa-apl_hp-play_now--240326
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Play now
+                  - paragraph [aria-hidden]: PowerWash Simulator
+          - tabpanel [aria-hidden] [ref=e262]:
+            - link:
+              - /url: https://fitness.apple.com/us/studio-collection/30-day-core-challenge/1596515943?itscg=10000&itsct=afp-apl_hp-watch_now--240326
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Watch now
+                  - paragraph [aria-hidden]: 30-Day Core Challenge
+          - tabpanel [aria-hidden] [ref=e263]:
+            - link:
+              - /url: https://music.apple.com/us/playlist/a-list-pop/pl.5ee8333dbe944d9f9151e97d92d1ead9?itscg=10000&itsct=am-apl_hp-listen_now--240326
+              - generic:
+                - generic:
+                  - generic [aria-hidden]: Listen now
+                  - paragraph [aria-hidden]: A-List Pop
+          - tabpanel [aria-hidden] [ref=e264]:
+            - link [ref=e265] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/madden-nfl-27-arcade-edition/id6755553408?itscg=10000&itsct=aa-apl_hp-play_now--240326
+              - generic [ref=e273]:
+                - generic [aria-hidden] [ref=e274]: Play now
+                - paragraph [aria-hidden] [ref=e275]: Madden NFL 27 Arcade Edition
+          - tabpanel [aria-hidden] [ref=e276]:
+            - link [ref=e277] [cursor=pointer]:
+              - /url: https://fitness.apple.com/us/studio-collection/yoasobi/1860733942?itscg=10000&itsct=afp-apl_hp-watch_now--240326
+              - generic [ref=e285]:
+                - generic [aria-hidden] [ref=e286]: Watch now
+                - paragraph [aria-hidden] [ref=e287]: YOASOBI
+  - contentinfo "Apple Footer" [ref=e288]:
+    - generic [ref=e289]:
+      - heading "Apple Footer" [level=2] [ref=e290]
+      - region "Footnotes" [ref=e291]:
+        - list [ref=e292]:
+          - listitem [ref=e293]:
+            - text: "* Through December 4th, 2026, Apple will donate $5 for every purchase made with Apple Pay at an Apple Store, in the Apple Store app, or on"
+            - link "apple.com" [ref=e294] [cursor=pointer]:
+              - /url: /
+            - text: . Donations are limited to a maximum of three million dollars ($3,000,000). The donation goes to the Fund for the Global Fund to fight AIDS and help fund critical health programs.
+          - listitem [ref=e295]:
+            - text: "** Offer valid on qualifying purchases of Eligible Products (excludes carrier-connected purchases and Apple Upgrade purchases) from November 27, 2026, to November 30, 2026, at a Qualifying Location. Gift card values may vary by Eligible Product. Offer subject to availability. While supplies last. Qualifying purchases can receive a discount equal to the value of the Apple Gift Card (depending on their purchase) off the price of the Eligible Product, but will be charged for all items in their cart, including the Apple Gift Card. Additional restrictions apply. View full terms and conditions of offer"
+            - link "here" [ref=e296] [cursor=pointer]:
+              - /url: /us/shop/goto/gifts/black_friday_event/terms_conditions
+            - text: .
+        - list [ref=e297]:
+          - listitem [ref=e298]: A portion of the proceeds from every (RED) purchase goes to the Fund for the Global Fund to fight AIDS and help fund critical health programs.
+          - listitem [ref=e299]:
+            - text: Based on data from an Apple-conducted study of heart rate accuracy, during July and August 2026, utilizing commercially available best-selling wearables available as of June 2026. For more information, visit
+            - link "apple.com/HRAccuracy" [ref=e300] [cursor=pointer]:
+              - /url: /HRAccuracy/
+            - text: .
+          - listitem [ref=e301]: "Apple Upgrade is a device leasing program available in the U.S. (excluding U.S. territories). Leases are provided by Klarna: subject to eligibility and credit approval, including final approval at checkout. To be eligible, you must be a U.S. resident, at least 18 years old (or the legal age in your state), have an accepted credit or debit card, and have an Apple Account. Additional eligibility criteria apply. Device must be in good condition upon return; damage fees may apply. For iPhone only: In order to lease an iPhone, you must select an eligible carrier (but you cannot use a prepaid carrier plan). Upgrades require entering into a new lease and are subject to eligibility and credit approval. Apple Upgrade is not available on refurbished devices or online at the following special stores: Apple Employee Purchase Plan; participating corporate Employee Purchase Programs; Apple at Work for small businesses or enterprises; Government, Education, or Veterans and Military Purchase Programs."
+        - list [ref=e302]:
+          - listitem [ref=e303]:
+            - generic [ref=e304]:
+              - paragraph [ref=e305]: To access and use all Apple Card features and products available only to Apple Card users, you must add Apple Card to Wallet on an iPhone or iPad that supports and has the latest version of iOS or iPadOS. Apple Card is subject to credit approval, available only for qualifying applicants in the United States, and issued by Goldman Sachs Bank USA, Salt Lake City Branch.
+              - paragraph [ref=e306]: Apple Payments Services LLC, a subsidiary of Apple Inc., is a service provider of Goldman Sachs Bank USA for Apple Card and Savings accounts. Neither Apple Inc. nor Apple Payments Services LLC is a bank.
+              - paragraph [ref=e307]: All communications from Apple and Goldman Sachs Bank USA about Apple Card (including transactional and marketing communications) and customer service support are available in English. Certain communications about Apple Card can be viewed in another language depending on your device language settings. If you reside in the U.S. Virgin Islands, American Samoa, Guam, Northern Mariana Islands, or U.S. Minor Outlying Islands, please call Goldman Sachs at 877-255-5923 with questions about Apple Card.
+          - listitem [ref=e308]:
+            - generic [ref=e309]:
+              - text: Learn more about how Apple Card applications are evaluated at
+              - link "support.apple.com/kb/HT209218" [ref=e310] [cursor=pointer]:
+                - /url: https://support.apple.com/kb/HT209218
+              - text: .
+          - listitem [ref=e311]: A subscription is required for Apple Arcade, Apple Fitness+, Apple Music, and Apple TV.
+          - listitem [ref=e312]: Features are subject to change. Some features, applications, and services may not be available in all regions or all languages.
+      - navigation "Apple Directory" [ref=e313]:
+        - generic [ref=e314]:
+          - generic:
+            - heading "Shop and Learn" [level=3] [ref=e315]
+            - list [ref=e317]:
+              - listitem [ref=e318]:
+                - link "Store" [ref=e319] [cursor=pointer]:
+                  - /url: /us/shop/goto/store
+              - listitem [ref=e320]:
+                - link "Mac" [ref=e321] [cursor=pointer]:
+                  - /url: /mac/
+              - listitem [ref=e322]:
+                - link "iPad" [ref=e323] [cursor=pointer]:
+                  - /url: /ipad/
+              - listitem [ref=e324]:
+                - link "iPhone" [ref=e325] [cursor=pointer]:
+                  - /url: /iphone/
+              - listitem [ref=e326]:
+                - link "Watch" [ref=e327] [cursor=pointer]:
+                  - /url: /watch/
+              - listitem [ref=e328]:
+                - link "Vision" [ref=e329] [cursor=pointer]:
+                  - /url: /apple-vision-pro/
+              - listitem [ref=e330]:
+                - link "AirPods" [ref=e331] [cursor=pointer]:
+                  - /url: /airpods/
+              - listitem [ref=e332]:
+                - link "Home" [ref=e333] [cursor=pointer]:
+                  - /url: /home/
+              - listitem [ref=e334]:
+                - link "AirTag" [ref=e335] [cursor=pointer]:
+                  - /url: /airtag/
+              - listitem [ref=e336]:
+                - link "Accessories" [ref=e337] [cursor=pointer]:
+                  - /url: /us/shop/goto/buy_accessories
+              - listitem [ref=e338]:
+                - link "Gift Cards" [ref=e339] [cursor=pointer]:
+                  - /url: /us/shop/goto/giftcards
+          - generic:
+            - heading "Apple Wallet" [level=3] [ref=e340]
+            - list [ref=e342]:
+              - listitem [ref=e343]:
+                - link "Wallet" [ref=e344] [cursor=pointer]:
+                  - /url: /wallet/
+              - listitem [ref=e345]:
+                - link "Apple Card" [ref=e346] [cursor=pointer]:
+                  - /url: /apple-card/
+              - listitem [ref=e347]:
+                - link "Apple Pay" [ref=e348] [cursor=pointer]:
+                  - /url: /apple-pay/
+              - listitem [ref=e349]:
+                - link "Apple Cash" [ref=e350] [cursor=pointer]:
+                  - /url: /apple-cash/
+        - generic [ref=e351]:
+          - generic:
+            - heading "Account" [level=3] [ref=e352]
+            - list [ref=e354]:
+              - listitem [ref=e355]:
+                - link "Manage Your Apple Account" [ref=e356] [cursor=pointer]:
+                  - /url: https://account.apple.com/
+              - listitem [ref=e357]:
+                - link "Apple Store Account" [ref=e358] [cursor=pointer]:
+                  - /url: /us/shop/goto/account
+              - listitem [ref=e359]:
+                - link "iCloud.com" [ref=e360] [cursor=pointer]:
+                  - /url: https://www.icloud.com
+          - generic:
+            - heading "Entertainment" [level=3] [ref=e361]
+            - list [ref=e363]:
+              - listitem [ref=e364]:
+                - link "Apple One" [ref=e365] [cursor=pointer]:
+                  - /url: /apple-one/
+              - listitem [ref=e366]:
+                - link "Apple TV" [ref=e367] [cursor=pointer]:
+                  - /url: /apple-tv/
+              - listitem [ref=e368]:
+                - link "Apple Music" [ref=e369] [cursor=pointer]:
+                  - /url: /apple-music/
+              - listitem [ref=e370]:
+                - link "Apple Arcade" [ref=e371] [cursor=pointer]:
+                  - /url: /apple-arcade/
+              - listitem [ref=e372]:
+                - link "Apple Fitness+" [ref=e373] [cursor=pointer]:
+                  - /url: /apple-fitness-plus/
+              - listitem [ref=e374]:
+                - link "Apple News+" [ref=e375] [cursor=pointer]:
+                  - /url: /apple-news/
+              - listitem [ref=e376]:
+                - link "Apple Podcasts" [ref=e377] [cursor=pointer]:
+                  - /url: /apple-podcasts/
+              - listitem [ref=e378]:
+                - link "Apple Books" [ref=e379] [cursor=pointer]:
+                  - /url: /apple-books/
+              - listitem [ref=e380]:
+                - link "App Store" [ref=e381] [cursor=pointer]:
+                  - /url: /app-store/
+        - generic [ref=e382]:
+          - generic:
+            - heading "Apple Store" [level=3] [ref=e383]
+            - list [ref=e385]:
+              - listitem [ref=e386]:
+                - link "Find a Store" [ref=e387] [cursor=pointer]:
+                  - /url: /retail/
+              - listitem [ref=e388]:
+                - link "Genius Bar" [ref=e389] [cursor=pointer]:
+                  - /url: /retail/geniusbar/
+              - listitem [ref=e390]:
+                - link "Today at Apple" [ref=e391] [cursor=pointer]:
+                  - /url: /today/
+              - listitem [ref=e392]:
+                - link "Group Reservations" [ref=e393] [cursor=pointer]:
+                  - /url: /today/groups/
+              - listitem [ref=e394]:
+                - link "Apple Camp" [ref=e395] [cursor=pointer]:
+                  - /url: /today/camp/
+              - listitem [ref=e396]:
+                - link "Apple Store App" [ref=e397] [cursor=pointer]:
+                  - /url: https://apps.apple.com/us/app/apple-store/id375380948
+              - listitem [ref=e398]:
+                - link "Certified Refurbished" [ref=e399] [cursor=pointer]:
+                  - /url: /us/shop/goto/special_deals
+              - listitem [ref=e400]:
+                - link "Apple Upgrade" [ref=e401] [cursor=pointer]:
+                  - /url: /us/shop/goto/apple_upgrade
+              - listitem [ref=e402]:
+                - link "Apple Trade In" [ref=e403] [cursor=pointer]:
+                  - /url: /us/shop/goto/trade_in
+              - listitem [ref=e404]:
+                - link "Financing" [ref=e405] [cursor=pointer]:
+                  - /url: /us/shop/goto/payment_plan
+              - listitem [ref=e406]:
+                - link "Carrier Deals at Apple" [ref=e407] [cursor=pointer]:
+                  - /url: /us/shop/goto/buy_iphone/carrier_offers
+              - listitem [ref=e408]:
+                - link "Order Status" [ref=e409] [cursor=pointer]:
+                  - /url: /us/shop/goto/order/list
+              - listitem [ref=e410]:
+                - link "Shopping Help" [ref=e411] [cursor=pointer]:
+                  - /url: /us/shop/goto/help
+        - generic [ref=e412]:
+          - generic:
+            - heading "For Business" [level=3] [ref=e413]
+            - list [ref=e415]:
+              - listitem [ref=e416]:
+                - link "Apple and Business" [ref=e417] [cursor=pointer]:
+                  - /url: /business/
+              - listitem [ref=e418]:
+                - link "Shop for Business" [ref=e419] [cursor=pointer]:
+                  - /url: /retail/business/
+          - generic:
+            - heading "For Education" [level=3] [ref=e420]
+            - list [ref=e422]:
+              - listitem [ref=e423]:
+                - link "Apple and Education" [ref=e424] [cursor=pointer]:
+                  - /url: /education/
+              - listitem [ref=e425]:
+                - link "Shop for K-12" [ref=e426] [cursor=pointer]:
+                  - /url: /education/k12/how-to-buy/
+              - listitem [ref=e427]:
+                - link "Shop for College" [ref=e428] [cursor=pointer]:
+                  - /url: /us/shop/goto/educationrouting
+          - generic:
+            - heading "For Healthcare" [level=3] [ref=e429]
+            - list [ref=e431]:
+              - listitem [ref=e432]:
+                - link "Apple and Healthcare" [ref=e433] [cursor=pointer]:
+                  - /url: /healthcare/
+          - generic:
+            - heading "For Government" [level=3] [ref=e434]
+            - list [ref=e436]:
+              - listitem [ref=e437]:
+                - link "Apple and Government" [ref=e438] [cursor=pointer]:
+                  - /url: /government/
+              - listitem [ref=e439]:
+                - link "Shop for Veterans and Military" [ref=e440] [cursor=pointer]:
+                  - /url: /us/shop/goto/eppstore/veteransandmilitary
+              - listitem [ref=e441]:
+                - link "Shop for State and Local Employees" [ref=e442] [cursor=pointer]:
+                  - /url: /us_epp_67909/store
+              - listitem [ref=e443]:
+                - link "Shop for Federal Employees" [ref=e444] [cursor=pointer]:
+                  - /url: /us_epp_55499/store
+        - generic [ref=e445]:
+          - generic:
+            - heading "Apple Values" [level=3] [ref=e446]
+            - list [ref=e448]:
+              - listitem [ref=e449]:
+                - link "Accessibility" [ref=e450] [cursor=pointer]:
+                  - /url: /accessibility/
+              - listitem [ref=e451]:
+                - link "Education" [ref=e452] [cursor=pointer]:
+                  - /url: /education-initiative/
+              - listitem [ref=e453]:
+                - link "Environment" [ref=e454] [cursor=pointer]:
+                  - /url: /environment/
+              - listitem [ref=e455]:
+                - link "Inclusion and Diversity" [ref=e456] [cursor=pointer]:
+                  - /url: /diversity/
+              - listitem [ref=e457]:
+                - link "Privacy" [ref=e458] [cursor=pointer]:
+                  - /url: /privacy/
+              - listitem [ref=e459]:
+                - link "Racial Equity and Justice" [ref=e460] [cursor=pointer]:
+                  - /url: /racial-equity-justice-initiative/
+              - listitem [ref=e461]:
+                - link "Supply Chain Innovation" [ref=e462] [cursor=pointer]:
+                  - /url: /supply-chain/
+          - generic:
+            - heading "About Apple" [level=3] [ref=e463]
+            - list [ref=e465]:
+              - listitem [ref=e466]:
+                - link "Newsroom" [ref=e467] [cursor=pointer]:
+                  - /url: /newsroom/
+              - listitem [ref=e468]:
+                - link "Apple Leadership" [ref=e469] [cursor=pointer]:
+                  - /url: /leadership/
+              - listitem [ref=e470]:
+                - link "Career Opportunities" [ref=e471] [cursor=pointer]:
+                  - /url: /careers/us/
+              - listitem [ref=e472]:
+                - link "Investors" [ref=e473] [cursor=pointer]:
+                  - /url: https://investor.apple.com/
+              - listitem [ref=e474]:
+                - link "Ethics & Compliance" [ref=e475] [cursor=pointer]:
+                  - /url: /compliance/
+              - listitem [ref=e476]:
+                - link "Events" [ref=e477] [cursor=pointer]:
+                  - /url: /apple-events/
+              - listitem [ref=e478]:
+                - link "Contact Apple" [ref=e479] [cursor=pointer]:
+                  - /url: /contact/
+      - generic [ref=e480]:
+        - generic [ref=e481]:
+          - text: "More ways to shop:"
+          - link "Find an Apple Store" [ref=e482] [cursor=pointer]:
+            - /url: /retail/
+          - text: or
+          - link "other retailer" [ref=e483] [cursor=pointer]:
+            - /url: https://locate.apple.com/
+          - text: near you.
+          - generic [ref=e484]:
+            - text: Or call
+            - link "1-800-MY-APPLE" [ref=e485] [cursor=pointer]:
+              - /url: tel:1-800-692-7753
+            - text: (1-800-692-7753).
+        - generic [ref=e486]:
+          - generic [ref=e487]:
+            - generic [ref=e488]: Copyright © 2026 Apple Inc. All rights reserved.
+            - list [ref=e489]:
+              - listitem [ref=e490]:
+                - link "Privacy Policy" [ref=e491] [cursor=pointer]:
+                  - /url: /legal/privacy/
+              - listitem [ref=e492]:
+                - link "Terms of Use" [ref=e493] [cursor=pointer]:
+                  - /url: /legal/internet-services/terms/site.html
+              - listitem [ref=e494]:
+                - link "Sales and Refunds" [ref=e495] [cursor=pointer]:
+                  - /url: /us/shop/goto/help/sales_refunds
+              - listitem [ref=e496]:
+                - link "Legal" [ref=e497] [cursor=pointer]:
+                  - /url: /legal/
+              - listitem [ref=e498]:
+                - link "Site Map" [ref=e499] [cursor=pointer]:
+                  - /url: /sitemap/
+          - generic [ref=e500]:
+            - link "United States (English). Choose your country or region" [ref=e501] [cursor=pointer]:
+              - /url: /choose-country-region/
+              - text: United States (English)
+            - link "Esta página está disponible en Español" [ref=e502] [cursor=pointer]:
+              - /url: /us-es/
+              - text: Español

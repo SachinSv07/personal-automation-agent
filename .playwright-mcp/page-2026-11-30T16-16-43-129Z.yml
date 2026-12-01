@@ -1,0 +1,252 @@
+- generic [ref=f9e1]:
+  - banner [ref=f9e3]:
+    - generic [ref=f9e4]:
+      - generic [ref=f9e5]:
+        - button "Main menu" [ref=f9e6] [cursor=pointer]
+        - link "Google" [ref=f9e11] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f9e13]:
+        - generic [ref=f9e15]:
+          - generic:
+            - button "Skip to main content" [ref=f9e16]
+            - button "Accessibility feedback" [ref=f9e19]
+          - navigation [ref=f9e23]:
+            - link "Explore" [ref=f9e26]
+            - link "Flights" [ref=f9e34]
+            - link "Hotels" [ref=f9e42]
+            - link "Vacation rentals" [ref=f9e53]
+        - generic [ref=f9e70]:
+          - button "Change appearance" [ref=f9e72]
+          - tooltip [aria-hidden] [ref=f9e75]: Change appearance
+      - generic [ref=f9e77]:
+        - button "Google apps" [ref=f9e81] [cursor=pointer]
+        - link "Sign in" [ref=f9e85] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=searchandassistant&passive=1209600&continue=https://www.google.com/travel/flights&followup=https://www.google.com/travel/flights&ec=GAZAlQM
+  - generic [ref=f9e93]:
+    - heading "Flights" [level=1] [ref=f9e96]
+    - generic [ref=f9e97]:
+      - search "Flight" [ref=f9e99]:
+        - generic [ref=f9e101]:
+          - generic [ref=f9e102]:
+            - combobox "Change ticket type. Round trip" [ref=f9e107] [cursor=pointer]:
+              - generic [aria-hidden]:
+                - generic: Round trip
+            - button "1 passenger, change number of passengers." [ref=f9e113]:
+              - generic [ref=f9e116]: "1"
+            - combobox "Change seating class. Economy" [ref=f9e126] [cursor=pointer]:
+              - generic [aria-hidden]:
+                - generic: Economy
+          - generic [ref=f9e128]:
+            - generic [ref=f9e129]:
+              - generic [ref=f9e135]:
+                - combobox "Where from?" [ref=f9e136]: Chennai
+                - generic [aria-hidden] [ref=f9e138]: Chennai
+              - generic [ref=f9e142]:
+                - button "Swap origin and destination." [disabled]
+              - combobox "Where to?" [active] [ref=f9e149]
+            - generic [ref=f9e161]:
+              - textbox "Departure" [ref=f9e168]
+              - textbox "Return" [ref=f9e172]
+        - button "Explore destinations" [ref=f9e176]:
+          - generic [ref=f9e181]: Explore
+      - main [ref=f9e182]:
+        - generic [ref=f9e183]:
+          - generic [ref=f9e185]:
+            - generic [ref=f9e188]:
+              - heading "Flexible? Discover the best flight deals with AI" [level=2] [ref=f9e190]
+              - generic [ref=f9e191]: Describe your ideal trip, and let Google Flights find the best deals for you
+            - button "Explore deals with AI" [ref=f9e193]
+          - heading "Find and book cheap flights worldwide and track prices" [level=1] [ref=f9e197]
+          - generic [ref=f9e198]:
+            - generic [ref=f9e199]:
+              - heading "Find cheap flights from India to anywhere" [level=2] [ref=f9e200]
+              - button "Learn more about this section" [ref=f9e203] [cursor=pointer]
+            - generic [ref=f9e207]:
+              - tablist [ref=f9e211]:
+                - tab "Chennai" [selected] [ref=f9e212] [cursor=pointer]
+                - tab "New Delhi" [ref=f9e213] [cursor=pointer]
+                - tab "Mumbai" [ref=f9e214] [cursor=pointer]
+                - tab "Bengaluru" [ref=f9e215] [cursor=pointer]
+              - list [ref=f9e216]:
+                - listitem [ref=f9e217]:
+                  - button "Find flights from Chennai (MAA) to New Delhi (DEL) from ₹19,610. Operated by IndiGo. Jan 31 to Feb 9. 1 stop" [ref=f9e218] [cursor=pointer]:
+                    - generic [ref=f9e219]:
+                      - generic [ref=f9e220]: Chennai
+                      - generic [ref=f9e223]: New Delhi
+                    - generic [ref=f9e224]:
+                      - generic [ref=f9e225]: Jan 31 — Feb 9
+                      - generic [ref=f9e226]:
+                        - generic [aria-hidden] [ref=f9e227]: ·
+                        - text: 1 stop
+                    - generic [ref=f9e228]: from ₹19,610
+                - listitem [ref=f9e233]:
+                  - button "Find flights from Chennai (MAA) to Bengaluru (BLR) from ₹7,787. Operated by IndiGo. Dec 3 to Dec 9. Nonstop" [ref=f9e234] [cursor=pointer]:
+                    - generic [ref=f9e235]:
+                      - generic [ref=f9e236]: Chennai
+                      - generic [ref=f9e239]: Bengaluru
+                    - generic [ref=f9e240]:
+                      - generic [ref=f9e241]: Dec 3 — Dec 9
+                      - generic [ref=f9e242]:
+                        - generic [aria-hidden] [ref=f9e243]: ·
+                        - text: Nonstop
+                    - generic [ref=f9e244]: from ₹7,787
+                - listitem [ref=f9e249]:
+                  - button "Find flights from Chennai (MAA) to Mumbai (BOM) from ₹13,024. Operated by IndiGo. Jan 9 to Jan 15. 1 stop" [ref=f9e250] [cursor=pointer]:
+                    - generic [ref=f9e251]:
+                      - generic [ref=f9e252]: Chennai
+                      - generic [ref=f9e255]: Mumbai
+                    - generic [ref=f9e256]:
+                      - generic [ref=f9e257]: Jan 9 — Jan 15
+                      - generic [ref=f9e258]:
+                        - generic [aria-hidden] [ref=f9e259]: ·
+                        - text: 1 stop
+                    - generic [ref=f9e260]: from ₹13,024
+                - text: · · · · · · · · ·
+              - generic [ref=f9e265]:
+                - button "Explore more destinations from Chennai" [ref=f9e266] [cursor=pointer]
+                - button [aria-hidden] [ref=f9e267]:
+                  - generic [ref=f9e270]: Explore destinations
+          - generic [ref=f9e271]:
+            - heading "Useful tools to help you find the best airline tickets" [level=2] [ref=f9e272]
+            - generic [ref=f9e273]:
+              - tablist [ref=f9e274]:
+                - tab "Find the cheapest days to fly The Date grid and Price graph make it easy to find the best flight deals" [selected] [ref=f9e275] [cursor=pointer]:
+                  - generic [ref=f9e279]:
+                    - generic [ref=f9e280]: Find the cheapest days to fly
+                    - generic [ref=f9e281]: The Date grid and Price graph make it easy to find the best flight deals
+                - tab "Know when to book with price insights Price history and trend data show you the best time to book your airline ticket to get the cheapest price for your flight" [ref=f9e282] [cursor=pointer]:
+                  - generic [ref=f9e286]:
+                    - generic [ref=f9e287]: Know when to book with price insights
+                    - generic [ref=f9e288]: Price history and trend data show you the best time to book your airline ticket to get the cheapest price for your flight
+                - tab "Track flight prices for a trip Not ready to book yet? Observe price changes for a route or flight and get notified when prices drop." [ref=f9e289] [cursor=pointer]:
+                  - generic [ref=f9e294]:
+                    - generic [ref=f9e295]: Track flight prices for a trip
+                    - generic [ref=f9e296]: Not ready to book yet? Observe price changes for a route or flight and get notified when prices drop.
+                - tab "Explore the best flight deals with AI Describe your ideal trip and let Google Flights find you the best deals" [ref=f9e297] [cursor=pointer]:
+                  - generic [ref=f9e301]:
+                    - generic [ref=f9e302]: Explore the best flight deals with AI
+                    - generic [ref=f9e303]: Describe your ideal trip and let Google Flights find you the best deals
+              - tabpanel "Find the cheapest days to fly The Date grid and Price graph make it easy to find the best flight deals" [ref=f9e304]:
+                - generic [ref=f9e305]: Insightful tools help you choose your trip dates
+                - generic [ref=f9e306]: If your travel plans are flexible, use the form above to start searching for a specific trip. Then, play around with the Date grid and Price graph options on the Search page to find the cheapest days to fly and book your tickets.
+          - generic [ref=f9e308]:
+            - heading "Popular flight destinations from India" [level=2] [ref=f9e309]
+            - generic [ref=f9e312]:
+              - link "City image for Goa Goa" [ref=f9e314] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-goa.html
+                - img "City image for Goa" [ref=f9e316]
+                - generic [ref=f9e317]: Goa
+              - link "City image for New Delhi New Delhi" [ref=f9e319] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-new-delhi.html
+                - img "City image for New Delhi" [ref=f9e321]
+                - generic [ref=f9e322]: New Delhi
+              - link "City image for Bengaluru Bengaluru" [ref=f9e324] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-bengaluru.html
+                - img "City image for Bengaluru" [ref=f9e326]
+                - generic [ref=f9e327]: Bengaluru
+              - link "City image for Mumbai Mumbai" [ref=f9e329] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-mumbai.html
+                - img "City image for Mumbai" [ref=f9e331]
+                - generic [ref=f9e332]: Mumbai
+              - link "City image for Hyderabad Hyderabad" [ref=f9e334] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-hyderabad.html
+                - img "City image for Hyderabad" [ref=f9e336]
+                - generic [ref=f9e337]: Hyderabad
+              - link "City image for Chennai Chennai" [ref=f9e339] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-chennai.html
+                - img "City image for Chennai" [ref=f9e341]
+                - generic [ref=f9e342]: Chennai
+              - link "City image for Kolkata Kolkata" [ref=f9e344] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-kolkata.html
+                - img "City image for Kolkata" [ref=f9e346]
+                - generic [ref=f9e347]: Kolkata
+              - link "City image for Ahmedabad Ahmedabad" [ref=f9e349] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-ahmedabad.html
+                - img "City image for Ahmedabad" [ref=f9e351]
+                - generic [ref=f9e352]: Ahmedabad
+              - link "City image for Pune Pune" [ref=f9e354] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-pune.html
+                - img "City image for Pune" [ref=f9e356]
+                - generic [ref=f9e357]: Pune
+              - link "City image for Kochi Kochi" [ref=f9e359] [cursor=pointer]:
+                - /url: https://www.google.com/travel/flights/flights-to-kochi.html
+                - img "City image for Kochi" [ref=f9e361]
+                - generic [ref=f9e362]: Kochi
+          - generic [ref=f9e363]:
+            - heading "Frequently asked questions" [level=2] [ref=f9e365]
+            - group "Frequently asked questions" [ref=f9e366]:
+              - generic [ref=f9e368] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f9e369]: What are some good flight destinations from India?
+                - button "What are some good flight destinations from India?" [ref=f9e372]
+              - generic [ref=f9e378] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f9e379]: How can I find last-minute flight deals?
+                - button "How can I find last-minute flight deals?" [ref=f9e382]
+              - generic [ref=f9e388] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f9e389]: How can I find cheap flights for a weekend getaway?
+                - button "How can I find cheap flights for a weekend getaway?" [ref=f9e392]
+              - generic [ref=f9e398] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f9e399]: How can I find flight deals if my travel plans are flexible?
+                - button "How can I find flight deals if my travel plans are flexible?" [ref=f9e402]
+              - generic [ref=f9e408] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f9e409]: How can I find cheap flights to anywhere?
+                - button "How can I find cheap flights to anywhere?" [ref=f9e412]
+              - generic [ref=f9e418] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f9e419]: How can I get flight alerts for my trip?
+                - button "How can I get flight alerts for my trip?" [ref=f9e422]
+          - heading "Search more flights" [level=2] [ref=f9e427]
+          - generic [ref=f9e428]:
+            - heading "Find cheap flights on popular routes" [level=3] [ref=f9e429]
+            - generic [ref=f9e431]:
+              - tablist [ref=f9e432]:
+                - generic [ref=f9e435]:
+                  - tab "Flights from cities in India" [selected] [ref=f9e437] [cursor=pointer]
+                  - tab "International flights from India" [ref=f9e440] [cursor=pointer]
+                  - tab "Domestic flights in India" [ref=f9e443] [cursor=pointer]
+              - tabpanel "Flights from cities in India" [ref=f9e446]:
+                - generic [ref=f9e448]:
+                  - link "Flights from New Delhi" [ref=f9e449] [cursor=pointer]:
+                    - /url: https://www.google.com/travel/flights/flights-from-new-delhi.html
+                  - link "Flights from Mumbai" [ref=f9e450] [cursor=pointer]:
+                    - /url: https://www.google.com/travel/flights/flights-from-mumbai.html
+                  - link "Flights from Bengaluru" [ref=f9e451] [cursor=pointer]:
+                    - /url: https://www.google.com/travel/flights/flights-from-bengaluru.html
+                  - link "Flights from Hyderabad" [ref=f9e452] [cursor=pointer]:
+                    - /url: https://www.google.com/travel/flights/flights-from-hyderabad.html
+                  - link "Flights from Chennai" [ref=f9e453] [cursor=pointer]:
+                    - /url: https://www.google.com/travel/flights/flights-from-chennai.html
+                  - link "Flights from Kochi" [ref=f9e454] [cursor=pointer]:
+                    - /url: https://www.google.com/travel/flights/flights-from-kochi.html
+      - contentinfo [ref=f9e457]:
+        - generic [ref=f9e459]:
+          - button "Language·English (United States)" [ref=f9e460]
+          - button "Location·India" [ref=f9e466]
+          - button "Currency INR" [ref=f9e473]:
+            - generic [aria-hidden] [ref=f9e486]: Currency·INR
+        - generic [ref=f9e487]:
+          - paragraph [ref=f9e488]: "Current language and currency options applied: English (United States) - India - INR"
+          - paragraph [ref=f9e489]:
+            - text: Displayed currencies may differ from the currencies used to purchase flights.
+            - link "Learn more about currencies" [ref=f9e490] [cursor=pointer]:
+              - /url: https://www.google.com/googlefinance/disclaimer?hl=en-US&gl=IN
+              - text: Learn more
+        - generic [ref=f9e491]:
+          - link "About Google Travel" [ref=f9e492] [cursor=pointer]:
+            - /url: https://about.google/?hl=en-US
+            - text: About
+          - link "Privacy" [ref=f9e493] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-US
+          - link "Terms" [ref=f9e494] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-US
+          - link "Join user studies" [ref=f9e495] [cursor=pointer]:
+            - /url: https://google.qualtrics.com/jfe/form/SV_3NMIMtX0F2zkakR?reserved%3D1%26utm_source%3DFooter%2520link%26utm_medium%3Down_web%26%20utm_campaign%3DQ2%26productTag%3D0%26campaignDate%3DApril2020%26referral_code%3DUXbJ377133&Q_Language=en-US
+          - link "Feedback" [ref=f9e496] [cursor=pointer]:
+            - /url: ./#0
+          - link "Help Center" [ref=f9e497] [cursor=pointer]:
+            - /url: https://support.google.com/travel/?hl=en-US#topic=2475360
+        - generic [ref=f9e499]:
+          - generic [ref=f9e503]:
+            - generic [aria-hidden] [ref=f9e504] [cursor=pointer]: International sites
+            - button "International sites" [ref=f9e507]
+          - generic [ref=f9e515]:
+            - generic [aria-hidden] [ref=f9e516] [cursor=pointer]: Explore flights
+            - button "Explore flights" [ref=f9e519]

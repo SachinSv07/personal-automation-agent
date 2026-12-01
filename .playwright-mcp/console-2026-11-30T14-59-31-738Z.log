@@ -1,0 +1,3 @@
+[    3560ms] [WARNING] "setAttributes" is deprecated, please use "setAttributeForElements" instead. @ https://www.apple.com/newsroom/scripts/pinned-hero-landing.built.js:1
+[    3594ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_light.woff2 @ https://www.apple.com/api-www/global-elements/global-header/v1/assets/globalheader.umd.js:1
+[    4095ms] [WARNING] "setAttributes" is deprecated, please use "setAttributeForElements" instead. @ https://www.apple.com/newsroom/scripts/everyday-feed.bundle.js:1

@@ -1,0 +1,1575 @@
+- generic [active] [ref=e1]:
+  - dialog "Consent to Cookies & Data processing" [ref=e3]:
+    - document [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - heading "Consent to Cookies & Data processing" [level=1] [ref=e7]
+          - generic [ref=e8]:
+            - text: We, and other third parties, use cookies and other technologies to process end device information and other categories of personal data (such as email addresses, IP-addresses, browser information) to integrate content, external services and elements from third parties, perform statistical analysis/measurement, integrate social media features and deliver personalised advertising. Selecting "I Accept" enables tracking technologies to be used for the purposes listed below. Selecting "Reject all" or withdrawing your consent will disable them. If tracking is disabled, some content and advertising may be less relevant. Depending on your preferences, personal data may be shared with up to
+            - link "27 third parties" [ref=e9] [cursor=pointer]:
+              - /url: "#"
+            - text: "and processed by them. Your consent is voluntary and can be withdrawn at any time via the \"Privacy settings\" link at the bottom of the webpage. Your choices will have effect only within this UEFA platform. We and other third parties process data in order to:"
+        - form "Purpose" [ref=e10]:
+          - generic [ref=e11]: Store and/or access information on a device
+          - generic [ref=e12]: Precise geolocation data, and identification through device scanning
+          - generic [ref=e13]: Personalised advertising, selection of personalised content, advertising and content measurement, audience research and services development
+      - form [ref=e14]:
+        - button "I Accept" [ref=e16] [cursor=pointer]
+        - button "Reject all" [ref=e19] [cursor=pointer]
+        - button "Manage preferences" [ref=e22] [cursor=pointer]
+        - generic [ref=e23]:
+          - link "Cookies" [ref=e24] [cursor=pointer]:
+            - /url: "#"
+          - text: "|"
+          - link "Privacy policy" [ref=e25] [cursor=pointer]:
+            - /url: https://www.uefa.com/privacypolicy/
+          - text: "|"
+          - link "T&C" [ref=e26] [cursor=pointer]:
+            - /url: https://www.uefa.com/termsconditions/
+    - 'button "Language: en" [ref=e27] [cursor=pointer]':
+      - generic [aria-hidden] [ref=e28]: EN
+  - generic [ref=e29]:
+    - button "navigation close icon" [ref=e31] [cursor=pointer]:
+      - generic:
+        - img "navigation close icon"
+    - generic [ref=e34]:
+      - generic [ref=e35]: Champions League Official
+      - generic [ref=e36]: Live football scores & Fantasy
+    - generic "Get" [ref=e37]:
+      - button "Get" [ref=e38] [cursor=pointer]
+  - generic [ref=e39]:
+    - link "Skip to main content" [ref=e40] [cursor=pointer]:
+      - /url: "#main-content"
+    - banner [ref=e41]:
+      - generic [ref=e43]:
+        - button [ref=e45] [cursor=pointer]:
+          - generic:
+            - 'img "Image: UEFA.COM" [ref=e46]'
+            - img "navigation dropdown indicator icon"
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e52]: UEFA.com
+              - list [ref=e53]:
+                - listitem [ref=e54]:
+                  - link "Home" [ref=e55] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=e60]:
+                  - link "About" [ref=e61] [cursor=pointer]:
+                    - /url: /about/
+                - listitem [ref=e66]:
+                  - link "National associations" [ref=e67] [cursor=pointer]:
+                    - /url: /nationalassociations/
+                - listitem [ref=e72]:
+                  - link "Running competitions" [ref=e73] [cursor=pointer]:
+                    - /url: /running-competitions/
+                - listitem [ref=e78]:
+                  - link "Development" [ref=e79] [cursor=pointer]:
+                    - /url: /development/
+                - listitem [ref=e84]:
+                  - link "Sustainability" [ref=e85] [cursor=pointer]:
+                    - /url: /sustainability/
+                - listitem [ref=e90]:
+                  - link "News & media" [ref=e91] [cursor=pointer]:
+                    - /url: /news-media/
+            - generic [ref=e97]:
+              - link [ref=e98] [cursor=pointer]:
+                - /url: https://gaming.uefa.com/
+                - img "UEFA Gaming" [ref=e99]
+              - link [ref=e100] [cursor=pointer]:
+                - /url: https://links.uefa.tv/uefacom-header
+                - img "UEFA.tv" [ref=e101]
+              - link "Match calendar" [ref=e102] [cursor=pointer]:
+                - /url: /match-calendar/
+                - img "tab bar matches icon" [ref=e104]
+              - link "Store (national teams)" [ref=e109] [cursor=pointer]:
+                - /url: https://www.shopuefa.com/en/?_s=bm-fi-psc-uefa-hpshopnav
+                - img "features store icon" [ref=e111]
+              - link "Store (clubs)" [ref=e116] [cursor=pointer]:
+                - /url: https://clubcompetitions-shop.com/en-eu?utm_source=uefa&utm_medium=website&utm_campaign=UCL-store
+                - img "features store icon" [ref=e118]
+              - link "UEFA rankings" [ref=e123] [cursor=pointer]:
+                - /url: /nationalassociations/uefarankings/
+                - img "features stats icon" [ref=e125]
+              - link "Tickets and hospitality" [ref=e130] [cursor=pointer]:
+                - /url: /tickets/
+                - img "features tickets icon" [ref=e132]
+          - generic [ref=e137]:
+            - generic [ref=e138]: UEFA competitions
+            - generic [ref=e139]:
+              - generic [ref=e140]: Clubs
+              - generic [ref=e141]:
+                - link "UEFA Champions League" [ref=e142] [cursor=pointer]:
+                  - /url: /uefachampionsleague/
+                  - generic [ref=e144]:
+                    - img "Image:" [ref=e146]
+                    - generic [ref=e147]: UEFA Champions League
+                - link "UEFA Europa League" [ref=e149] [cursor=pointer]:
+                  - /url: /uefaeuropaleague/
+                  - generic [ref=e151]:
+                    - img "Image:" [ref=e153]
+                    - generic [ref=e154]: UEFA Europa League
+                - link "UEFA Conference League" [ref=e156] [cursor=pointer]:
+                  - /url: /uefaconferenceleague/
+                  - generic [ref=e158]:
+                    - img "Image:" [ref=e160]
+                    - generic [ref=e161]: UEFA Conference League
+                - link "UEFA Super Cup" [ref=e163] [cursor=pointer]:
+                  - /url: /uefasupercup/
+                  - generic [ref=e165]:
+                    - img "Image:" [ref=e167]
+                    - generic [ref=e168]: UEFA Super Cup
+                - link "UEFA Youth League" [ref=e170] [cursor=pointer]:
+                  - /url: /uefayouthleague/
+                  - generic [ref=e172]:
+                    - img "Image:" [ref=e174]
+                    - generic [ref=e175]: UEFA Youth League
+                - link "Under-20 Intercontinental Cup" [ref=e177] [cursor=pointer]:
+                  - /url: /under20intercontinental/
+                  - generic [ref=e179]:
+                    - img "Image:" [ref=e181]
+                    - generic [ref=e182]: Under-20 Intercontinental Cup
+            - generic [ref=e184]:
+              - generic [ref=e185]: National
+              - generic [ref=e186]:
+                - link "European Qualifiers" [ref=e187] [cursor=pointer]:
+                  - /url: /european-qualifiers/
+                  - generic [ref=e189]:
+                    - img "Image:" [ref=e191]
+                    - generic [ref=e192]: European Qualifiers
+                - link "UEFA EURO 2028" [ref=e194] [cursor=pointer]:
+                  - /url: /euro2028/
+                  - generic [ref=e196]:
+                    - img "Image:" [ref=e198]
+                    - generic [ref=e199]: UEFA EURO 2028
+                - link "UEFA Nations League" [ref=e201] [cursor=pointer]:
+                  - /url: /uefanationsleague/
+                  - generic [ref=e203]:
+                    - img "Image:" [ref=e205]
+                    - generic [ref=e206]: UEFA Nations League
+                - link "Finalissima" [ref=e208] [cursor=pointer]:
+                  - /url: /finalissima/
+                  - generic [ref=e210]:
+                    - img "Image:" [ref=e212]
+                    - generic [ref=e213]: Finalissima
+                - link "UEFA Under-21" [ref=e215] [cursor=pointer]:
+                  - /url: /under21/
+                  - generic [ref=e217]:
+                    - img "Image:" [ref=e219]
+                    - generic [ref=e220]: UEFA Under-21
+            - generic [ref=e222]:
+              - generic [ref=e223]: Women
+              - generic [ref=e224]:
+                - link "UEFA Women's Champions League" [ref=e225] [cursor=pointer]:
+                  - /url: /womenschampionsleague/
+                  - generic [ref=e227]:
+                    - img "Image:" [ref=e229]
+                    - generic [ref=e230]: UEFA Women's Champions League
+                - link "UEFA Women's EURO" [ref=e232] [cursor=pointer]:
+                  - /url: /womenseuro/
+                  - generic [ref=e234]:
+                    - img "Image:" [ref=e236]
+                    - generic [ref=e237]: UEFA Women's EURO
+                - link "UEFA Women’s Europa Cup" [ref=e239] [cursor=pointer]:
+                  - /url: /womenseuropacup/
+                  - generic [ref=e241]:
+                    - img "Image:" [ref=e243]
+                    - generic [ref=e244]: UEFA Women’s Europa Cup
+                - link "Women's European Qualifiers" [ref=e246] [cursor=pointer]:
+                  - /url: /womenseuropeanqualifiers/
+                  - generic [ref=e248]:
+                    - img "Image:" [ref=e250]
+                    - generic [ref=e251]: Women's European Qualifiers
+                - link "UEFA Women's Nations League" [ref=e253] [cursor=pointer]:
+                  - /url: /womensnationsleague/
+                  - generic [ref=e255]:
+                    - img "Image:" [ref=e257]
+                    - generic [ref=e258]: UEFA Women's Nations League
+                - link "Women's Finalissima" [ref=e260] [cursor=pointer]:
+                  - /url: /womensfinalissima/
+                  - generic [ref=e262]:
+                    - img "Image:" [ref=e264]
+                    - generic [ref=e265]: Women's Finalissima
+                - link "UEFA Women's Under-19" [ref=e267] [cursor=pointer]:
+                  - /url: /womensunder19/
+                  - generic [ref=e269]:
+                    - img "Image:" [ref=e271]
+                    - generic [ref=e272]: UEFA Women's Under-19
+                - link "UEFA Women's Under-17" [ref=e274] [cursor=pointer]:
+                  - /url: /womensunder17/
+                  - generic [ref=e276]:
+                    - img "Image:" [ref=e278]
+                    - generic [ref=e279]: UEFA Women's Under-17
+            - generic [ref=e281]:
+              - generic [ref=e282]: Youth & Amateur
+              - generic [ref=e283]:
+                - link "UEFA Under-19" [ref=e284] [cursor=pointer]:
+                  - /url: /under19/
+                  - generic [ref=e286]:
+                    - img "Image:" [ref=e288]
+                    - generic [ref=e289]: UEFA Under-19
+                - link "UEFA Under-17" [ref=e291] [cursor=pointer]:
+                  - /url: /under17/
+                  - generic [ref=e293]:
+                    - img "Image:" [ref=e295]
+                    - generic [ref=e296]: UEFA Under-17
+                - link "UEFA Regions' Cup" [ref=e298] [cursor=pointer]:
+                  - /url: /regionscup/
+                  - generic [ref=e300]:
+                    - img "Image:" [ref=e302]
+                    - generic [ref=e303]: UEFA Regions' Cup
+            - generic [ref=e305]:
+              - generic [ref=e306]: Futsal
+              - generic [ref=e307]:
+                - link "UEFA Futsal Champions League" [ref=e308] [cursor=pointer]:
+                  - /url: /uefafutsalchampionsleague/
+                  - generic [ref=e310]:
+                    - img "Image:" [ref=e312]
+                    - generic [ref=e313]: UEFA Futsal Champions League
+                - link "UEFA Futsal EURO" [ref=e315] [cursor=pointer]:
+                  - /url: /futsaleuro/
+                  - generic [ref=e317]:
+                    - img "Image:" [ref=e319]
+                    - generic [ref=e320]: UEFA Futsal EURO
+                - link "Futsal Finalissima" [ref=e322] [cursor=pointer]:
+                  - /url: /futsalfinalissima/
+                  - generic [ref=e324]:
+                    - img "Image:" [ref=e326]
+                    - generic [ref=e327]: Futsal Finalissima
+                - link "UEFA Women's Futsal EURO" [ref=e329] [cursor=pointer]:
+                  - /url: /womensfutsaleuro/
+                  - generic [ref=e331]:
+                    - img "Image:" [ref=e333]
+                    - generic [ref=e334]: UEFA Women's Futsal EURO
+                - link "UEFA U-19 Futsal EURO" [ref=e336] [cursor=pointer]:
+                  - /url: /futsalunder19/
+                  - generic [ref=e338]:
+                    - img "Image:" [ref=e340]
+                    - generic [ref=e341]: UEFA U-19 Futsal EURO
+                - link "FIFA Futsal World Cup" [ref=e343] [cursor=pointer]:
+                  - /url: /futsalworldcup/
+                  - generic [ref=e345]:
+                    - img "Image:" [ref=e347]
+                    - generic [ref=e348]: FIFA Futsal World Cup
+                - link "Women’s Futsal European Qualifiers" [ref=e350] [cursor=pointer]:
+                  - /url: /womensfutsalqualifiers/
+                  - generic [ref=e352]:
+                    - img "Image:" [ref=e354]
+                    - generic [ref=e355]: Women’s Futsal European Qualifiers
+        - generic [ref=e358]:
+          - button "Log in login" [ref=e360] [cursor=pointer]:
+            - generic:
+              - generic [ref=e361]: Log in
+              - img "login"
+          - button "close" [ref=e364] [cursor=pointer]:
+            - generic:
+              - img "close"
+    - generic [ref=e366]:
+      - navigation "Main navigation" [ref=e369]:
+        - link "UEFA Champions League" [ref=e370] [cursor=pointer]:
+          - /url: /uefachampionsleague/
+        - generic [ref=e371]:
+          - menu [ref=e372]:
+            - menuitem [ref=e373]:
+              - link "Matches" [ref=e374]:
+                - link "Matches" [ref=e375] [cursor=pointer]:
+                  - /url: /uefachampionsleague/fixtures-results/
+            - menuitem [ref=e378]:
+              - link "Table" [ref=e379]:
+                - link "Table" [ref=e380] [cursor=pointer]:
+                  - /url: /uefachampionsleague/standings/
+            - menuitem [ref=e383]:
+              - link "UEFA.tv" [ref=e384]:
+                - link "UEFA.tv" [ref=e385] [cursor=pointer]:
+                  - /url: /uefachampionsleague/uefatv/
+            - menuitem [ref=e388]:
+              - link "Draws" [ref=e389]:
+                - link "Draws" [ref=e390] [cursor=pointer]:
+                  - /url: /uefachampionsleague/draws/
+            - menuitem [ref=e393]:
+              - link "Result simulator" [ref=e394]:
+                - link "Result simulator" [ref=e395] [cursor=pointer]:
+                  - /url: /uefachampionsleague/simulator/
+            - menuitem [ref=e398]:
+              - button [ref=e399] [cursor=pointer]:
+                - generic [ref=e400]:
+                  - button "Gaming" [ref=e401]:
+                    - button [ref=e402]:
+                      - generic [ref=e403]: Gaming
+                      - img "navigation dropdown indicator icon" [ref=e406]
+                  - generic:
+                    - generic: All games
+                    - generic: Fantasy Football
+                    - generic: Predict Six
+                    - generic: Bracket
+                    - generic: Quiz Arena
+                    - generic: More or Less
+                    - generic: Goal of the Day
+                    - generic: Player of the Week
+                    - generic: eChampions League
+                    - generic: My gaming profile
+            - menuitem [ref=e410]:
+              - button [ref=e411] [cursor=pointer]:
+                - generic [ref=e412]:
+                  - button "Stats" [ref=e413]:
+                    - button [ref=e414]:
+                      - generic [ref=e415]: Stats
+                      - img "navigation dropdown indicator icon" [ref=e418]
+                  - generic:
+                    - generic: Club stats
+                    - generic: Player stats
+                    - generic: Top scorer
+                    - generic: Qualifying phase
+                    - generic: All-time stats
+                    - generic: Performance Zone
+            - menuitem [ref=e422]:
+              - button "Teams" [ref=e423] [cursor=pointer]:
+                - button "Teams" [ref=e424]
+            - menuitem [ref=e427]:
+              - button "News" [ref=e428] [cursor=pointer]:
+                - button "News" [ref=e429]
+            - menuitem [ref=e432]:
+              - button [ref=e433] [cursor=pointer]:
+                - generic [ref=e434]:
+                  - button "History" [ref=e435]:
+                    - button [ref=e436]:
+                      - generic [ref=e437]: History
+                      - img "navigation dropdown indicator icon" [ref=e440]
+                  - generic:
+                    - generic: Seasons
+                    - generic: All-time stats
+                    - generic: Video
+                    - generic: Teams
+                    - generic: Most titles
+            - menuitem [ref=e444]:
+              - button "About" [ref=e445] [cursor=pointer]:
+                - button "About" [ref=e446]
+            - menuitem [ref=e449]:
+              - button "Store (clubs)" [ref=e450] [cursor=pointer]:
+                - button "Store (clubs)" [ref=e451]
+          - button [ref=e454] [cursor=pointer]:
+            - generic [ref=e455]:
+              - button "More" [ref=e456]:
+                - button [ref=e457]:
+                  - generic [ref=e458]: More
+                  - img "navigation dropdown indicator icon" [ref=e461]
+              - generic:
+                - generic: Stats
+                - generic:
+                  - generic: Club stats
+                  - generic: Player stats
+                  - generic: Top scorer
+                  - generic: Qualifying phase
+                  - generic: All-time stats
+                  - generic: Performance Zone
+                - generic: Teams
+                - generic: News
+                - generic: History
+                - generic:
+                  - generic: Seasons
+                  - generic: All-time stats
+                  - generic: Video
+                  - generic: Teams
+                  - generic: Most titles
+                - generic: About
+                - generic: Store (clubs)
+      - generic [ref=e465]:
+        - heading "UEFA Champions League 2026/2027" [level=1]
+        - region [ref=e466]:
+          - generic [ref=e470]:
+            - generic [ref=e471]:
+              - generic [ref=e473]:
+                - generic "Upcoming match - Viking - Feyenoord" [ref=e474]:
+                  - link "2049651--viking-vs-feyenoord" [ref=e475] [cursor=pointer]:
+                    - /url: /uefachampionsleague/match/2049651--viking-vs-feyenoord/
+                    - generic [ref=e477]:
+                      - generic [ref=e479]:
+                        - generic [ref=e480]: 8 Dec,
+                        - generic [ref=e481]: 23:15
+                      - generic [ref=e484]:
+                        - generic [ref=e485]:
+                          - generic [ref=e486]: Viking
+                          - img "Viking FK" [ref=e489]
+                        - generic [ref=e490]:
+                          - generic [ref=e491]: Feyenoord
+                          - img "Feyenoord" [ref=e494]
+                - generic "Upcoming match - Villarreal - Sabah" [ref=e496]:
+                  - link "2049649--villarreal-vs-sabah" [ref=e497] [cursor=pointer]:
+                    - /url: /uefachampionsleague/match/2049649--villarreal-vs-sabah/
+                    - generic [ref=e499]:
+                      - generic [ref=e501]:
+                        - generic [ref=e502]: 8 Dec,
+                        - generic [ref=e503]: 23:15
+                      - generic [ref=e506]:
+                        - generic [ref=e507]:
+                          - generic [ref=e508]: Villarreal
+                          - img "Villarreal CF" [ref=e511]
+                        - generic [ref=e512]:
+                          - generic [ref=e513]: Sabah
+                          - img "Sabah FC" [ref=e516]
+                - generic "Upcoming match - AEK Athens - Galatasaray" [ref=e518]:
+                  - link "2049650--aek-athens-vs-galatasaray" [ref=e519] [cursor=pointer]:
+                    - /url: /uefachampionsleague/match/2049650--aek-athens-vs-galatasaray/
+                    - generic [ref=e521]:
+                      - generic [ref=e523]:
+                        - generic [ref=e524]: 9 Dec,
+                        - generic [ref=e525]: 01:30
+                      - generic [ref=e528]:
+                        - generic [ref=e529]:
+                          - generic [ref=e530]: AEK Athens
+                          - img "AEK Athens FC" [ref=e533]
+                        - generic [ref=e534]:
+                          - generic [ref=e535]: Galatasaray
+                          - img "Galatasaray A.Ş." [ref=e538]
+                - generic "Upcoming match - Napoli - Club Brugge" [ref=e540]:
+                  - link "2049648--napoli-vs-club-brugge" [ref=e541] [cursor=pointer]:
+                    - /url: /uefachampionsleague/match/2049648--napoli-vs-club-brugge/
+                    - generic [ref=e543]:
+                      - generic [ref=e545]:
+                        - generic [ref=e546]: 9 Dec,
+                        - generic [ref=e547]: 01:30
+                      - generic [ref=e550]:
+                        - generic [ref=e551]:
+                          - generic [ref=e552]: Napoli
+                          - img "SSC Napoli" [ref=e555]
+                        - generic [ref=e556]:
+                          - generic [ref=e557]: Club Brugge
+                          - img "Club Brugge KV" [ref=e560]
+                - generic "Upcoming match - Man Utd - Leipzig" [ref=e562]:
+                  - link "2049647--man-utd-vs-leipzig" [ref=e563] [cursor=pointer]:
+                    - /url: /uefachampionsleague/match/2049647--man-utd-vs-leipzig/
+                    - generic [ref=e565]:
+                      - generic [ref=e567]:
+                        - generic [ref=e568]: 9 Dec,
+                        - generic [ref=e569]: 01:30
+                      - generic [ref=e572]:
+                        - generic [ref=e573]:
+                          - generic [ref=e574]: Man Utd
+                          - img "Manchester United" [ref=e577]
+                        - generic [ref=e578]:
+                          - generic [ref=e579]: Leipzig
+                          - img "RB Leipzig" [ref=e582]
+                - link "2049646--aston-villa-vs-paris" [ref=e585] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049646--aston-villa-vs-paris/
+                - link "2049645--roma-vs-sporting-cp" [ref=e588] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049645--roma-vs-sporting-cp/
+                - link "2049644--barcelona-vs-man-city" [ref=e591] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049644--barcelona-vs-man-city/
+                - link "2049643--bayern-munchen-vs-slavia-praha" [ref=e594] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049643--bayern-munchen-vs-slavia-praha/
+                - link "2049657--s-bratislava-vs-shakhtar" [ref=e597] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049657--s-bratislava-vs-shakhtar/
+                - link "2049655--real-betis-vs-como" [ref=e600] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049655--real-betis-vs-como/
+                - link "2049660--lens-vs-bodo-glimt" [ref=e603] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049660--lens-vs-bodo-glimt/
+                - link "2049659--lask-vs-fenerbahce" [ref=e606] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049659--lask-vs-fenerbahce/
+                - link "2049658--stuttgart-vs-lille" [ref=e609] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049658--stuttgart-vs-lille/
+                - link "2049656--psv-vs-atleti" [ref=e612] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049656--psv-vs-atleti/
+                - link "2049654--b-dortmund-vs-inter" [ref=e615] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049654--b-dortmund-vs-inter/
+                - link "2049653--arsenal-vs-real-madrid" [ref=e618] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049653--arsenal-vs-real-madrid/
+                - link "2049652--liverpool-vs-porto" [ref=e621] [cursor=pointer]:
+                  - /url: /uefachampionsleague/match/2049652--liverpool-vs-porto/
+              - generic [ref=e623] [cursor=pointer]
+            - link "View all matches View all matches" [ref=e626] [cursor=pointer]:
+              - /url: /uefachampionsleague/fixtures-results/
+              - generic:
+                - img "View all matches"
+                - text: View all matches
+        - generic [ref=e632]:
+          - button "Previous Stories" [disabled] [ref=e633]
+          - generic [ref=e636]:
+            - link "Behind the scenes 👀 Behind the scenes 👀" [ref=e637] [cursor=pointer]:
+              - /url: "#ucl-top-stories/b48eb356-48e8-c7e2-51ad-3a253e594ec2?openedReason=storyListTap"
+              - img "Behind the scenes 👀" [ref=e640]
+              - generic [ref=e643]: Behind the scenes 👀
+            - link "Every goal from MD5 📺 Every goal from MD5 📺" [ref=e644] [cursor=pointer]:
+              - /url: "#ucl-top-stories/5b029b90-a096-5097-726e-3a253e51a5a8?openedReason=storyListTap"
+              - img "Every goal from MD5 📺" [ref=e647]
+              - generic [ref=e650]: Every goal from MD5 📺
+            - link "Cherki & Mbappé 🤩 Cherki & Mbappé 🤩" [ref=e651] [cursor=pointer]:
+              - /url: "#ucl-top-stories/2c4e77e7-9b8d-7084-ea62-3a252a0b960f?openedReason=storyListTap"
+              - img "Cherki & Mbappé 🤩" [ref=e654]
+              - generic [ref=e657]: Cherki & Mbappé 🤩
+            - link "Fernandes flourishes ✨ Fernandes flourishes ✨" [ref=e658] [cursor=pointer]:
+              - /url: "#ucl-top-stories/ac72ec5c-c13a-ae92-dd73-3a2239936289?openedReason=storyListTap"
+              - img "Fernandes flourishes ✨" [ref=e661]
+              - generic [ref=e664]: Fernandes flourishes ✨
+            - link "Bellingham's POV 👀 Bellingham's POV 👀" [ref=e665] [cursor=pointer]:
+              - /url: "#ucl-top-stories/f3adf8e6-77e8-73ad-5e2a-3a253f021560?openedReason=storyListTap"
+              - img "Bellingham's POV 👀" [ref=e668]
+              - generic [ref=e671]: Bellingham's POV 👀
+            - link "Standouts on MD5 📊 Standouts on MD5 📊" [ref=e672] [cursor=pointer]:
+              - /url: "#ucl-top-stories/895d5ddd-448d-6d57-b255-3a252eec131e?openedReason=storyListTap"
+              - img "Standouts on MD5 📊" [ref=e675]
+              - generic [ref=e678]: Standouts on MD5 📊
+            - link "From the stands 📱 From the stands 📱" [ref=e679] [cursor=pointer]:
+              - /url: "#ucl-top-stories/178b838e-b7ce-133d-bf5c-3a2239b687d2?openedReason=storyListTap"
+              - img "From the stands 📱" [ref=e682]
+              - generic [ref=e685]: From the stands 📱
+            - 'link "Great Goals: MD5 📺 Great Goals: MD5 📺" [ref=e686] [cursor=pointer]':
+              - /url: "#ucl-top-stories/8cb55717-0a50-7703-ad61-3a252e963852?openedReason=storyListTap"
+              - 'img "Great Goals: MD5 📺" [ref=e689]'
+              - generic [ref=e692]: "Great Goals: MD5 📺"
+            - 'link "My Game: Pedri 📺 My Game: Pedri 📺" [ref=e693] [cursor=pointer]':
+              - /url: "#ucl-top-stories/127e3a82-6526-e648-df58-3a252ad9377d?openedReason=storyListTap"
+              - 'img "My Game: Pedri 📺" [ref=e696]'
+              - generic [ref=e699]: "My Game: Pedri 📺"
+            - link "Most points! 📱 Most points! 📱" [ref=e700] [cursor=pointer]:
+              - /url: "#ucl-top-stories/08477492-7073-4610-f84c-3a252abbc1a9?openedReason=storyListTap"
+              - img "Most points! 📱" [ref=e703]
+              - generic [ref=e706]: Most points! 📱
+            - link "Winners ⚽":
+              - /url: "#ucl-top-stories/d7ef4981-5aea-da1e-198f-3a22398bee6f?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Winners ⚽"
+            - link "Anthony Gordon 🏅":
+              - /url: "#ucl-top-stories/790e9b1f-3a13-508e-d1b2-3a2248f3bd6f?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Anthony Gordon 🏅"
+            - link "PS5 up for grabs! 📱":
+              - /url: "#ucl-top-stories/5810fac3-e796-a829-6687-3a2248fa452c?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "PS5 up for grabs! 📱"
+            - link "Great photos 📸":
+              - /url: "#ucl-top-stories/3aed93f5-84ab-548d-5249-3a2248f5d097?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Great photos 📸"
+            - link "Balde 🔗 Adeyemi":
+              - /url: "#ucl-top-stories/3d8931c8-2803-fc20-77b9-3a223991b4d2?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Balde 🔗 Adeyemi"
+            - link "Matvéi Safónov 💪":
+              - /url: "#ucl-top-stories/80cdba00-ddac-675e-0daa-3a223992381e?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Matvéi Safónov 💪"
+            - link "Bruno & Gordon 🏆":
+              - /url: "#ucl-top-stories/db57c997-708f-0852-2dfa-3a223994a672?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Bruno & Gordon 🏆"
+            - link "Classic saves 🧤":
+              - /url: "#ucl-top-stories/b268fcc8-2e05-f0c6-c9b0-3a1cd61ce400?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Classic saves 🧤"
+            - link "Classic goals ⚽":
+              - /url: "#ucl-top-stories/8590a51d-9b7e-3680-a7a6-3a1c503be329?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Classic goals ⚽"
+            - link "Slick from Arsenal 😎":
+              - /url: "#ucl-top-stories/294c7a9b-d9da-9dc7-0517-3a2248f8710b?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Slick from Arsenal 😎"
+            - link "Paz, Doué & co. ✨":
+              - /url: "#ucl-top-stories/d5f9b365-09f7-bd5a-aa4d-3a2248f766d4?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Paz, Doué & co. ✨"
+            - link "Every goal from MD4 📺":
+              - /url: "#ucl-top-stories/b24ed044-246e-4efe-1837-3a24d23a531a?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Every goal from MD4 📺"
+            - link "Race to qualify 📈":
+              - /url: "#ucl-top-stories/f04d8b68-15a9-80f4-4091-3a24c36569b4?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Race to qualify 📈"
+            - link "Watch Lens 1-9 Como 📺":
+              - /url: "#ucl-top-stories/e5776812-3bf0-99e6-df0d-3a24c2bbe684?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Watch Lens 1-9 Como 📺"
+            - link "Cristiano Ronaldo 🙌":
+              - /url: "#ucl-top-stories/6381ae87-36ef-b36c-b448-3a1448cfe3e2?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Cristiano Ronaldo 🙌"
+            - link "100+ game keepers 🧤":
+              - /url: "#ucl-top-stories/83db74d7-5ae4-fe60-1776-3a20512695ee?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "100+ game keepers 🧤"
+            - link "How good was Henry?":
+              - /url: "#ucl-top-stories/738405f9-b785-488f-da3e-3a24af3f868f?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "How good was Henry?"
+            - link "Harry Kane 🎙️":
+              - /url: "#ucl-top-stories/0624cb69-4aad-76a4-0138-3a24ae6253e3?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Harry Kane 🎙️"
+            - link "Mascots magic 🙌":
+              - /url: "#ucl-top-stories/9f22ea57-f4c8-d628-af22-3a2239a9c74e?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Mascots magic 🙌"
+            - link "Every goal from MD3 📺":
+              - /url: "#ucl-top-stories/68b68580-af01-39f8-9241-3a248b8c446d?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Every goal from MD3 📺"
+            - link "Ballon d'Or winners":
+              - /url: "#ucl-top-stories/8e4d6f46-35f0-2b70-3f86-3a248b10dae4?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Ballon d'Or winners"
+            - link "2026 Ballon d'Or ✨":
+              - /url: "#ucl-top-stories/933550fd-fbc6-695e-2275-3a248ac82598?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "2026 Ballon d'Or ✨"
+            - link "Every goal from MD2 📺":
+              - /url: "#ucl-top-stories/89c312ae-597d-1ac2-6476-3a244e963242?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Every goal from MD2 📺"
+            - link "Every goal from MD1 📺":
+              - /url: "#ucl-top-stories/54225185-6079-9707-9cdf-3a23b1877519?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Every goal from MD1 📺"
+            - link "Kylian Mbappé 📸":
+              - /url: "#ucl-top-stories/5e3a1e6f-8378-f3f8-5617-3a24290a7feb?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Kylian Mbappé 📸"
+            - link "100+ UCL games 👑":
+              - /url: "#ucl-top-stories/e7eadf9b-2f9c-d52d-e98a-3a16a891d363?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "100+ UCL games 👑"
+            - link "All-time top scorers ⚽":
+              - /url: "#ucl-top-stories/a6cf67d0-f768-2443-b2e7-3a180d14c1d2?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "All-time top scorers ⚽"
+            - link "Lionel Messi ✨":
+              - /url: "#ucl-top-stories/d4964b4e-e372-9910-b7c1-3a169dedac09?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Lionel Messi ✨"
+            - link "20 years of Messi 👑":
+              - /url: "#ucl-top-stories/ae22c8df-5d95-d022-7225-3a220afdba63?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "20 years of Messi 👑"
+            - link "Roma 📸":
+              - /url: "#ucl-top-stories/a502d4ef-5936-8261-8530-3a23c2093e52?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Roma 📸"
+            - link "Atleti 📸":
+              - /url: "#ucl-top-stories/0b787760-d8f0-4c66-8cc0-3a23c117886d?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Atleti 📸"
+            - link "Paris 📸":
+              - /url: "#ucl-top-stories/e222f408-c1f4-bbc0-9235-3a23c1e74d7b?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Paris 📸"
+            - link "Liverpool 📸":
+              - /url: "#ucl-top-stories/201bb8ce-1489-0aff-6ded-3a23a24cd272?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Liverpool 📸"
+            - link "Barcelona 📸":
+              - /url: "#ucl-top-stories/02f85b65-04cd-a1a1-20d8-3a23a24222ea?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Barcelona 📸"
+            - link "Galatasaray 📸":
+              - /url: "#ucl-top-stories/6d68831f-852f-3140-78d5-3a237e3c801b?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Galatasaray 📸"
+            - link "Sporting CP 📸":
+              - /url: "#ucl-top-stories/3aa2ac68-7fea-d4aa-3b70-3a236eb96c4a?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Sporting CP 📸"
+            - link "Napoli 📸":
+              - /url: "#ucl-top-stories/69bf8f1c-19a6-c5fb-b795-3a2378df8041?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Napoli 📸"
+            - link "Inter 📸":
+              - /url: "#ucl-top-stories/bee15235-9135-8dc0-becf-3a236f4aa32a?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Inter 📸"
+            - link "B. Dortmund 📸":
+              - /url: "#ucl-top-stories/f5ac5a38-80ed-8019-f294-3a236f55e24a?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "B. Dortmund 📸"
+            - link "Debut patches 👕":
+              - /url: "#ucl-top-stories/1360a076-827e-f8d4-ff49-3a23737804ec?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Debut patches 👕"
+            - link "Barcola ✨":
+              - /url: "#ucl-top-stories/6b922685-25f8-a59c-58ff-3a22b54820af?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Barcola ✨"
+            - link "Man City 📸":
+              - /url: "#ucl-top-stories/becfbb40-89de-3741-eff0-3a2354b92951?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Man City 📸"
+            - link "Arsenal 📸":
+              - /url: "#ucl-top-stories/739478f5-1628-68a6-fe91-3a235524d482?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Arsenal 📸"
+            - link "⚽🏆":
+              - /url: "#ucl-top-stories/4a5f1ec1-08ca-a5c9-7c50-3a234f8e5b35?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "⚽🏆"
+            - link "Man Utd 📸":
+              - /url: "#ucl-top-stories/eaa88d0e-a97e-3848-24d0-3a234b693290?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Man Utd 📸"
+            - link "Rice ⭐":
+              - /url: "#ucl-top-stories/dedbb016-3e81-83c2-5549-3a234b2fc8b7?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Rice ⭐"
+            - link "Ferran 🇪🇸":
+              - /url: "#ucl-top-stories/a4a875c1-1e82-65a0-6b1f-3a2290f15a9b?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Ferran 🇪🇸"
+            - link "Ronaldo 🥶":
+              - /url: "#ucl-top-stories/e6a62ea4-8f6a-71c8-2f07-3a229b43b429?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Ronaldo 🥶"
+            - link "Real Madrid 📸":
+              - /url: "#ucl-top-stories/5f062ab1-ce16-6bb1-e75c-3a232c645652?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Real Madrid 📸"
+            - link "Bayern 📸":
+              - /url: "#ucl-top-stories/cd5054a3-fde2-f201-8b5f-3a232c5ae841?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Bayern 📸"
+            - link "Rodri ✨":
+              - /url: "#ucl-top-stories/868886d7-a3f4-3205-879d-3a22ba721a6a?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Rodri ✨"
+            - link "Vini Jr. 😮‍💨":
+              - /url: "#ucl-top-stories/3b30b949-c3ea-6846-76c9-3a22102a6ea4?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Vini Jr. 😮‍💨"
+            - link "Osimhen 🌟":
+              - /url: "#ucl-top-stories/381c7858-e238-5eab-4c18-3a22d9473ee7?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Osimhen 🌟"
+            - link "Neymar ✨":
+              - /url: "#ucl-top-stories/32de5296-c3ba-b785-6575-3a144962b59b?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Neymar ✨"
+            - link "Yamal 🇪🇸":
+              - /url: "#ucl-top-stories/cecb8ea8-eda8-4b98-e7ff-3a227304ed4a?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Yamal 🇪🇸"
+            - link "Michael Olise 😎":
+              - /url: "#ucl-top-stories/911b67a7-e82b-e7de-a549-3a2258a6d155?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Michael Olise 😎"
+            - link "Cristiano Ronaldo 🎯":
+              - /url: "#ucl-top-stories/cc597933-6618-c706-fda3-3a1f40b31c9b?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Cristiano Ronaldo 🎯"
+            - link "Harry Kane 📸":
+              - /url: "#ucl-top-stories/67124520-3280-de0d-b9a2-3a20bd1e9e93?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Harry Kane 📸"
+            - link "Bellingham ⚽":
+              - /url: "#ucl-top-stories/8e176d26-15a0-1df4-4c57-3a18e4ea2801?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Bellingham ⚽"
+            - link "2026 final ⚽":
+              - /url: "#ucl-top-stories/b3699bc5-f7bf-0d80-814a-3a218be1d46d?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "2026 final ⚽"
+            - link "Champions 📸":
+              - /url: "#ucl-top-stories/21370419-91c2-c389-2ae3-3a218f99948d?openedReason=storyListTap"
+              - generic:
+                - generic:
+                  - img "Champions 📸"
+          - button "Next Stories" [ref=e707] [cursor=pointer]
+        - region [ref=e710]:
+          - region [ref=e711]
+          - generic [ref=e715]:
+            - heading "Featuring today" [level=2] [ref=e716]
+            - generic [ref=e718]:
+              - link "Priceless Moments of the Week" [ref=e721] [cursor=pointer]:
+                - /url: /uefachampionsleague/news/02ab-222b591d6480-962264caea1e-1000--priceless-moments-of-the-week-jude-bellingham-bruno-fern/
+                - article [ref=e722]:
+                  - generic [ref=e723]:
+                    - generic [ref=e724]:
+                      - generic:
+                        - img "sponsor"
+                      - figure [ref=e726]:
+                        - img "Priceless Moments of the Week" [ref=e728]
+                    - heading "Priceless Moments of the Week" [level=3] [ref=e731]
+              - generic [ref=e732]:
+                - heading "Headlines" [level=2] [ref=e733]
+                - generic [ref=e734]:
+                  - link "This week's all-star 11" [ref=e737] [cursor=pointer]:
+                    - /url: /uefachampionsleague/news/02ab-222a04aa43cd-5849c324d86c-1000--champions-league-team-of-the-week-matchday-5/
+                    - article [ref=e738]:
+                      - generic [ref=e739]:
+                        - figure [ref=e742]:
+                          - img "This week's all-star 11" [ref=e745]
+                        - heading "This week's all-star 11" [level=3] [ref=e748]
+                  - 'link "Matchday 5: Watch every goal" [ref=e752] [cursor=pointer]':
+                    - /url: /uefachampionsleague/video/02ab-222a0d30f426-a3f9c888d527-1000--champions-league-matchday-5-watch-every-goal/
+                    - article [ref=e753]:
+                      - generic [ref=e754]:
+                        - figure [ref=e757]:
+                          - img "av play circle icon" [ref=e759]
+                          - 'img "Matchday 5: Watch every goal" [ref=e765]'
+                        - 'heading "Matchday 5: Watch every goal" [level=3] [ref=e768]'
+                  - 'link "Insights: The keys to a Bellingham masterclass" [ref=e772] [cursor=pointer]':
+                    - /url: /uefachampionsleague/news/02ab-222bc956c1e2-7dec48fd9718-1000--champions-league-performance-insights-the-keys-to-a-jude-be/
+                    - article [ref=e773]:
+                      - generic [ref=e774]:
+                        - figure [ref=e777]:
+                          - 'img "Insights: The keys to a Bellingham masterclass" [ref=e780]'
+                        - 'heading "Insights: The keys to a Bellingham masterclass" [level=3] [ref=e783]'
+                  - 'link "In the Zone: Atleti strikers recover their scoring touch" [ref=e787] [cursor=pointer]':
+                    - /url: /uefachampionsleague/news/02ab-2229b672319d-850db0330898-1000--in-the-zone-atleti-strikers-recover-their-scoring-touch/
+                    - article [ref=e788]:
+                      - generic [ref=e789]:
+                        - figure [ref=e792]:
+                          - 'img "In the Zone: Atleti strikers recover their scoring touch" [ref=e795]'
+                        - 'heading "In the Zone: Atleti strikers recover their scoring touch" [level=3] [ref=e798]'
+                  - 'link "Results Simulator: Predict the final table" [ref=e802] [cursor=pointer]':
+                    - /url: /uefachampionsleague/news/0294-1c9734b9688d-4337a2c0903b-1000--champions-league-results-simulator-who-can-qualify-permuta/
+                    - article [ref=e803]:
+                      - generic [ref=e804]:
+                        - figure [ref=e807]:
+                          - 'img "Results Simulator: Predict the final table" [ref=e810]'
+                        - 'heading "Results Simulator: Predict the final table" [level=3] [ref=e813]'
+        - region [ref=e814]:
+          - generic [ref=e819]:
+            - generic [ref=e821]:
+              - generic [ref=e822]: Moments
+              - link "See all moments Moments" [ref=e827] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/moments/
+                - generic:
+                  - text: See all moments
+                  - img "Moments"
+            - generic [ref=e830]:
+              - generic [ref=e831]:
+                - link "Lautaro Martínez ⚽ new Lautaro Martínez ⚽" [ref=e832] [cursor=pointer]:
+                  - /url: "#ucl-all-clips/ucl-all-clips/837bbf7b-0285-1d7f-bc02-3a253e69a90b?openedReason=clipListTap"
+                  - generic [ref=e833]:
+                    - img "Lautaro Martínez ⚽" [ref=e834]
+                    - text: new
+                    - generic [ref=e836]: Lautaro Martínez ⚽
+                - link "İsmail Yüksek 🧠 new İsmail Yüksek 🧠" [ref=e837] [cursor=pointer]:
+                  - /url: "#ucl-all-clips/ucl-all-clips/3ed412fc-b211-a9fe-4e54-3a253e682dd5?openedReason=clipListTap"
+                  - generic [ref=e838]:
+                    - img "İsmail Yüksek 🧠" [ref=e839]
+                    - text: new
+                    - generic [ref=e841]: İsmail Yüksek 🧠
+                - link "Maxima Goffi 🤨 new Maxima Goffi 🤨" [ref=e842] [cursor=pointer]:
+                  - /url: "#ucl-all-clips/ucl-all-clips/9a9e29c9-63aa-3edf-77e8-3a253e66c7b2?openedReason=clipListTap"
+                  - generic [ref=e843]:
+                    - img "Maxima Goffi 🤨" [ref=e844]
+                    - text: new
+                    - generic [ref=e846]: Maxima Goffi 🤨
+                - link "Güler x Valverde ✨⚽ new Güler x Valverde ✨⚽" [ref=e847] [cursor=pointer]:
+                  - /url: "#ucl-all-clips/ucl-all-clips/fa569f8f-086e-84ee-3151-3a252f81a165?openedReason=clipListTap"
+                  - generic [ref=e848]:
+                    - img "Güler x Valverde ✨⚽" [ref=e849]
+                    - text: new
+                    - generic [ref=e851]: Güler x Valverde ✨⚽
+                - link "Julián Alvarez 🎯 new Julián Alvarez 🎯" [ref=e852] [cursor=pointer]:
+                  - /url: "#ucl-all-clips/ucl-all-clips/9d551baa-b926-155a-91c2-3a252eb8cb83?openedReason=clipListTap"
+                  - generic [ref=e853]:
+                    - img "Julián Alvarez 🎯" [ref=e854]
+                    - text: new
+                    - generic [ref=e856]: Julián Alvarez 🎯
+                - link "Rio Ngumoha ✨ new Rio Ngumoha ✨" [ref=e857] [cursor=pointer]:
+                  - /url: "#ucl-all-clips/ucl-all-clips/48b6b7b3-5fac-f201-0191-3a252eb01f16?openedReason=clipListTap"
+                  - generic [ref=e858]:
+                    - img "Rio Ngumoha ✨" [ref=e859]
+                    - text: new
+                    - generic [ref=e861]: Rio Ngumoha ✨
+                - link "Pochettino 🤝 Mbeumo new Pochettino 🤝 Mbeumo" [ref=e862] [cursor=pointer]:
+                  - /url: "#ucl-all-clips/ucl-all-clips/cfa04b34-6874-ef21-df9d-3a252ebad2ee?openedReason=clipListTap"
+                  - generic [ref=e863]:
+                    - img "Pochettino 🤝 Mbeumo" [ref=e864]
+                    - text: new
+                    - generic [ref=e866]: Pochettino 🤝 Mbeumo
+              - button "Next Clips" [ref=e867] [cursor=pointer]
+          - generic [ref=e870]:
+            - heading "Latest news" [level=2] [ref=e872]
+            - link "View all news" [ref=e908] [cursor=pointer]:
+              - /url: /uefachampionsleague/news/
+        - region [ref=e910]
+        - region [ref=e914]:
+          - generic [ref=e919]:
+            - generic [ref=e920]:
+              - heading "Highlights" [level=2] [ref=e922]
+              - generic [ref=e923]:
+                - generic [ref=e924]:
+                  - button "navigation chevron left icon" [disabled]:
+                    - generic:
+                      - img "navigation chevron left icon"
+                - button "navigation chevron right icon" [ref=e926] [cursor=pointer]:
+                  - generic:
+                    - img "navigation chevron right icon"
+            - generic [ref=e928]:
+              - link "Isak at the double in Bruges" [ref=e931] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2228b380a58f-fe0d5fa65428-1000--champions-league-highlights-club-brugge-0-3-liverpool/
+                - article [ref=e932]:
+                  - generic [ref=e933]:
+                    - figure [ref=e936]:
+                      - generic [ref=e937]:
+                        - generic [ref=e938]: 01:59
+                        - img "av play circle icon" [ref=e940]
+                      - img "Isak at the double in Bruges" [ref=e946]
+                    - generic [ref=e948]:
+                      - text: 26/11/2026
+                      - heading "Isak at the double in Bruges" [level=3] [ref=e949]
+              - link "Gordon strikes twice in Barcelona win" [ref=e952] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-222871ca3407-ab3f8f54d19d-1000--champions-league-highlights-sabah-1-4-barcelona/
+                - article [ref=e953]:
+                  - generic [ref=e954]:
+                    - figure [ref=e957]:
+                      - generic [ref=e958]:
+                        - generic [ref=e959]: 02:00
+                        - img "av play circle icon" [ref=e961]
+                      - img "Gordon strikes twice in Barcelona win" [ref=e967]
+                    - generic [ref=e969]:
+                      - text: 25/11/2026
+                      - heading "Gordon strikes twice in Barcelona win" [level=3] [ref=e970]
+              - link "Topsy-turvy draw in Lisbon" [ref=e973] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2228babfaa22-73eee0c64012-1000--champions-league-highlights-sporting-cp-2-2-man-utd/
+                - article [ref=e974]:
+                  - generic [ref=e975]:
+                    - figure [ref=e978]:
+                      - generic [ref=e979]:
+                        - generic [ref=e980]: 01:59
+                        - img "av play circle icon" [ref=e982]
+                      - img "Topsy-turvy draw in Lisbon" [ref=e988]
+                    - generic [ref=e990]:
+                      - text: 26/11/2026
+                      - heading "Topsy-turvy draw in Lisbon" [level=3] [ref=e991]
+              - link "Lille stun Bayern with comeback win" [ref=e994] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2228b69684ab-a8fcc3561a52-1000--champions-league-highlights-lille-2-1-bayern-munchen/
+                - article [ref=e995]:
+                  - generic [ref=e996]:
+                    - figure [ref=e999]:
+                      - generic [ref=e1000]:
+                        - generic [ref=e1001]: 01:59
+                        - img "av play circle icon" [ref=e1003]
+                      - img "Lille stun Bayern with comeback win" [ref=e1009]
+                    - generic [ref=e1011]:
+                      - text: 26/11/2026
+                      - heading "Lille stun Bayern with comeback win" [level=3] [ref=e1012]
+              - link "Roma halt Paris' winning run" [ref=e1015] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2228984630a6-db8bc83542cb-1000--champions-league-highlights-paris-2-2-roma/
+                - article [ref=e1016]:
+                  - generic [ref=e1017]:
+                    - figure [ref=e1020]:
+                      - generic [ref=e1021]:
+                        - generic [ref=e1022]: 02:00
+                        - img "av play circle icon" [ref=e1024]
+                      - img "Roma halt Paris' winning run" [ref=e1030]
+                    - generic [ref=e1032]:
+                      - text: 25/11/2026
+                      - heading "Roma halt Paris' winning run" [level=3] [ref=e1033]
+              - link "Muriqi pounces in Fenerbahçe victory" [ref=e1036] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2228b585da05-4849ca11d35a-1000--champions-league-highlights-shakhtar-0-1-fenerbahce/
+                - article [ref=e1037]:
+                  - generic [ref=e1038]:
+                    - figure [ref=e1041]:
+                      - generic [ref=e1042]:
+                        - generic [ref=e1043]: 02:00
+                        - img "av play circle icon" [ref=e1045]
+                      - img "Muriqi pounces in Fenerbahçe victory" [ref=e1051]
+                    - generic [ref=e1053]:
+                      - text: 25/11/2026
+                      - heading "Muriqi pounces in Fenerbahçe victory" [level=3] [ref=e1054]
+              - link "Martínez clinches points for Inter" [ref=e1057] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2228bc00c56a-d1df30a90905-1000--champions-league-highlights-inter-2-0-stuttgart/
+                - article [ref=e1058]:
+                  - generic [ref=e1059]:
+                    - figure [ref=e1062]:
+                      - generic [ref=e1063]:
+                        - generic [ref=e1064]: 01:59
+                        - img "av play circle icon" [ref=e1066]
+                      - img "Martínez clinches points for Inter" [ref=e1072]
+                    - generic [ref=e1074]:
+                      - text: 25/11/2026
+                      - heading "Martínez clinches points for Inter" [level=3] [ref=e1075]
+              - link "Atleti too good for Viking" [ref=e1078] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2228b06054ea-ad0f4fda8792-1000--champions-league-highlights-atleti-2-0-viking/
+                - article [ref=e1079]:
+                  - generic [ref=e1080]:
+                    - figure [ref=e1083]:
+                      - generic [ref=e1084]:
+                        - generic [ref=e1085]: 02:00
+                        - img "av play circle icon" [ref=e1087]
+                      - img "Atleti too good for Viking" [ref=e1093]
+                    - generic [ref=e1095]:
+                      - text: 26/11/2026
+                      - heading "Atleti too good for Viking" [level=3] [ref=e1096]
+              - link "Villarreal edge out Slavia" [ref=e1099] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-22286ec0a31e-a65ed22a0fd7-1000--champions-league-highlights-slavia-praha-0-1-villarreal/
+                - article [ref=e1100]:
+                  - generic [ref=e1101]:
+                    - figure [ref=e1104]:
+                      - generic [ref=e1105]:
+                        - generic [ref=e1106]: 02:00
+                        - img "av play circle icon" [ref=e1108]
+                      - img "Villarreal edge out Slavia" [ref=e1114]
+                    - generic [ref=e1116]:
+                      - text: 25/11/2026
+                      - heading "Villarreal edge out Slavia" [level=3] [ref=e1117]
+              - link "Bellingham stunner in Real Madrid comeback" [ref=e1120] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2226b40ed5c9-ad0d34dee894-1000--champions-league-highlights-real-madrid-5-1-psv/
+                - article [ref=e1121]:
+                  - generic [ref=e1122]:
+                    - figure [ref=e1125]:
+                      - generic [ref=e1126]:
+                        - generic [ref=e1127]: 01:59
+                        - img "av play circle icon" [ref=e1129]
+                      - img "Bellingham stunner in Real Madrid comeback" [ref=e1135]
+                    - generic [ref=e1137]:
+                      - text: 25/11/2026
+                      - heading "Bellingham stunner in Real Madrid comeback" [level=3] [ref=e1138]
+              - link "Cherki rescues late draw for Man City" [ref=e1141] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2226ac39f420-1c5c72baa84c-1000--champions-league-highlights-man-city-2-2-napoli/
+                - article [ref=e1142]:
+                  - generic [ref=e1143]:
+                    - figure [ref=e1146]:
+                      - generic [ref=e1147]:
+                        - generic [ref=e1148]: 01:59
+                        - img "av play circle icon" [ref=e1150]
+                      - img "Cherki rescues late draw for Man City" [ref=e1156]
+                    - generic [ref=e1158]:
+                      - text: 25/11/2026
+                      - heading "Cherki rescues late draw for Man City" [level=3] [ref=e1159]
+              - link "Real Madrid edge out AEK" [ref=e1162] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-21fe31871206-296fc48e0d00-1000--champions-league-highlights-aek-athens-2-3-real-madrid/
+                - article [ref=e1163]:
+                  - generic [ref=e1164]:
+                    - figure [ref=e1167]:
+                      - generic [ref=e1168]:
+                        - generic [ref=e1169]: 02:00
+                        - img "av play circle icon" [ref=e1171]
+                      - img "Real Madrid edge out AEK" [ref=e1177]
+                    - generic [ref=e1179]:
+                      - text: 04/11/2026
+                      - heading "Real Madrid edge out AEK" [level=3] [ref=e1180]
+              - link "Beier cancels out Gyökeres' screamer" [ref=e1183] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2226a60bc31f-92b86a092c72-1000--champions-league-highlights-arsenal-1-1-b-dortmund/
+                - article [ref=e1184]:
+                  - generic [ref=e1185]:
+                    - figure [ref=e1188]:
+                      - generic [ref=e1189]:
+                        - generic [ref=e1190]: 01:59
+                        - img "av play circle icon" [ref=e1192]
+                      - img "Beier cancels out Gyökeres' screamer" [ref=e1198]
+                    - generic [ref=e1200]:
+                      - text: 24/11/2026
+                      - heading "Beier cancels out Gyökeres' screamer" [level=3] [ref=e1201]
+              - link "Fenerbahçe edge Liverpool thriller" [ref=e1204] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-21fe301b0398-580b169b7b13-1000--champions-league-highlights-fenerbahce-3-2-liverpool/
+                - article [ref=e1205]:
+                  - generic [ref=e1206]:
+                    - figure [ref=e1209]:
+                      - generic [ref=e1210]:
+                        - generic [ref=e1211]: 02:00
+                        - img "av play circle icon" [ref=e1213]
+                      - img "Fenerbahçe edge Liverpool thriller" [ref=e1219]
+                    - generic [ref=e1221]:
+                      - text: 04/11/2026
+                      - heading "Fenerbahçe edge Liverpool thriller" [level=3] [ref=e1222]
+              - link "Galatasaray edge out Villa" [ref=e1225] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-22267adb9120-372cf5dcb426-1000--champions-league-highlights-galatasaray-1-0-aston-villa/
+                - article [ref=e1226]:
+                  - generic [ref=e1227]:
+                    - figure [ref=e1230]:
+                      - generic [ref=e1231]:
+                        - generic [ref=e1232]: 02:00
+                        - img "av play circle icon" [ref=e1234]
+                      - img "Galatasaray edge out Villa" [ref=e1240]
+                    - generic [ref=e1242]:
+                      - text: 24/11/2026
+                      - heading "Galatasaray edge out Villa" [level=3] [ref=e1243]
+              - link "Gyökeres spearheads Arsenal win in Prague" [ref=e1246] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-21fe7044f1a6-690dec585094-1000--champions-league-highlights-slavia-praha-1-2-arsenal/
+                - article [ref=e1247]:
+                  - generic [ref=e1248]:
+                    - figure [ref=e1251]:
+                      - generic [ref=e1252]:
+                        - generic [ref=e1253]: 01:58
+                        - img "av play circle icon" [ref=e1255]
+                      - img "Gyökeres spearheads Arsenal win in Prague" [ref=e1261]
+                    - generic [ref=e1263]:
+                      - text: 05/11/2026
+                      - heading "Gyökeres spearheads Arsenal win in Prague" [level=3] [ref=e1264]
+              - link "Nusa at the double in Leipzig victory" [ref=e1267] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2226b5701132-d3ad08afeb36-1000--champions-league-highlights-leipzig-3-1-lens/
+                - article [ref=e1268]:
+                  - generic [ref=e1269]:
+                    - figure [ref=e1272]:
+                      - generic [ref=e1273]:
+                        - generic [ref=e1274]: 02:00
+                        - img "av play circle icon" [ref=e1276]
+                      - img "Nusa at the double in Leipzig victory" [ref=e1282]
+                    - generic [ref=e1284]:
+                      - text: 24/11/2026
+                      - heading "Nusa at the double in Leipzig victory" [level=3] [ref=e1285]
+              - link "Karetsas the difference for Dortmund" [ref=e1288] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-21fe6de836b5-7c9fce06cd6d-1000--champion-league-highlights-b-dortmund-2-1-real-betis/
+                - article [ref=e1289]:
+                  - generic [ref=e1290]:
+                    - figure [ref=e1293]:
+                      - generic [ref=e1294]:
+                        - generic [ref=e1295]: 01:59
+                        - img "av play circle icon" [ref=e1297]
+                      - img "Karetsas the difference for Dortmund" [ref=e1303]
+                    - generic [ref=e1305]:
+                      - text: 05/11/2026
+                      - heading "Karetsas the difference for Dortmund" [level=3] [ref=e1306]
+              - link "Hernández decisive in Betis triumph" [ref=e1309] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-2226b71661c9-368fcc951e32-1000--champions-league-highlights-s-bratislava-0-2-real-betis/
+                - article [ref=e1310]:
+                  - generic [ref=e1311]:
+                    - figure [ref=e1314]:
+                      - generic [ref=e1315]:
+                        - generic [ref=e1316]: 02:00
+                        - img "av play circle icon" [ref=e1318]
+                      - img "Hernández decisive in Betis triumph" [ref=e1324]
+                    - generic [ref=e1326]:
+                      - text: 24/11/2026
+                      - heading "Hernández decisive in Betis triumph" [level=3] [ref=e1327]
+              - link "Man Utd stage dramatic comeback win" [ref=e1330] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/highlights/02ab-21fc6552274e-d4902a2a8135-1000--champions-league-highlights-man-utd-3-2-roma/
+                - article [ref=e1331]:
+                  - generic [ref=e1332]:
+                    - figure [ref=e1335]:
+                      - generic [ref=e1336]:
+                        - generic [ref=e1337]: 01:58
+                        - img "av play circle icon" [ref=e1339]
+                      - img "Man Utd stage dramatic comeback win" [ref=e1345]
+                    - generic [ref=e1347]:
+                      - text: 03/11/2026
+                      - heading "Man Utd stage dramatic comeback win" [level=3] [ref=e1348]
+            - link "Watch all highlights" [ref=e1351] [cursor=pointer]:
+              - /url: /uefachampionsleague/video/highlights/
+        - region [ref=e1353]:
+          - generic [ref=e1358]:
+            - generic [ref=e1359]:
+              - heading "Editor's pick" [level=2] [ref=e1361]
+              - generic [ref=e1362]:
+                - generic [ref=e1363]:
+                  - button "navigation chevron left icon" [disabled]:
+                    - generic:
+                      - img "navigation chevron left icon"
+                - button "navigation chevron right icon" [ref=e1365] [cursor=pointer]:
+                  - generic:
+                    - img "navigation chevron right icon"
+            - generic [ref=e1367]:
+              - link "Matchday 5 Priceless Moments" [ref=e1370] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/priceless-moments/02ab-222c40474693-1a79dcfd1f20-1000--champions-league-matchday-5-priceless-moments/
+                - article [ref=e1371]:
+                  - generic [ref=e1372]:
+                    - figure [ref=e1375]:
+                      - generic [ref=e1376]:
+                        - generic [ref=e1377]: 06:26
+                        - img "av play circle icon" [ref=e1379]
+                      - img "Matchday 5 Priceless Moments" [ref=e1385]
+                    - generic [ref=e1387]:
+                      - text: 27/11/2026
+                      - heading "Matchday 5 Priceless Moments" [level=3] [ref=e1388]
+              - 'link "Matchday 5: Watch every goal" [ref=e1391] [cursor=pointer]':
+                - /url: /uefachampionsleague/video/02ab-222a0d30f426-a3f9c888d527-1000--champions-league-matchday-5-watch-every-goal/
+                - article [ref=e1392]:
+                  - generic [ref=e1393]:
+                    - figure [ref=e1396]:
+                      - generic [ref=e1397]:
+                        - generic [ref=e1398]: 06:59
+                        - img "av play circle icon" [ref=e1400]
+                      - 'img "Matchday 5: Watch every goal" [ref=e1406]'
+                    - generic [ref=e1408]:
+                      - text: 26/11/2026
+                      - 'heading "Matchday 5: Watch every goal" [level=3] [ref=e1409]'
+              - link "All angles of Bellingham's stunning strike" [ref=e1412] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/02ab-222817ccf378-5e02a86c4ec2-1000--all-angles-of-jude-bellingham-s-stunning-strike/
+                - article [ref=e1413]:
+                  - generic [ref=e1414]:
+                    - figure [ref=e1417]:
+                      - generic [ref=e1418]:
+                        - generic [ref=e1419]: 00:49
+                        - img "av play circle icon" [ref=e1421]
+                      - img "All angles of Bellingham's stunning strike" [ref=e1427]
+                    - generic [ref=e1429]:
+                      - text: 25/11/2026
+                      - heading "All angles of Bellingham's stunning strike" [level=3] [ref=e1430]
+              - 'link "Matchday 5 saves: Wednesday''s best stops" [ref=e1433] [cursor=pointer]':
+                - /url: /uefachampionsleague/video/saves/02ab-2228a55eaff5-ad15ef39a902-1000--champions-league-matchday-5-great-saves-wednesday-s-best-/
+                - article [ref=e1434]:
+                  - generic [ref=e1435]:
+                    - figure [ref=e1438]:
+                      - generic [ref=e1439]:
+                        - generic [ref=e1440]: 01:07
+                        - img "av play circle icon" [ref=e1442]
+                      - 'img "Matchday 5 saves: Wednesday''s best stops" [ref=e1448]'
+                    - generic [ref=e1450]:
+                      - text: 25/11/2026
+                      - 'heading "Matchday 5 saves: Wednesday''s best stops" [level=3] [ref=e1451]'
+              - link "Alisson's assist for Isak" [ref=e1454] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/02ab-2228d54ed6be-335c192aff84-1000--watch-alisson-s-assist-for-alexander-isak/
+                - article [ref=e1455]:
+                  - generic [ref=e1456]:
+                    - figure [ref=e1459]:
+                      - generic [ref=e1460]:
+                        - generic [ref=e1461]: 00:35
+                        - img "av play circle icon" [ref=e1463]
+                      - img "Alisson's assist for Isak" [ref=e1469]
+                    - generic [ref=e1471]:
+                      - text: 26/11/2026
+                      - heading "Alisson's assist for Isak" [level=3] [ref=e1472]
+              - 'link "Matchday 5 assists: Wednesday''s best set-ups" [ref=e1475] [cursor=pointer]':
+                - /url: /uefachampionsleague/video/assists/02ab-222897ab452b-c27d638dea19-1000--champions-league-matchday-5-assists-wednesday-s-best-set-ups/
+                - article [ref=e1476]:
+                  - generic [ref=e1477]:
+                    - figure [ref=e1480]:
+                      - generic [ref=e1481]:
+                        - generic [ref=e1482]: 01:05
+                        - img "av play circle icon" [ref=e1484]
+                      - 'img "Matchday 5 assists: Wednesday''s best set-ups" [ref=e1490]'
+                    - generic [ref=e1492]:
+                      - text: 25/11/2026
+                      - 'heading "Matchday 5 assists: Wednesday''s best set-ups" [level=3] [ref=e1493]'
+              - link "Gordon on Baku love affair" [ref=e1496] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/02ab-222863ddf934-204a242ee30a-1000--anthony-gordon-on-baku-love-affair/
+                - article [ref=e1497]:
+                  - generic [ref=e1498]:
+                    - figure [ref=e1501]:
+                      - generic [ref=e1502]:
+                        - generic [ref=e1503]: 00:50
+                        - img "av play circle icon" [ref=e1505]
+                      - img "Gordon on Baku love affair" [ref=e1511]
+                    - generic [ref=e1513]:
+                      - text: 25/11/2026
+                      - heading "Gordon on Baku love affair" [level=3] [ref=e1514]
+              - 'link "Isak: ''We were more clinical''" [ref=e1517] [cursor=pointer]':
+                - /url: /uefachampionsleague/video/02ab-2228a1049fce-1ac741e5aeda-1000--champions-league-reaction-alexander-isak-on-liverpool-s-win/
+                - article [ref=e1518]:
+                  - generic [ref=e1519]:
+                    - figure [ref=e1522]:
+                      - generic [ref=e1523]:
+                        - generic [ref=e1524]: 01:24
+                        - img "av play circle icon" [ref=e1526]
+                      - 'img "Isak: ''We were more clinical''" [ref=e1532]'
+                    - generic [ref=e1534]:
+                      - text: 25/11/2026
+                      - 'heading "Isak: ''We were more clinical''" [level=3] [ref=e1535]'
+              - 'link "Luis Enrique: ''Roma the best we''ve played this season''" [ref=e1538] [cursor=pointer]':
+                - /url: /uefachampionsleague/video/02ab-2228b9a6c29a-9deefff892bc-1000--champions-league-reaction-luis-enrique-on-paris-draw-against/
+                - article [ref=e1539]:
+                  - generic [ref=e1540]:
+                    - figure [ref=e1543]:
+                      - generic [ref=e1544]:
+                        - generic [ref=e1545]: 01:10
+                        - img "av play circle icon" [ref=e1547]
+                      - 'img "Luis Enrique: ''Roma the best we''ve played this season''" [ref=e1553]'
+                    - generic [ref=e1555]:
+                      - text: 26/11/2026
+                      - 'heading "Luis Enrique: ''Roma the best we''ve played this season''" [level=3] [ref=e1556]'
+              - 'link "Bruno Fernandes: ''Draw a fair result''" [ref=e1559] [cursor=pointer]':
+                - /url: /uefachampionsleague/video/02ab-2228c262b7c3-ae1f421f3061-1000--champions-league-reaction-bruno-fernandes-analyses-man-uni/
+                - article [ref=e1560]:
+                  - generic [ref=e1561]:
+                    - figure [ref=e1564]:
+                      - generic [ref=e1565]:
+                        - generic [ref=e1566]: 01:35
+                        - img "av play circle icon" [ref=e1568]
+                      - 'img "Bruno Fernandes: ''Draw a fair result''" [ref=e1574]'
+                    - generic [ref=e1576]:
+                      - text: 26/11/2026
+                      - 'heading "Bruno Fernandes: ''Draw a fair result''" [level=3] [ref=e1577]'
+              - 'link "Bernardo Silva: ''Bellingham''s goal was \"wow\"''" [ref=e1580] [cursor=pointer]':
+                - /url: /uefachampionsleague/video/02ab-2226b134ea65-f0d380cd9af8-1000--champions-league-reaction-bernardo-silva-on-jude-bellingham/
+                - article [ref=e1581]:
+                  - generic [ref=e1582]:
+                    - figure [ref=e1585]:
+                      - generic [ref=e1586]:
+                        - generic [ref=e1587]: 01:52
+                        - img "av play circle icon" [ref=e1589]
+                      - 'img "Bernardo Silva: ''Bellingham''s goal was \"wow\"''" [ref=e1595]'
+                    - generic [ref=e1597]:
+                      - text: 25/11/2026
+                      - 'heading "Bernardo Silva: ''Bellingham''s goal was \"wow\"''" [level=3] [ref=e1598]'
+              - 'link "Assists of the Day: Tuesday''s top set-ups" [ref=e1601] [cursor=pointer]':
+                - /url: /uefachampionsleague/video/assists/02ab-222695a60768-2ef05fe8d6c7-1000--champions-league-assists-of-the-day-tuesday-s-top-set-ups/
+                - article [ref=e1602]:
+                  - generic [ref=e1603]:
+                    - figure [ref=e1606]:
+                      - generic [ref=e1607]:
+                        - generic [ref=e1608]: 01:17
+                        - img "av play circle icon" [ref=e1610]
+                      - 'img "Assists of the Day: Tuesday''s top set-ups" [ref=e1616]'
+                    - generic [ref=e1618]:
+                      - text: 24/11/2026
+                      - 'heading "Assists of the Day: Tuesday''s top set-ups" [level=3] [ref=e1619]'
+              - 'link "Saves: Tuesday''s top stops" [ref=e1622] [cursor=pointer]':
+                - /url: /uefachampionsleague/video/saves/02ab-2226aa3bb1f8-f0ac96385d87-1000--champions-league-saves-tuesday-s-top-stops/
+                - article [ref=e1623]:
+                  - generic [ref=e1624]:
+                    - figure [ref=e1627]:
+                      - generic [ref=e1628]:
+                        - generic [ref=e1629]: 01:07
+                        - img "av play circle icon" [ref=e1631]
+                      - 'img "Saves: Tuesday''s top stops" [ref=e1637]'
+                    - generic [ref=e1639]:
+                      - text: 25/11/2026
+                      - 'heading "Saves: Tuesday''s top stops" [level=3] [ref=e1640]'
+              - link "Arteta on Arsenal's draw with B. Dortmund" [ref=e1643] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/02ab-2226c5d6de58-8e2a356889a0-1000--champions-league-reaction-mikel-arteta-on-arsenal-s-draw-/
+                - article [ref=e1644]:
+                  - generic [ref=e1645]:
+                    - figure [ref=e1648]:
+                      - generic [ref=e1649]:
+                        - generic [ref=e1650]: 01:24
+                        - img "av play circle icon" [ref=e1652]
+                      - img "Arteta on Arsenal's draw with B. Dortmund" [ref=e1658]
+                    - generic [ref=e1660]:
+                      - text: 25/11/2026
+                      - heading "Arteta on Arsenal's draw with B. Dortmund" [level=3] [ref=e1661]
+              - link "Fàbregas on 'deserved' Como win" [ref=e1664] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/02ab-2226c200c131-879ac0c6208b-1000--champions-league-reaction-cesc-fabregas-on-como-s-win-aga/
+                - article [ref=e1665]:
+                  - generic [ref=e1666]:
+                    - figure [ref=e1669]:
+                      - generic [ref=e1670]:
+                        - generic [ref=e1671]: 00:51
+                        - img "av play circle icon" [ref=e1673]
+                      - img "Fàbregas on 'deserved' Como win" [ref=e1679]
+                    - generic [ref=e1681]:
+                      - text: 25/11/2026
+                      - heading "Fàbregas on 'deserved' Como win" [level=3] [ref=e1682]
+              - link "Nusa on Leipzig's 'crazy' start against Lens" [ref=e1685] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/02ab-2226c70eee8c-c05e1e5f1c1b-1000--champions-league-reaction-antonio-nusa-on-leipzig-s-win-ag/
+                - article [ref=e1686]:
+                  - generic [ref=e1687]:
+                    - figure [ref=e1690]:
+                      - generic [ref=e1691]:
+                        - generic [ref=e1692]: 00:54
+                        - img "av play circle icon" [ref=e1694]
+                      - img "Nusa on Leipzig's 'crazy' start against Lens" [ref=e1700]
+                    - generic [ref=e1702]:
+                      - text: 25/11/2026
+                      - heading "Nusa on Leipzig's 'crazy' start against Lens" [level=3] [ref=e1703]
+              - link "Pochettino on Man Utd tactics vs Sporting" [ref=e1706] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/02ab-2226759f194c-a4208b0f3ddb-1000--pochettino-on-man-utd-tactics-vs-sporting/
+                - article [ref=e1707]:
+                  - generic [ref=e1708]:
+                    - figure [ref=e1711]:
+                      - generic [ref=e1712]:
+                        - generic [ref=e1713]: 01:26
+                        - img "av play circle icon" [ref=e1715]
+                      - img "Pochettino on Man Utd tactics vs Sporting" [ref=e1721]
+                    - generic [ref=e1723]:
+                      - text: 25/11/2026
+                      - heading "Pochettino on Man Utd tactics vs Sporting" [level=3] [ref=e1724]
+              - 'link "Sporting vs Man Utd: Stunning Ronaldo free-kick" [ref=e1727] [cursor=pointer]':
+                - /url: /uefachampionsleague/history/video/02ab-22236028681e-11d3612b0326-1000--sporting-vs-man-utd-watch-stunning-ronaldo-free-kick/
+                - article [ref=e1728]:
+                  - generic [ref=e1729]:
+                    - figure [ref=e1732]:
+                      - generic [ref=e1733]:
+                        - generic [ref=e1734]: 00:25
+                        - img "av play circle icon" [ref=e1736]
+                      - 'img "Sporting vs Man Utd: Stunning Ronaldo free-kick" [ref=e1742]'
+                    - generic [ref=e1744]:
+                      - text: 23/11/2026
+                      - 'heading "Sporting vs Man Utd: Stunning Ronaldo free-kick" [level=3] [ref=e1745]'
+              - link "Luis Enrique rising to injury challenge" [ref=e1748] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/02ab-222647c57920-6f6e9f2f347e-1000--luis-enrique-rising-to-injury-challenge/
+                - article [ref=e1749]:
+                  - generic [ref=e1750]:
+                    - figure [ref=e1753]:
+                      - generic [ref=e1754]:
+                        - generic [ref=e1755]: 00:33
+                        - img "av play circle icon" [ref=e1757]
+                      - img "Luis Enrique rising to injury challenge" [ref=e1763]
+                    - generic [ref=e1765]:
+                      - text: 25/11/2026
+                      - heading "Luis Enrique rising to injury challenge" [level=3] [ref=e1766]
+              - link "Kompany on Bayern's Lille test" [ref=e1769] [cursor=pointer]:
+                - /url: /uefachampionsleague/video/02ab-2226621257f0-32ea51930c44-1000--vincent-kompany-on-bayern-s-lille-test/
+                - article [ref=e1770]:
+                  - generic [ref=e1771]:
+                    - figure [ref=e1774]:
+                      - generic [ref=e1775]:
+                        - generic [ref=e1776]: 00:46
+                        - img "av play circle icon" [ref=e1778]
+                      - img "Kompany on Bayern's Lille test" [ref=e1784]
+                    - generic [ref=e1786]:
+                      - text: 25/11/2026
+                      - heading "Kompany on Bayern's Lille test" [level=3] [ref=e1787]
+            - link "See all videos" [ref=e1790] [cursor=pointer]:
+              - /url: /uefachampionsleague/video/
+        - region [ref=e1792]
+        - region [ref=e1796]
+      - contentinfo [ref=e1797]:
+        - generic [ref=e1799]:
+          - generic [ref=e1800]:
+            - generic [ref=e1802]:
+              - link "UEFA Champions League" [ref=e1806] [cursor=pointer]:
+                - /url: /uefachampionsleague/
+              - generic [ref=e1808]:
+                - heading "Explore" [level=3] [ref=e1809]
+                - generic [ref=e1810]:
+                  - list [ref=e1811]:
+                    - listitem [ref=e1812]:
+                      - link "Matches" [ref=e1813] [cursor=pointer]:
+                        - /url: /uefachampionsleague/fixtures-results/
+                    - listitem [ref=e1814]:
+                      - link "Table" [ref=e1815] [cursor=pointer]:
+                        - /url: /uefachampionsleague/standings/
+                    - listitem [ref=e1816]:
+                      - link "UEFA.tv" [ref=e1817] [cursor=pointer]:
+                        - /url: /uefachampionsleague/uefatv/
+                    - listitem [ref=e1818]:
+                      - link "Draws" [ref=e1819] [cursor=pointer]:
+                        - /url: /uefachampionsleague/draws/
+                    - listitem [ref=e1820]:
+                      - link "Result simulator" [ref=e1821] [cursor=pointer]:
+                        - /url: /uefachampionsleague/simulator/
+                    - listitem [ref=e1822]:
+                      - link "Gaming" [ref=e1823] [cursor=pointer]:
+                        - /url: https://gaming.uefa.com/en/uefachampionsleague
+                  - list [ref=e1824]:
+                    - listitem [ref=e1825]:
+                      - link "Stats" [ref=e1826] [cursor=pointer]:
+                        - /url: /uefachampionsleague/statistics/
+                    - listitem [ref=e1827]:
+                      - link "Teams" [ref=e1828] [cursor=pointer]:
+                        - /url: /uefachampionsleague/clubs/
+                    - listitem [ref=e1829]:
+                      - link "News" [ref=e1830] [cursor=pointer]:
+                        - /url: /uefachampionsleague/news/
+                    - listitem [ref=e1831]:
+                      - link "History" [ref=e1832] [cursor=pointer]:
+                        - /url: /uefachampionsleague/history/
+                    - listitem [ref=e1833]:
+                      - link "About" [ref=e1834] [cursor=pointer]:
+                        - /url: /uefachampionsleague/about/
+                    - listitem [ref=e1835]:
+                      - link "Store (clubs)" [ref=e1836] [cursor=pointer]:
+                        - /url: https://clubcompetitions-shop.com/?utm_source=uefa&utm_medium=website&utm_campaign=UCL-store
+              - generic [ref=e1838]:
+                - heading "Also visit" [level=3] [ref=e1839]
+                - list [ref=e1840]:
+                  - listitem [ref=e1841]:
+                    - link "UEFA.com" [ref=e1842] [cursor=pointer]:
+                      - /url: https://en.uefa.com
+                  - listitem [ref=e1843]:
+                    - link "UEFA Foundation" [ref=e1844] [cursor=pointer]:
+                      - /url: https://uefafoundation.org
+            - generic [ref=e1845]:
+              - generic [ref=e1848]:
+                - heading "Change language" [level=3] [ref=e1849]
+                - generic [ref=e1851]:
+                  - button [ref=e1853]:
+                    - generic [ref=e1854]: English
+                    - img "navigation chevron down icon" [ref=e1857]
+                  - generic:
+                    - generic: Français
+                    - generic: Deutsch
+                    - generic: Русский
+                    - generic: Español
+                    - generic: Italiano
+                    - generic: Português
+                    - generic: العربية
+              - generic [ref=e1863]:
+                - heading "Follow us on" [level=3] [ref=e1864]
+                - list [ref=e1865]:
+                  - listitem [ref=e1866]:
+                    - link [ref=e1867] [cursor=pointer]:
+                      - /url: https://twitter.com/championsleague
+                      - button [ref=e1869]:
+                        - img "social twitter icon" [ref=e1870]
+                  - listitem [ref=e1874]:
+                    - link [ref=e1875] [cursor=pointer]:
+                      - /url: https://www.facebook.com/championsleague
+                      - button [ref=e1877]:
+                        - img "social facebook icon" [ref=e1878]
+                  - listitem [ref=e1882]:
+                    - link [ref=e1883] [cursor=pointer]:
+                      - /url: http://www.youtube.com/uefatv
+                      - button [ref=e1885]:
+                        - img "social youtube icon" [ref=e1886]
+                  - listitem [ref=e1890]:
+                    - link [ref=e1891] [cursor=pointer]:
+                      - /url: https://www.instagram.com/championsleague/
+                      - button [ref=e1893]:
+                        - img "social instagram icon" [ref=e1894]
+              - generic [ref=e1899]:
+                - heading "Download the official App" [level=3] [ref=e1900]
+                - list [ref=e1901]:
+                  - listitem [ref=e1902]:
+                    - link [ref=e1903] [cursor=pointer]:
+                      - /url: https://apps.apple.com/us/app/uefa-champions-league-official/id1024506667
+                      - img "App Store" [ref=e1904]
+                  - listitem [ref=e1905]:
+                    - link [ref=e1906] [cursor=pointer]:
+                      - /url: https://play.google.com/store/apps/details?id=com.uefa.ucl
+                      - img "Google Play" [ref=e1907]
+          - generic [ref=e1908]:
+            - generic [ref=e1913]:
+              - link "Privacy" [ref=e1915] [cursor=pointer]:
+                - /url: /privacypolicy/
+              - link "Terms and conditions" [ref=e1917] [cursor=pointer]:
+                - /url: /termsconditions/
+              - link "Cookie policy" [ref=e1919] [cursor=pointer]:
+                - /url: /cookiepolicy/
+              - link "Privacy settings" [ref=e1921] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=e1923]:
+              - paragraph [ref=e1924]: © 1998-2026 UEFA. All rights reserved
+              - paragraph [ref=e1925]: The UEFA word, the UEFA logo and all marks related to UEFA competitions, are protected by trademarks and/or copyright of UEFA. No use for commercial purposes may be made of such trademarks. Use of UEFA.com signifies your agreement to the Terms and Conditions and Privacy Policy.

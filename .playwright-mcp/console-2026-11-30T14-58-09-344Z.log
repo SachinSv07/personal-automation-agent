@@ -1,0 +1,5 @@
+[    2181ms] [WARNING] "setAttributes" is deprecated, please use "setAttributeForElements" instead. @ https://www.apple.com/newsroom/scripts/pinned-hero-landing.built.js:1
+[    4919ms] [WARNING] "setAttributes" is deprecated, please use "setAttributeForElements" instead. @ https://www.apple.com/newsroom/scripts/everyday-feed.bundle.js:1
+[   12079ms] [WARNING] "setAttributes" is deprecated, please use "setAttributeForElements" instead. @ https://www.apple.com/newsroom/scripts/in-the-loop-landing.bundle.js:1
+[   12571ms] [WARNING] "setAttributes" is deprecated, please use "setAttributeForElements" instead. @ https://www.apple.com/newsroom/scripts/apple-stories-module.bundle.js:1
+[   13070ms] [WARNING] "setAttributes" is deprecated, please use "setAttributeForElements" instead. @ https://www.apple.com/newsroom/scripts/more-from-apple-newsroom.bundle.js:1

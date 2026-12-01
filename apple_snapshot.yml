@@ -1,0 +1,13 @@
+- generic [active] [ref=f1e1]:
+  - complementary "Choose country or region" [ref=f1e2]:
+    - generic [ref=f1e3]
+  - heading "Apple" [level=1] [ref=f1e16]
+  - navigation "Global" [ref=f1e17]:
+    - list [ref=f1e19]
+  - main [ref=f1e85]:
+    - generic [ref=f1e89]
+    - generic [ref=f1e94]
+    - generic [ref=f1e122]
+    - generic [ref=f1e180]
+  - contentinfo "Apple Footer" [ref=f1e289]:
+    - generic [ref=f1e290]

@@ -1,0 +1,11 @@
+- generic [active] [ref=f8e1]:
+  - link "Google" [ref=f8e2] [cursor=pointer]:
+    - /url: //www.google.com/
+  - paragraph [ref=f8e4]:
+    - text: "404."
+    - insertion [ref=f8e5]: That’s an error.
+  - paragraph [ref=f8e6]:
+    - text: The requested URL
+    - code [ref=f8e7]: /feeds/videos.xml?channel_id=UCAuD3Kq6-0gI7x7lUq6e8LQ
+    - text: was not found on this server.
+    - insertion [ref=f8e8]: That’s all we know.

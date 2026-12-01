@@ -2,7 +2,7 @@
 
 A personal AI-powered automation agent that turns natural-language instructions into executable tasks.
 
-Built with Python, Groq, FastAPI, and React, the agent can interact with files, manage notes, generate scripts, conduct web research, and schedule tasks for background execution.
+Built with Python, Groq, FastAPI, and React, the agent can interact with files, manage notes, generate scripts, conduct web research, use Google Calendar and Drive, automate browser actions, and schedule tasks for background execution.
 
 ## Features
 
@@ -14,6 +14,9 @@ Built with Python, Groq, FastAPI, and React, the agent can interact with files, 
 - **File Management** – Create, read, search, and write files.
 - **Task Scheduling** – Schedule instructions for future execution, with a background scheduler.
 - **Task History** – Track executions, results, and scheduled tasks through a React dashboard.
+- **Google Calendar MCP** – Manage calendars and events, find availability, and respond to invitations.
+- **Google Drive MCP** – Search, read, create, copy, move, and manage Drive files, with approval for sensitive actions.
+- **Browser Automation** – Navigate webpages, inspect content, interact with forms, and capture screenshots through Playwright MCP.
 
 ## Tech Stack
 
@@ -24,6 +27,7 @@ Built with Python, Groq, FastAPI, and React, the agent can interact with files, 
 | Frontend | React, Vite |
 | Styling | Tailwind CSS |
 | Database | SQLite |
+| Integrations | Google Calendar MCP, Google Drive MCP, Playwright MCP |
 | Web Research | DDGS, Requests, BeautifulSoup |
 | API Communication | REST API, Server-Sent Events |
 
@@ -58,6 +62,25 @@ Built with Python, Groq, FastAPI, and React, the agent can interact with files, 
 ```text
 personal-automation-agent/
 │
+├── automation_agent/
+│   ├── __init__.py
+│   ├── agent.py
+│   ├── calendar_auth.py
+│   ├── calendar_tools.py
+│   ├── database.py
+│   ├── drive_auth.py
+│   ├── drive_tools.py
+│   ├── main.py
+│   ├── paths.py
+│   ├── playwright_tools.py
+│   ├── research.py
+│   ├── research_analyzer.py
+│   ├── scheduler.py
+│   ├── server.py
+│   ├── tools.py
+│   ├── web_reader.py
+│   └── web_search.py
+│
 ├── frontend/
 │   ├── src/
 │   │   ├── components/
@@ -65,18 +88,7 @@ personal-automation-agent/
 │   │   └── services/
 │   └── package.json
 │
-├── agent.py
-├── tools.py
-├── database.py
-├── server.py
-├── scheduler.py
-├── web_search.py
-├── web_reader.py
-├── research.py
-├── research_analyzer.py
-├── main.py
-│
-├── .env.example
+├── .env                  # local configuration; do not commit
 ├── .gitignore
 └── README.md
 ```
@@ -110,7 +122,7 @@ python -m venv venv
 Install Python dependencies:
 
 ```powershell
-pip install groq python-dotenv fastapi uvicorn requests beautifulsoup4 ddgs
+pip install groq python-dotenv fastapi uvicorn requests beautifulsoup4 ddgs httpx2 mcp google-auth google-auth-oauthlib
 ```
 
 ### 3. Configure environment variables
@@ -119,14 +131,17 @@ Create a `.env` file in the project root:
 
 ```env
 GROQ_API_KEY=your_groq_api_key
+GOOGLE_CLIENT_ID=your_google_oauth_client_id
+GOOGLE_CLIENT_SECRET=your_google_oauth_client_secret
 ```
 
 Get an API key from [Groq Console](https://console.groq.com/keys).
+Google OAuth values are needed only when setting up Calendar or Drive access.
 
 ### 4. Start the backend
 
 ```powershell
-uvicorn server:app --reload
+python -m uvicorn automation_agent.server:app --reload
 ```
 
 The backend runs at:
@@ -147,6 +162,12 @@ The frontend runs at:
 
 `http://localhost:5173`
 
+To run the interactive terminal client instead of the web app:
+
+```powershell
+python -m automation_agent.main
+```
+
 ## How It Works
 
 1. The user submits an instruction through the dashboard.
@@ -159,16 +180,48 @@ The frontend runs at:
 
 Scheduled tasks are monitored by a background scheduler while the backend is running.
 
+## Google Drive MCP Setup
+
+The agent connects to Google's official Drive MCP service at
+`https://drivemcp.googleapis.com/mcp/v1`. The service is currently in
+Google Workspace Developer Preview. The app exposes all 15 native Drive MCP
+operations, including search, generic file creation (Google Docs, Sheets,
+Slides, uploaded files, and folders), metadata, read/download, copy, access
+requests, shared-drive listing, revisions, moves, and trashing. It also has
+an app-level batch-move convenience tool. Trashing, access requests, and
+content/revision writes require an explicit user request. When Google requires
+confirmation, chat pauses and presents Google's approval choices.
+
+1. In Google Cloud, enable the Google Drive API and Drive MCP service, and
+        configure an OAuth client for an AI-powered agent. See Google's
+        [Drive MCP setup guide](https://developers.google.com/workspace/drive/api/guides/configure-mcp-server).
+2. Ensure `.env` contains `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` for
+        that OAuth client. The Drive token needs the
+        `https://www.googleapis.com/auth/drive` scope so it can move existing files.
+3. Run the OAuth flow once:
+
+        ```powershell
+        .\venv\Scripts\python.exe -m automation_agent.drive_auth
+        ```
+
+        A browser window opens for Google sign-in. The resulting `drive_token.json`
+        is stored locally and ignored by Git.
+4. Restart the backend. The agent can then use the registered Drive tools
+        when explicitly requested.
+
+The Drive scope grants broad access to the signed-in account's Drive. The
+agent is instructed not to scan Drive broadly. If the agent reads or downloads
+a file, its extracted content is sent to the configured Groq model. Google
+determines when approval is required based on the action and resource policies.
+
 ## Current Status
 
-The project currently supports task execution, web research, file operations, notes, script generation, and background task scheduling.
-
-Future improvements may include MCP integration, additional external service integrations, and more advanced task monitoring.
+The application currently supports task execution, web research, file operations, notes, script generation, background scheduling, Google Calendar and Drive MCP integrations, and Playwright browser automation.
 
 ## Security Notes
 
 - Keep your Groq API key in `.env`.
-- Never commit `.env`, `agent.db`, virtual environments, or `node_modules`.
+- Never commit `.env`, `agent.db`, `calendar_token.json`, `drive_token.json`, virtual environments, or `node_modules`.
 - Review file-operation instructions carefully before allowing the agent to modify important files.
 
 ## License

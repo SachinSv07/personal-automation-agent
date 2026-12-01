@@ -1,12 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", serif;
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --color-canvas: #f7f7f8;
   --color-line: #e6e6ea;
-  --color-ink: #1c1c21;
-  --color-muted: #6b6b76;
+  --color-ink: #252525;
+  --color-muted: #737373;
   --color-accent: #4f46e5;
 }
 
@@ -15,9 +16,105 @@ body {
   color: var(--color-ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-canvas: #191918;
+  --color-line: #383836;
+  --color-ink: #ecebe7;
+  --color-muted: #aaa9a3;
+  --color-accent: #a5b4fc;
+}
+
+.dark .bg-white {
+  background-color: #222220;
+}
+
+.dark .bg-gray-50 {
+  background-color: #292927;
+}
+
+.dark .bg-gray-100 {
+  background-color: #30302d;
+}
+
+.dark .text-gray-700,
+.dark .text-gray-600 {
+  color: #d0cfca;
+}
+
+.dark .text-gray-900 {
+  color: #f0efeb;
+}
+
+.dark .border-red-200 {
+  border-color: #713e3e;
+}
+
+.dark .bg-red-50 {
+  background-color: #352323;
+}
+
+.dark .text-red-700,
+.dark .text-red-600 {
+  color: #fca5a5;
+}
+
+.dark .border-amber-300 {
+  border-color: #80652f;
+}
+
+.dark .bg-amber-50 {
+  background-color: #322c1e;
+}
+
+.dark .border-amber-200 {
+  border-color: #65532b;
 }
 
 :focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
+}
+
+.chat-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #b8b8c0 transparent;
+  scrollbar-gutter: stable;
+}
+
+.chat-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+
+.chat-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chat-scrollbar::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: #b8b8c0;
+  background-clip: padding-box;
+}
+
+.chat-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #85858f;
+  background-clip: padding-box;
+}
+
+.dark .chat-scrollbar {
+  scrollbar-color: #666660 transparent;
+}
+
+.dark .chat-scrollbar::-webkit-scrollbar-thumb {
+  background: #666660;
+  background-clip: padding-box;
+}
+
+.dark .chat-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #888880;
+  background-clip: padding-box;
 }

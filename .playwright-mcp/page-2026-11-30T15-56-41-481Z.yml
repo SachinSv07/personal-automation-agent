@@ -1,0 +1,1402 @@
+- generic [ref=f10e1]:
+  - dialog "Consent to Cookies & Data processing" [ref=f10e3]:
+    - document [ref=f10e4]:
+      - generic [ref=f10e5]:
+        - generic [ref=f10e6]:
+          - heading "Consent to Cookies & Data processing" [level=1] [ref=f10e7]
+          - generic [ref=f10e8]:
+            - text: We, and other third parties, use cookies and other technologies to process end device information and other categories of personal data (such as email addresses, IP-addresses, browser information) to integrate content, external services and elements from third parties, perform statistical analysis/measurement, integrate social media features and deliver personalised advertising. Selecting "I Accept" enables tracking technologies to be used for the purposes listed below. Selecting "Reject all" or withdrawing your consent will disable them. If tracking is disabled, some content and advertising may be less relevant. Depending on your preferences, personal data may be shared with up to
+            - link "27 third parties" [ref=f10e9] [cursor=pointer]:
+              - /url: "#"
+            - text: "and processed by them. Your consent is voluntary and can be withdrawn at any time via the \"Privacy settings\" link at the bottom of the webpage. Your choices will have effect only within this UEFA platform. We and other third parties process data in order to:"
+        - form "Purpose" [ref=f10e10]:
+          - generic [ref=f10e11]: Store and/or access information on a device
+          - generic [ref=f10e12]: Precise geolocation data, and identification through device scanning
+          - generic [ref=f10e13]: Personalised advertising, selection of personalised content, advertising and content measurement, audience research and services development
+      - form [ref=f10e14]:
+        - button "I Accept" [ref=f10e16] [cursor=pointer]
+        - button "Reject all" [ref=f10e19] [cursor=pointer]
+        - button "Manage preferences" [ref=f10e22] [cursor=pointer]
+        - generic [ref=f10e23]:
+          - link "Cookies" [ref=f10e24] [cursor=pointer]:
+            - /url: "#"
+          - text: "|"
+          - link "Privacy policy" [ref=f10e25] [cursor=pointer]:
+            - /url: https://www.uefa.com/privacypolicy/
+          - text: "|"
+          - link "T&C" [ref=f10e26] [cursor=pointer]:
+            - /url: https://www.uefa.com/termsconditions/
+    - 'button "Language: en" [ref=f10e27] [cursor=pointer]':
+      - generic [aria-hidden] [ref=f10e28]: EN
+  - generic [ref=f10e29]:
+    - button "navigation close icon" [ref=f10e31] [cursor=pointer]:
+      - generic:
+        - img "navigation close icon"
+    - generic [ref=f10e34]:
+      - generic [ref=f10e35]: Champions League Official
+      - generic [ref=f10e36]: Live football scores & Fantasy
+    - generic "Get" [ref=f10e37]:
+      - button "Get" [ref=f10e38] [cursor=pointer]
+  - generic [ref=f10e39]:
+    - link "Skip to main content" [ref=f10e40] [cursor=pointer]:
+      - /url: "#main-content"
+    - banner [ref=f10e41]:
+      - generic [ref=f10e43]:
+        - button [ref=f10e45] [cursor=pointer]:
+          - generic:
+            - 'img "Image: UEFA.COM" [ref=f10e46]'
+            - img "navigation dropdown indicator icon"
+        - generic [ref=f10e49]:
+          - generic [ref=f10e50]:
+            - generic [ref=f10e51]:
+              - generic [ref=f10e52]: UEFA.com
+              - list [ref=f10e53]:
+                - listitem [ref=f10e54]:
+                  - link "Home" [ref=f10e55] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=f10e60]:
+                  - link "About" [ref=f10e61] [cursor=pointer]:
+                    - /url: /about/
+                - listitem [ref=f10e66]:
+                  - link "National associations" [ref=f10e67] [cursor=pointer]:
+                    - /url: /nationalassociations/
+                - listitem [ref=f10e72]:
+                  - link "Running competitions" [ref=f10e73] [cursor=pointer]:
+                    - /url: /running-competitions/
+                - listitem [ref=f10e78]:
+                  - link "Development" [ref=f10e79] [cursor=pointer]:
+                    - /url: /development/
+                - listitem [ref=f10e84]:
+                  - link "Sustainability" [ref=f10e85] [cursor=pointer]:
+                    - /url: /sustainability/
+                - listitem [ref=f10e90]:
+                  - link "News & media" [ref=f10e91] [cursor=pointer]:
+                    - /url: /news-media/
+            - generic [ref=f10e97]:
+              - link [ref=f10e98] [cursor=pointer]:
+                - /url: https://gaming.uefa.com/
+                - img "UEFA Gaming" [ref=f10e99]
+              - link [ref=f10e100] [cursor=pointer]:
+                - /url: https://links.uefa.tv/uefacom-header
+                - img "UEFA.tv" [ref=f10e101]
+              - link "Match calendar" [ref=f10e102] [cursor=pointer]:
+                - /url: /match-calendar/
+                - img "tab bar matches icon" [ref=f10e104]
+              - link "Store (national teams)" [ref=f10e109] [cursor=pointer]:
+                - /url: https://www.shopuefa.com/en/?_s=bm-fi-psc-uefa-hpshopnav
+                - img "features store icon" [ref=f10e111]
+              - link "Store (clubs)" [ref=f10e116] [cursor=pointer]:
+                - /url: https://clubcompetitions-shop.com/en-eu?utm_source=uefa&utm_medium=website&utm_campaign=UCL-store
+                - img "features store icon" [ref=f10e118]
+              - link "UEFA rankings" [ref=f10e123] [cursor=pointer]:
+                - /url: /nationalassociations/uefarankings/
+                - img "features stats icon" [ref=f10e125]
+              - link "Tickets and hospitality" [ref=f10e130] [cursor=pointer]:
+                - /url: /tickets/
+                - img "features tickets icon" [ref=f10e132]
+          - generic [ref=f10e137]:
+            - generic [ref=f10e138]: UEFA competitions
+            - generic [ref=f10e139]:
+              - generic [ref=f10e140]: Clubs
+              - generic [ref=f10e141]:
+                - link "UEFA Champions League" [ref=f10e142] [cursor=pointer]:
+                  - /url: /uefachampionsleague/
+                  - generic [ref=f10e144]:
+                    - img "Image:" [ref=f10e146]
+                    - generic [ref=f10e147]: UEFA Champions League
+                - link "UEFA Europa League" [ref=f10e149] [cursor=pointer]:
+                  - /url: /uefaeuropaleague/
+                  - generic [ref=f10e151]:
+                    - img "Image:" [ref=f10e153]
+                    - generic [ref=f10e154]: UEFA Europa League
+                - link "UEFA Conference League" [ref=f10e156] [cursor=pointer]:
+                  - /url: /uefaconferenceleague/
+                  - generic [ref=f10e158]:
+                    - img "Image:" [ref=f10e160]
+                    - generic [ref=f10e161]: UEFA Conference League
+                - link "UEFA Super Cup" [ref=f10e163] [cursor=pointer]:
+                  - /url: /uefasupercup/
+                  - generic [ref=f10e165]:
+                    - img "Image:" [ref=f10e167]
+                    - generic [ref=f10e168]: UEFA Super Cup
+                - link "UEFA Youth League" [ref=f10e170] [cursor=pointer]:
+                  - /url: /uefayouthleague/
+                  - generic [ref=f10e172]:
+                    - img "Image:" [ref=f10e174]
+                    - generic [ref=f10e175]: UEFA Youth League
+                - link "Under-20 Intercontinental Cup" [ref=f10e177] [cursor=pointer]:
+                  - /url: /under20intercontinental/
+                  - generic [ref=f10e179]:
+                    - img "Image:" [ref=f10e181]
+                    - generic [ref=f10e182]: Under-20 Intercontinental Cup
+            - generic [ref=f10e184]:
+              - generic [ref=f10e185]: National
+              - generic [ref=f10e186]:
+                - link "European Qualifiers" [ref=f10e187] [cursor=pointer]:
+                  - /url: /european-qualifiers/
+                  - generic [ref=f10e189]:
+                    - img "Image:" [ref=f10e191]
+                    - generic [ref=f10e192]: European Qualifiers
+                - link "UEFA EURO 2028" [ref=f10e194] [cursor=pointer]:
+                  - /url: /euro2028/
+                  - generic [ref=f10e196]:
+                    - img "Image:" [ref=f10e198]
+                    - generic [ref=f10e199]: UEFA EURO 2028
+                - link "UEFA Nations League" [ref=f10e201] [cursor=pointer]:
+                  - /url: /uefanationsleague/
+                  - generic [ref=f10e203]:
+                    - img "Image:" [ref=f10e205]
+                    - generic [ref=f10e206]: UEFA Nations League
+                - link "Finalissima" [ref=f10e208] [cursor=pointer]:
+                  - /url: /finalissima/
+                  - generic [ref=f10e210]:
+                    - img "Image:" [ref=f10e212]
+                    - generic [ref=f10e213]: Finalissima
+                - link "UEFA Under-21" [ref=f10e215] [cursor=pointer]:
+                  - /url: /under21/
+                  - generic [ref=f10e217]:
+                    - img "Image:" [ref=f10e219]
+                    - generic [ref=f10e220]: UEFA Under-21
+            - generic [ref=f10e222]:
+              - generic [ref=f10e223]: Women
+              - generic [ref=f10e224]:
+                - link "UEFA Women's Champions League" [ref=f10e225] [cursor=pointer]:
+                  - /url: /womenschampionsleague/
+                  - generic [ref=f10e227]:
+                    - img "Image:" [ref=f10e229]
+                    - generic [ref=f10e230]: UEFA Women's Champions League
+                - link "UEFA Women's EURO" [ref=f10e232] [cursor=pointer]:
+                  - /url: /womenseuro/
+                  - generic [ref=f10e234]:
+                    - img "Image:" [ref=f10e236]
+                    - generic [ref=f10e237]: UEFA Women's EURO
+                - link "UEFA Women’s Europa Cup" [ref=f10e239] [cursor=pointer]:
+                  - /url: /womenseuropacup/
+                  - generic [ref=f10e241]:
+                    - img "Image:" [ref=f10e243]
+                    - generic [ref=f10e244]: UEFA Women’s Europa Cup
+                - link "Women's European Qualifiers" [ref=f10e246] [cursor=pointer]:
+                  - /url: /womenseuropeanqualifiers/
+                  - generic [ref=f10e248]:
+                    - img "Image:" [ref=f10e250]
+                    - generic [ref=f10e251]: Women's European Qualifiers
+                - link "UEFA Women's Nations League" [ref=f10e253] [cursor=pointer]:
+                  - /url: /womensnationsleague/
+                  - generic [ref=f10e255]:
+                    - img "Image:" [ref=f10e257]
+                    - generic [ref=f10e258]: UEFA Women's Nations League
+                - link "Women's Finalissima" [ref=f10e260] [cursor=pointer]:
+                  - /url: /womensfinalissima/
+                  - generic [ref=f10e262]:
+                    - img "Image:" [ref=f10e264]
+                    - generic [ref=f10e265]: Women's Finalissima
+                - link "UEFA Women's Under-19" [ref=f10e267] [cursor=pointer]:
+                  - /url: /womensunder19/
+                  - generic [ref=f10e269]:
+                    - img "Image:" [ref=f10e271]
+                    - generic [ref=f10e272]: UEFA Women's Under-19
+                - link "UEFA Women's Under-17" [ref=f10e274] [cursor=pointer]:
+                  - /url: /womensunder17/
+                  - generic [ref=f10e276]:
+                    - img "Image:" [ref=f10e278]
+                    - generic [ref=f10e279]: UEFA Women's Under-17
+            - generic [ref=f10e281]:
+              - generic [ref=f10e282]: Youth & Amateur
+              - generic [ref=f10e283]:
+                - link "UEFA Under-19" [ref=f10e284] [cursor=pointer]:
+                  - /url: /under19/
+                  - generic [ref=f10e286]:
+                    - img "Image:" [ref=f10e288]
+                    - generic [ref=f10e289]: UEFA Under-19
+                - link "UEFA Under-17" [ref=f10e291] [cursor=pointer]:
+                  - /url: /under17/
+                  - generic [ref=f10e293]:
+                    - img "Image:" [ref=f10e295]
+                    - generic [ref=f10e296]: UEFA Under-17
+                - link "UEFA Regions' Cup" [ref=f10e298] [cursor=pointer]:
+                  - /url: /regionscup/
+                  - generic [ref=f10e300]:
+                    - img "Image:" [ref=f10e302]
+                    - generic [ref=f10e303]: UEFA Regions' Cup
+            - generic [ref=f10e305]:
+              - generic [ref=f10e306]: Futsal
+              - generic [ref=f10e307]:
+                - link "UEFA Futsal Champions League" [ref=f10e308] [cursor=pointer]:
+                  - /url: /uefafutsalchampionsleague/
+                  - generic [ref=f10e310]:
+                    - img "Image:" [ref=f10e312]
+                    - generic [ref=f10e313]: UEFA Futsal Champions League
+                - link "UEFA Futsal EURO" [ref=f10e315] [cursor=pointer]:
+                  - /url: /futsaleuro/
+                  - generic [ref=f10e317]:
+                    - img "Image:" [ref=f10e319]
+                    - generic [ref=f10e320]: UEFA Futsal EURO
+                - link "Futsal Finalissima" [ref=f10e322] [cursor=pointer]:
+                  - /url: /futsalfinalissima/
+                  - generic [ref=f10e324]:
+                    - img "Image:" [ref=f10e326]
+                    - generic [ref=f10e327]: Futsal Finalissima
+                - link "UEFA Women's Futsal EURO" [ref=f10e329] [cursor=pointer]:
+                  - /url: /womensfutsaleuro/
+                  - generic [ref=f10e331]:
+                    - img "Image:" [ref=f10e333]
+                    - generic [ref=f10e334]: UEFA Women's Futsal EURO
+                - link "UEFA U-19 Futsal EURO" [ref=f10e336] [cursor=pointer]:
+                  - /url: /futsalunder19/
+                  - generic [ref=f10e338]:
+                    - img "Image:" [ref=f10e340]
+                    - generic [ref=f10e341]: UEFA U-19 Futsal EURO
+                - link "FIFA Futsal World Cup" [ref=f10e343] [cursor=pointer]:
+                  - /url: /futsalworldcup/
+                  - generic [ref=f10e345]:
+                    - img "Image:" [ref=f10e347]
+                    - generic [ref=f10e348]: FIFA Futsal World Cup
+                - link "Women’s Futsal European Qualifiers" [ref=f10e350] [cursor=pointer]:
+                  - /url: /womensfutsalqualifiers/
+                  - generic [ref=f10e352]:
+                    - img "Image:" [ref=f10e354]
+                    - generic [ref=f10e355]: Women’s Futsal European Qualifiers
+        - generic [ref=f10e358]:
+          - button "Log in login" [ref=f10e360] [cursor=pointer]:
+            - generic:
+              - generic [ref=f10e361]: Log in
+              - img "login"
+          - button "close" [ref=f10e364] [cursor=pointer]:
+            - generic:
+              - img "close"
+    - generic [ref=f10e366]:
+      - navigation "Main navigation" [ref=f10e369]:
+        - link "UEFA Champions League" [ref=f10e370] [cursor=pointer]:
+          - /url: /uefachampionsleague/
+        - menu [ref=f10e372]:
+          - menuitem [ref=f10e373]:
+            - link "Matches" [ref=f10e374]:
+              - link "Matches" [ref=f10e375] [cursor=pointer]:
+                - /url: /uefachampionsleague/fixtures-results/
+          - menuitem [ref=f10e378]:
+            - link "Table" [ref=f10e379]:
+              - link "Table" [ref=f10e380] [cursor=pointer]:
+                - /url: /uefachampionsleague/standings/
+          - menuitem [ref=f10e383]:
+            - link "UEFA.tv" [ref=f10e384]:
+              - link "UEFA.tv" [ref=f10e385] [cursor=pointer]:
+                - /url: /uefachampionsleague/uefatv/
+          - menuitem [ref=f10e388]:
+            - link "Draws" [ref=f10e389]:
+              - link "Draws" [ref=f10e390] [cursor=pointer]:
+                - /url: /uefachampionsleague/draws/
+          - menuitem [ref=f10e393]:
+            - link "Result simulator" [ref=f10e394]:
+              - link "Result simulator" [ref=f10e395] [cursor=pointer]:
+                - /url: /uefachampionsleague/simulator/
+          - menuitem [ref=f10e398]:
+            - button [ref=f10e399] [cursor=pointer]:
+              - generic [ref=f10e400]:
+                - button "Gaming" [ref=f10e401]:
+                  - button [ref=f10e402]:
+                    - generic [ref=f10e403]: Gaming
+                    - img "navigation dropdown indicator icon" [ref=f10e406]
+                - generic:
+                  - generic: All games
+                  - generic: Fantasy Football
+                  - generic: Predict Six
+                  - generic: Bracket
+                  - generic: Quiz Arena
+                  - generic: More or Less
+                  - generic: Goal of the Day
+                  - generic: Player of the Week
+                  - generic: eChampions League
+                  - generic: My gaming profile
+          - menuitem [ref=f10e410]:
+            - button [ref=f10e411] [cursor=pointer]:
+              - generic [ref=f10e412]:
+                - button "Stats" [ref=f10e413]:
+                  - button [ref=f10e414]:
+                    - generic [ref=f10e415]: Stats
+                    - img "navigation dropdown indicator icon" [ref=f10e418]
+                - generic:
+                  - generic: Club stats
+                  - generic: Player stats
+                  - generic: Top scorer
+                  - generic: Qualifying phase
+                  - generic: All-time stats
+                  - generic: Performance Zone
+          - menuitem [ref=f10e422]:
+            - button "Teams" [ref=f10e423] [cursor=pointer]:
+              - button "Teams" [ref=f10e424]
+          - menuitem [ref=f10e427]:
+            - button "News" [ref=f10e428] [cursor=pointer]:
+              - button "News" [ref=f10e429]
+          - menuitem [ref=f10e432]:
+            - button [ref=f10e433] [cursor=pointer]:
+              - generic [ref=f10e434]:
+                - button "History" [ref=f10e435]:
+                  - button [ref=f10e436]:
+                    - generic [ref=f10e437]: History
+                    - img "navigation dropdown indicator icon" [ref=f10e440]
+                - generic:
+                  - generic: Seasons
+                  - generic: All-time stats
+                  - generic: Video
+                  - generic: Teams
+                  - generic: Most titles
+          - menuitem [ref=f10e444]:
+            - button "About" [ref=f10e445] [cursor=pointer]:
+              - button "About" [ref=f10e446]
+          - menuitem [ref=f10e449]:
+            - button "Store (clubs)" [ref=f10e450] [cursor=pointer]:
+              - button "Store (clubs)" [ref=f10e451]
+      - region [ref=f10e455]:
+        - group [ref=f10e460]:
+          - generic:
+            - button [pressed] [ref=f10e462] [cursor=pointer]:
+              - link "League phase" [ref=f10e463]:
+                - /url: /uefachampionsleague/standings/
+            - button [ref=f10e465] [cursor=pointer]:
+              - link "Knockout phase" [ref=f10e466]:
+                - /url: /uefachampionsleague/standings/bracket/
+      - generic [ref=f10e467]:
+        - region [ref=f10e468]:
+          - heading "Table & standings UEFA Champions League 2026/27" [level=1] [ref=f10e472]
+          - generic [ref=f10e476]:
+            - generic [ref=f10e479]:
+              - heading "League phase table" [level=2] [ref=f10e481]
+              - group [ref=f10e483]:
+                - generic:
+                  - button "Full" [pressed] [ref=f10e485] [cursor=pointer]
+                  - button "Tiebreakers" [ref=f10e487] [cursor=pointer]
+              - generic [ref=f10e488]:
+                - generic [ref=f10e491]:
+                  - grid [ref=f10e493]:
+                    - rowgroup [ref=f10e495]:
+                      - row [ref=f10e496]:
+                        - columnheader [ref=f10e497]: 
+                        - columnheader "Team" [ref=f10e498]:
+                          - text: 
+                          - generic: 
+                        - columnheader "Played" [ref=f10e500]:
+                          - text: 
+                          - generic: 
+                        - columnheader "Won" [ref=f10e502]:
+                          - text: 
+                          - generic: 
+                        - columnheader "Drawn" [ref=f10e504]:
+                          - text: 
+                          - generic: 
+                        - columnheader "Lost" [ref=f10e506]:
+                          - text: 
+                          - generic: 
+                        - columnheader "For" [ref=f10e508]:
+                          - text: 
+                          - generic: 
+                        - columnheader "Against" [ref=f10e510]:
+                          - text: 
+                          - generic: 
+                        - columnheader "Goal difference" [ref=f10e512]:
+                          - text: 
+                          - generic: 
+                        - columnheader "Points" [ref=f10e514]:
+                          - text: 
+                          - generic: 
+                        - columnheader "Form guide" [ref=f10e516]:
+                          - text: 
+                          - generic: 
+                    - rowgroup [ref=f10e518]
+                    - rowgroup
+                    - rowgroup [ref=f10e519]
+                    - rowgroup
+                  - text:    
+                - generic [ref=f10e520]:
+                  - generic [ref=f10e521]: Straight to R16
+                  - generic [ref=f10e523]:
+                    - grid [ref=f10e525]:
+                      - rowgroup [ref=f10e527]:
+                        - row "Team Played Won Drawn Lost For Against Goal difference Points Form guide":
+                          - columnheader: 
+                          - columnheader "Team":
+                            - text: 
+                            - generic: 
+                          - columnheader "Played":
+                            - text: 
+                            - generic: 
+                          - columnheader "Won":
+                            - text: 
+                            - generic: 
+                          - columnheader "Drawn":
+                            - text: 
+                            - generic: 
+                          - columnheader "Lost":
+                            - text: 
+                            - generic: 
+                          - columnheader "For":
+                            - text: 
+                            - generic: 
+                          - columnheader "Against":
+                            - text: 
+                            - generic: 
+                          - columnheader "Goal difference":
+                            - text: 
+                            - generic: 
+                          - columnheader "Points":
+                            - text: 
+                            - generic: 
+                          - columnheader "Form guide":
+                            - text: 
+                            - generic: 
+                      - rowgroup [ref=f10e538]:
+                        - row [ref=f10e539]:
+                          - gridcell [ref=f10e540]:
+                            - link [ref=f10e543] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50051/?competitionId=1
+                              - generic "Real Madrid" [ref=f10e547]:
+                                - img "Real Madrid" [ref=f10e549]
+                          - gridcell [ref=f10e550]:
+                            - link "Real Madrid" [ref=f10e551] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50051/?competitionId=1
+                          - gridcell "5" [ref=f10e557]
+                          - gridcell "5" [ref=f10e558]
+                          - gridcell "0" [ref=f10e559]
+                          - gridcell "0" [ref=f10e560]
+                          - gridcell "18" [ref=f10e561]
+                          - gridcell "8" [ref=f10e562]
+                          - gridcell "10" [ref=f10e563]
+                          - gridcell "15" [ref=f10e564]
+                          - gridcell [ref=f10e565]
+                        - row [ref=f10e566]:
+                          - gridcell [ref=f10e567]:
+                            - link [ref=f10e569] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52747/?competitionId=1
+                              - generic "Paris" [ref=f10e573]:
+                                - img "Paris" [ref=f10e575]
+                          - gridcell [ref=f10e576]:
+                            - link "Paris" [ref=f10e577] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52747/?competitionId=1
+                          - gridcell "5" [ref=f10e583]
+                          - gridcell "4" [ref=f10e584]
+                          - gridcell "1" [ref=f10e585]
+                          - gridcell "0" [ref=f10e586]
+                          - gridcell "22" [ref=f10e587]
+                          - gridcell "7" [ref=f10e588]
+                          - gridcell "15" [ref=f10e589]
+                          - gridcell "13" [ref=f10e590]
+                          - gridcell [ref=f10e591]
+                        - row [ref=f10e592]:
+                          - gridcell [ref=f10e593]:
+                            - link [ref=f10e595] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/79946/?competitionId=1
+                              - generic "Como" [ref=f10e599]:
+                                - img "Como" [ref=f10e601]
+                          - gridcell [ref=f10e602]:
+                            - link "Como" [ref=f10e603] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/79946/?competitionId=1
+                          - gridcell "5" [ref=f10e609]
+                          - gridcell "4" [ref=f10e610]
+                          - gridcell "0" [ref=f10e611]
+                          - gridcell "1" [ref=f10e612]
+                          - gridcell "20" [ref=f10e613]
+                          - gridcell "6" [ref=f10e614]
+                          - gridcell "14" [ref=f10e615]
+                          - gridcell "12" [ref=f10e616]
+                          - gridcell [ref=f10e617]
+                        - row [ref=f10e618]:
+                          - gridcell [ref=f10e619]:
+                            - link [ref=f10e621] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50080/?competitionId=1
+                              - generic "Barcelona" [ref=f10e625]:
+                                - img "Barcelona" [ref=f10e627]
+                          - gridcell [ref=f10e628]:
+                            - link "Barcelona" [ref=f10e629] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50080/?competitionId=1
+                          - gridcell "5" [ref=f10e635]
+                          - gridcell "4" [ref=f10e636]
+                          - gridcell "0" [ref=f10e637]
+                          - gridcell "1" [ref=f10e638]
+                          - gridcell "18" [ref=f10e639]
+                          - gridcell "7" [ref=f10e640]
+                          - gridcell "11" [ref=f10e641]
+                          - gridcell "12" [ref=f10e642]
+                          - gridcell [ref=f10e643]
+                        - row [ref=f10e644]:
+                          - gridcell [ref=f10e645]:
+                            - link [ref=f10e647] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/7889/?competitionId=1
+                              - generic "Liverpool" [ref=f10e651]:
+                                - img "Liverpool" [ref=f10e653]
+                          - gridcell [ref=f10e654]:
+                            - link "Liverpool" [ref=f10e655] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/7889/?competitionId=1
+                          - gridcell "5" [ref=f10e661]
+                          - gridcell "4" [ref=f10e662]
+                          - gridcell "0" [ref=f10e663]
+                          - gridcell "1" [ref=f10e664]
+                          - gridcell "17" [ref=f10e665]
+                          - gridcell "10" [ref=f10e666]
+                          - gridcell "7" [ref=f10e667]
+                          - gridcell "12" [ref=f10e668]
+                          - gridcell [ref=f10e669]
+                        - row [ref=f10e670]:
+                          - gridcell [ref=f10e671]:
+                            - link [ref=f10e673] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52265/?competitionId=1
+                              - generic "Real Betis" [ref=f10e677]:
+                                - img "Real Betis" [ref=f10e679]
+                          - gridcell [ref=f10e680]:
+                            - link "Real Betis" [ref=f10e681] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52265/?competitionId=1
+                          - gridcell "5" [ref=f10e687]
+                          - gridcell "4" [ref=f10e688]
+                          - gridcell "0" [ref=f10e689]
+                          - gridcell "1" [ref=f10e690]
+                          - gridcell "10" [ref=f10e691]
+                          - gridcell "6" [ref=f10e692]
+                          - gridcell "4" [ref=f10e693]
+                          - gridcell "12" [ref=f10e694]
+                          - gridcell [ref=f10e695]
+                        - row [ref=f10e696]:
+                          - gridcell [ref=f10e697]:
+                            - link [ref=f10e699] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52280/?competitionId=1
+                              - generic "Arsenal" [ref=f10e703]:
+                                - img "Arsenal" [ref=f10e705]
+                          - gridcell [ref=f10e706]:
+                            - link "Arsenal" [ref=f10e707] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52280/?competitionId=1
+                          - gridcell "5" [ref=f10e713]
+                          - gridcell "3" [ref=f10e714]
+                          - gridcell "2" [ref=f10e715]
+                          - gridcell "0" [ref=f10e716]
+                          - gridcell "9" [ref=f10e717]
+                          - gridcell "4" [ref=f10e718]
+                          - gridcell "5" [ref=f10e719]
+                          - gridcell "11" [ref=f10e720]
+                          - gridcell [ref=f10e721]
+                        - row [ref=f10e722]:
+                          - gridcell [ref=f10e723]:
+                            - link [ref=f10e725] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52919/?competitionId=1
+                              - generic "Man City" [ref=f10e729]:
+                                - img "Man City" [ref=f10e731]
+                          - gridcell [ref=f10e732]:
+                            - link "Man City" [ref=f10e733] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52919/?competitionId=1
+                          - gridcell "5" [ref=f10e739]
+                          - gridcell "3" [ref=f10e740]
+                          - gridcell "1" [ref=f10e741]
+                          - gridcell "1" [ref=f10e742]
+                          - gridcell "14" [ref=f10e743]
+                          - gridcell "9" [ref=f10e744]
+                          - gridcell "5" [ref=f10e745]
+                          - gridcell "10" [ref=f10e746]
+                          - gridcell [ref=f10e747]
+                      - rowgroup
+                      - rowgroup [ref=f10e748]
+                      - rowgroup
+                    - text:    
+                - generic [ref=f10e749]:
+                  - generic [ref=f10e750]: Knockout phase play-off places (Seeded)
+                  - generic [ref=f10e752]:
+                    - grid [ref=f10e754]:
+                      - rowgroup [ref=f10e756]:
+                        - row "Team Played Won Drawn Lost For Against Goal difference Points Form guide":
+                          - columnheader: 
+                          - columnheader "Team":
+                            - text: 
+                            - generic: 
+                          - columnheader "Played":
+                            - text: 
+                            - generic: 
+                          - columnheader "Won":
+                            - text: 
+                            - generic: 
+                          - columnheader "Drawn":
+                            - text: 
+                            - generic: 
+                          - columnheader "Lost":
+                            - text: 
+                            - generic: 
+                          - columnheader "For":
+                            - text: 
+                            - generic: 
+                          - columnheader "Against":
+                            - text: 
+                            - generic: 
+                          - columnheader "Goal difference":
+                            - text: 
+                            - generic: 
+                          - columnheader "Points":
+                            - text: 
+                            - generic: 
+                          - columnheader "Form guide":
+                            - text: 
+                            - generic: 
+                      - rowgroup [ref=f10e767]:
+                        - row [ref=f10e768]:
+                          - gridcell [ref=f10e769]:
+                            - link [ref=f10e771] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50149/?competitionId=1
+                              - generic "Sporting CP" [ref=f10e775]:
+                                - img "Sporting CP" [ref=f10e777]
+                          - gridcell [ref=f10e778]:
+                            - link "Sporting CP" [ref=f10e779] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50149/?competitionId=1
+                          - gridcell "5" [ref=f10e785]
+                          - gridcell "3" [ref=f10e786]
+                          - gridcell "1" [ref=f10e787]
+                          - gridcell "1" [ref=f10e788]
+                          - gridcell "10" [ref=f10e789]
+                          - gridcell "6" [ref=f10e790]
+                          - gridcell "4" [ref=f10e791]
+                          - gridcell "10" [ref=f10e792]
+                          - gridcell [ref=f10e793]
+                        - row [ref=f10e794]:
+                          - gridcell [ref=f10e795]:
+                            - link [ref=f10e797] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52758/?competitionId=1
+                              - generic "B. Dortmund" [ref=f10e801]:
+                                - img "B. Dortmund" [ref=f10e803]
+                          - gridcell [ref=f10e804]:
+                            - link "B. Dortmund" [ref=f10e805] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52758/?competitionId=1
+                          - gridcell "5" [ref=f10e811]
+                          - gridcell "3" [ref=f10e812]
+                          - gridcell "1" [ref=f10e813]
+                          - gridcell "1" [ref=f10e814]
+                          - gridcell "8" [ref=f10e815]
+                          - gridcell "6" [ref=f10e816]
+                          - gridcell "2" [ref=f10e817]
+                          - gridcell "10" [ref=f10e818]
+                          - gridcell [ref=f10e819]
+                        - row [ref=f10e820]:
+                          - gridcell [ref=f10e821]:
+                            - link [ref=f10e823] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52683/?competitionId=1
+                              - generic "Aston Villa" [ref=f10e827]:
+                                - img "Aston Villa" [ref=f10e829]
+                          - gridcell [ref=f10e830]:
+                            - link "Aston Villa" [ref=f10e831] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52683/?competitionId=1
+                          - gridcell "5" [ref=f10e837]
+                          - gridcell "3" [ref=f10e838]
+                          - gridcell "0" [ref=f10e839]
+                          - gridcell "2" [ref=f10e840]
+                          - gridcell "12" [ref=f10e841]
+                          - gridcell "7" [ref=f10e842]
+                          - gridcell "5" [ref=f10e843]
+                          - gridcell "9" [ref=f10e844]
+                          - gridcell [ref=f10e845]
+                        - row [ref=f10e846]:
+                          - gridcell [ref=f10e847]:
+                            - link [ref=f10e849] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50138/?competitionId=1
+                              - generic "Inter" [ref=f10e853]:
+                                - img "Inter" [ref=f10e855]
+                          - gridcell [ref=f10e856]:
+                            - link "Inter" [ref=f10e857] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50138/?competitionId=1
+                          - gridcell "5" [ref=f10e863]
+                          - gridcell "3" [ref=f10e864]
+                          - gridcell "0" [ref=f10e865]
+                          - gridcell "2" [ref=f10e866]
+                          - gridcell "10" [ref=f10e867]
+                          - gridcell "6" [ref=f10e868]
+                          - gridcell "4" [ref=f10e869]
+                          - gridcell "9" [ref=f10e870]
+                          - gridcell [ref=f10e871]
+                        - row [ref=f10e872]:
+                          - gridcell [ref=f10e873]:
+                            - link [ref=f10e875] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50043/?competitionId=1
+                              - generic "Club Brugge" [ref=f10e879]:
+                                - img "Club Brugge" [ref=f10e881]
+                          - gridcell [ref=f10e882]:
+                            - link "Club Brugge" [ref=f10e883] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50043/?competitionId=1
+                          - gridcell "5" [ref=f10e889]
+                          - gridcell "3" [ref=f10e890]
+                          - gridcell "0" [ref=f10e891]
+                          - gridcell "2" [ref=f10e892]
+                          - gridcell "11" [ref=f10e893]
+                          - gridcell "10" [ref=f10e894]
+                          - gridcell "1" [ref=f10e895]
+                          - gridcell "9" [ref=f10e896]
+                          - gridcell [ref=f10e897]
+                        - row [ref=f10e898]:
+                          - gridcell [ref=f10e899]:
+                            - link [ref=f10e901] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50067/?competitionId=1
+                              - generic "Galatasaray" [ref=f10e905]:
+                                - img "Galatasaray" [ref=f10e907]
+                          - gridcell [ref=f10e908]:
+                            - link "Galatasaray" [ref=f10e909] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50067/?competitionId=1
+                          - gridcell "5" [ref=f10e915]
+                          - gridcell "3" [ref=f10e916]
+                          - gridcell "0" [ref=f10e917]
+                          - gridcell "2" [ref=f10e918]
+                          - gridcell "9" [ref=f10e919]
+                          - gridcell "9" [ref=f10e920]
+                          - gridcell "0" [ref=f10e921]
+                          - gridcell "9" [ref=f10e922]
+                          - gridcell [ref=f10e923]
+                        - row [ref=f10e924]:
+                          - gridcell [ref=f10e925]:
+                            - link [ref=f10e927] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50037/?competitionId=1
+                              - generic "Bayern München" [ref=f10e931]:
+                                - img "Bayern München" [ref=f10e933]
+                          - gridcell [ref=f10e934]:
+                            - link "Bayern München" [ref=f10e935] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50037/?competitionId=1
+                          - gridcell "5" [ref=f10e941]
+                          - gridcell "2" [ref=f10e942]
+                          - gridcell "2" [ref=f10e943]
+                          - gridcell "1" [ref=f10e944]
+                          - gridcell "13" [ref=f10e945]
+                          - gridcell "7" [ref=f10e946]
+                          - gridcell "6" [ref=f10e947]
+                          - gridcell "8" [ref=f10e948]
+                          - gridcell [ref=f10e949]
+                        - row [ref=f10e950]:
+                          - gridcell [ref=f10e951]:
+                            - link [ref=f10e953] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52692/?competitionId=1
+                              - generic "Fenerbahçe" [ref=f10e957]:
+                                - img "Fenerbahçe" [ref=f10e959]
+                          - gridcell [ref=f10e960]:
+                            - link "Fenerbahçe" [ref=f10e961] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52692/?competitionId=1
+                          - gridcell "5" [ref=f10e967]
+                          - gridcell "2" [ref=f10e968]
+                          - gridcell "2" [ref=f10e969]
+                          - gridcell "1" [ref=f10e970]
+                          - gridcell "7" [ref=f10e971]
+                          - gridcell "11" [ref=f10e972]
+                          - gridcell "-4" [ref=f10e973]
+                          - gridcell "8" [ref=f10e974]
+                          - gridcell [ref=f10e975]
+                      - rowgroup
+                      - rowgroup [ref=f10e976]
+                      - rowgroup
+                    - text:    
+                - generic [ref=f10e977]:
+                  - generic [ref=f10e978]: Knockout phase play-off places (Unseeded)
+                  - generic [ref=f10e980]:
+                    - grid [ref=f10e982]:
+                      - rowgroup [ref=f10e984]:
+                        - row "Team Played Won Drawn Lost For Against Goal difference Points Form guide":
+                          - columnheader: 
+                          - columnheader "Team":
+                            - text: 
+                            - generic: 
+                          - columnheader "Played":
+                            - text: 
+                            - generic: 
+                          - columnheader "Won":
+                            - text: 
+                            - generic: 
+                          - columnheader "Drawn":
+                            - text: 
+                            - generic: 
+                          - columnheader "Lost":
+                            - text: 
+                            - generic: 
+                          - columnheader "For":
+                            - text: 
+                            - generic: 
+                          - columnheader "Against":
+                            - text: 
+                            - generic: 
+                          - columnheader "Goal difference":
+                            - text: 
+                            - generic: 
+                          - columnheader "Points":
+                            - text: 
+                            - generic: 
+                          - columnheader "Form guide":
+                            - text: 
+                            - generic: 
+                      - rowgroup [ref=f10e995]:
+                        - row [ref=f10e996]:
+                          - gridcell [ref=f10e997]:
+                            - link [ref=f10e999] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50107/?competitionId=1
+                              - generic "Stuttgart" [ref=f10e1003]:
+                                - img "Stuttgart" [ref=f10e1005]
+                          - gridcell [ref=f10e1006]:
+                            - link "Stuttgart" [ref=f10e1007] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50107/?competitionId=1
+                          - gridcell "5" [ref=f10e1013]
+                          - gridcell "2" [ref=f10e1014]
+                          - gridcell "1" [ref=f10e1015]
+                          - gridcell "2" [ref=f10e1016]
+                          - gridcell "7" [ref=f10e1017]
+                          - gridcell "6" [ref=f10e1018]
+                          - gridcell "1" [ref=f10e1019]
+                          - gridcell "7" [ref=f10e1020]
+                          - gridcell [ref=f10e1021]
+                        - row [ref=f10e1022]:
+                          - gridcell [ref=f10e1023]:
+                            - link [ref=f10e1025] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50124/?competitionId=1
+                              - generic "Atleti" [ref=f10e1029]:
+                                - img "Atleti" [ref=f10e1031]
+                          - gridcell [ref=f10e1032]:
+                            - link "Atleti" [ref=f10e1033] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50124/?competitionId=1
+                          - gridcell "5" [ref=f10e1039]
+                          - gridcell "2" [ref=f10e1040]
+                          - gridcell "1" [ref=f10e1041]
+                          - gridcell "2" [ref=f10e1042]
+                          - gridcell "6" [ref=f10e1043]
+                          - gridcell "5" [ref=f10e1044]
+                          - gridcell "1" [ref=f10e1045]
+                          - gridcell "7" [ref=f10e1046]
+                          - gridcell [ref=f10e1047]
+                        - row [ref=f10e1048]:
+                          - gridcell [ref=f10e1049]:
+                            - link [ref=f10e1051] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52682/?competitionId=1
+                              - generic "Man Utd" [ref=f10e1055]:
+                                - img "Man Utd" [ref=f10e1057]
+                          - gridcell [ref=f10e1058]:
+                            - link "Man Utd" [ref=f10e1059] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52682/?competitionId=1
+                          - gridcell "5" [ref=f10e1065]
+                          - gridcell "2" [ref=f10e1066]
+                          - gridcell "1" [ref=f10e1067]
+                          - gridcell "2" [ref=f10e1068]
+                          - gridcell "10" [ref=f10e1069]
+                          - gridcell "10" [ref=f10e1070]
+                          - gridcell "0" [ref=f10e1071]
+                          - gridcell "7" [ref=f10e1072]
+                          - gridcell [ref=f10e1073]
+                        - row [ref=f10e1074]:
+                          - gridcell [ref=f10e1075]:
+                            - link [ref=f10e1077] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/59333/?competitionId=1
+                              - generic "Bodø/Glimt" [ref=f10e1081]:
+                                - img "Bodø/Glimt" [ref=f10e1083]
+                          - gridcell [ref=f10e1084]:
+                            - link "Bodø/Glimt" [ref=f10e1085] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/59333/?competitionId=1
+                          - gridcell "5" [ref=f10e1091]
+                          - gridcell "2" [ref=f10e1092]
+                          - gridcell "1" [ref=f10e1093]
+                          - gridcell "2" [ref=f10e1094]
+                          - gridcell "5" [ref=f10e1095]
+                          - gridcell "9" [ref=f10e1096]
+                          - gridcell "-4" [ref=f10e1097]
+                          - gridcell "7" [ref=f10e1098]
+                          - gridcell [ref=f10e1099]
+                        - row [ref=f10e1100]:
+                          - gridcell [ref=f10e1101]:
+                            - link [ref=f10e1103] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/63405/?competitionId=1
+                              - generic "LASK" [ref=f10e1107]:
+                                - img "LASK" [ref=f10e1109]
+                          - gridcell [ref=f10e1110]:
+                            - link "LASK" [ref=f10e1111] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/63405/?competitionId=1
+                          - gridcell "5" [ref=f10e1117]
+                          - gridcell "2" [ref=f10e1118]
+                          - gridcell "0" [ref=f10e1119]
+                          - gridcell "3" [ref=f10e1120]
+                          - gridcell "10" [ref=f10e1121]
+                          - gridcell "10" [ref=f10e1122]
+                          - gridcell "0" [ref=f10e1123]
+                          - gridcell "6" [ref=f10e1124]
+                          - gridcell [ref=f10e1125]
+                        - row [ref=f10e1126]:
+                          - gridcell [ref=f10e1127]:
+                            - link [ref=f10e1129] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50064/?competitionId=1
+                              - generic "Porto" [ref=f10e1133]:
+                                - img "Porto" [ref=f10e1135]
+                          - gridcell [ref=f10e1136]:
+                            - link "Porto" [ref=f10e1137] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50064/?competitionId=1
+                          - gridcell "5" [ref=f10e1143]
+                          - gridcell "2" [ref=f10e1144]
+                          - gridcell "0" [ref=f10e1145]
+                          - gridcell "3" [ref=f10e1146]
+                          - gridcell "7" [ref=f10e1147]
+                          - gridcell "7" [ref=f10e1148]
+                          - gridcell "0" [ref=f10e1149]
+                          - gridcell "6" [ref=f10e1150]
+                          - gridcell [ref=f10e1151]
+                        - row [ref=f10e1152]:
+                          - gridcell [ref=f10e1153]:
+                            - link [ref=f10e1155] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/2603790/?competitionId=1
+                              - generic "Leipzig" [ref=f10e1159]:
+                                - img "Leipzig" [ref=f10e1161]
+                          - gridcell [ref=f10e1162]:
+                            - link "Leipzig" [ref=f10e1163] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/2603790/?competitionId=1
+                          - gridcell "5" [ref=f10e1169]
+                          - gridcell "2" [ref=f10e1170]
+                          - gridcell "0" [ref=f10e1171]
+                          - gridcell "3" [ref=f10e1172]
+                          - gridcell "8" [ref=f10e1173]
+                          - gridcell "12" [ref=f10e1174]
+                          - gridcell "-4" [ref=f10e1175]
+                          - gridcell "6" [ref=f10e1176]
+                          - gridcell [ref=f10e1177]
+                        - row [ref=f10e1178]:
+                          - gridcell [ref=f10e1179]:
+                            - link [ref=f10e1181] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/70691/?competitionId=1
+                              - generic "Villarreal" [ref=f10e1185]:
+                                - img "Villarreal" [ref=f10e1187]
+                          - gridcell [ref=f10e1188]:
+                            - link "Villarreal" [ref=f10e1189] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/70691/?competitionId=1
+                          - gridcell "5" [ref=f10e1195]
+                          - gridcell "2" [ref=f10e1196]
+                          - gridcell "0" [ref=f10e1197]
+                          - gridcell "3" [ref=f10e1198]
+                          - gridcell "9" [ref=f10e1199]
+                          - gridcell "14" [ref=f10e1200]
+                          - gridcell "-5" [ref=f10e1201]
+                          - gridcell "6" [ref=f10e1202]
+                          - gridcell [ref=f10e1203]
+                      - rowgroup
+                      - rowgroup [ref=f10e1204]
+                      - rowgroup
+                    - text:    
+                - generic [ref=f10e1205]:
+                  - generic [ref=f10e1206]: Elimination places
+                  - generic [ref=f10e1208]:
+                    - grid [ref=f10e1210]:
+                      - rowgroup [ref=f10e1212]:
+                        - row "Team Played Won Drawn Lost For Against Goal difference Points Form guide":
+                          - columnheader: 
+                          - columnheader "Team":
+                            - text: 
+                            - generic: 
+                          - columnheader "Played":
+                            - text: 
+                            - generic: 
+                          - columnheader "Won":
+                            - text: 
+                            - generic: 
+                          - columnheader "Drawn":
+                            - text: 
+                            - generic: 
+                          - columnheader "Lost":
+                            - text: 
+                            - generic: 
+                          - columnheader "For":
+                            - text: 
+                            - generic: 
+                          - columnheader "Against":
+                            - text: 
+                            - generic: 
+                          - columnheader "Goal difference":
+                            - text: 
+                            - generic: 
+                          - columnheader "Points":
+                            - text: 
+                            - generic: 
+                          - columnheader "Form guide":
+                            - text: 
+                            - generic: 
+                      - rowgroup [ref=f10e1223]:
+                        - row [ref=f10e1224]:
+                          - gridcell [ref=f10e1225]:
+                            - link [ref=f10e1227] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50137/?competitionId=1
+                              - generic "Roma" [ref=f10e1231]:
+                                - img "Roma" [ref=f10e1233]
+                          - gridcell [ref=f10e1234]:
+                            - link "Roma" [ref=f10e1235] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50137/?competitionId=1
+                          - gridcell "5" [ref=f10e1241]
+                          - gridcell "1" [ref=f10e1242]
+                          - gridcell "2" [ref=f10e1243]
+                          - gridcell "2" [ref=f10e1244]
+                          - gridcell "12" [ref=f10e1245]
+                          - gridcell "10" [ref=f10e1246]
+                          - gridcell "2" [ref=f10e1247]
+                          - gridcell "5" [ref=f10e1248]
+                          - gridcell [ref=f10e1249]
+                        - row [ref=f10e1250]:
+                          - gridcell [ref=f10e1251]:
+                            - link [ref=f10e1253] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52707/?competitionId=1
+                              - generic "Shakhtar" [ref=f10e1257]:
+                                - img "Shakhtar" [ref=f10e1259]
+                          - gridcell [ref=f10e1260]:
+                            - link "Shakhtar" [ref=f10e1261] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52707/?competitionId=1
+                          - gridcell "5" [ref=f10e1267]
+                          - gridcell "1" [ref=f10e1268]
+                          - gridcell "1" [ref=f10e1269]
+                          - gridcell "3" [ref=f10e1270]
+                          - gridcell "4" [ref=f10e1271]
+                          - gridcell "5" [ref=f10e1272]
+                          - gridcell "-1" [ref=f10e1273]
+                          - gridcell "4" [ref=f10e1274]
+                          - gridcell [ref=f10e1275]
+                        - row [ref=f10e1276]:
+                          - gridcell [ref=f10e1277]:
+                            - link [ref=f10e1279] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52319/?competitionId=1
+                              - generic "Viking" [ref=f10e1283]:
+                                - img "Viking" [ref=f10e1285]
+                          - gridcell [ref=f10e1286]:
+                            - link "Viking" [ref=f10e1287] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52319/?competitionId=1
+                          - gridcell "5" [ref=f10e1293]
+                          - gridcell "1" [ref=f10e1294]
+                          - gridcell "1" [ref=f10e1295]
+                          - gridcell "3" [ref=f10e1296]
+                          - gridcell "9" [ref=f10e1297]
+                          - gridcell "12" [ref=f10e1298]
+                          - gridcell "-3" [ref=f10e1299]
+                          - gridcell "4" [ref=f10e1300]
+                          - gridcell [ref=f10e1301]
+                        - row [ref=f10e1302]:
+                          - gridcell [ref=f10e1303]:
+                            - link [ref=f10e1305] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50136/?competitionId=1
+                              - generic "Napoli" [ref=f10e1309]:
+                                - img "Napoli" [ref=f10e1311]
+                          - gridcell [ref=f10e1312]:
+                            - link "Napoli" [ref=f10e1313] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50136/?competitionId=1
+                          - gridcell "5" [ref=f10e1319]
+                          - gridcell "1" [ref=f10e1320]
+                          - gridcell "1" [ref=f10e1321]
+                          - gridcell "3" [ref=f10e1322]
+                          - gridcell "8" [ref=f10e1323]
+                          - gridcell "13" [ref=f10e1324]
+                          - gridcell "-5" [ref=f10e1325]
+                          - gridcell "4" [ref=f10e1326]
+                          - gridcell [ref=f10e1327]
+                        - row [ref=f10e1328]:
+                          - gridcell [ref=f10e1329]:
+                            - link [ref=f10e1331] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/75797/?competitionId=1
+                              - generic "Lille" [ref=f10e1335]:
+                                - img "Lille" [ref=f10e1337]
+                          - gridcell [ref=f10e1338]:
+                            - link "Lille" [ref=f10e1339] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/75797/?competitionId=1
+                          - gridcell "5" [ref=f10e1345]
+                          - gridcell "1" [ref=f10e1346]
+                          - gridcell "1" [ref=f10e1347]
+                          - gridcell "3" [ref=f10e1348]
+                          - gridcell "6" [ref=f10e1349]
+                          - gridcell "11" [ref=f10e1350]
+                          - gridcell "-5" [ref=f10e1351]
+                          - gridcell "4" [ref=f10e1352]
+                          - gridcell [ref=f10e1353]
+                        - row [ref=f10e1354]:
+                          - gridcell [ref=f10e1355]:
+                            - link [ref=f10e1357] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50062/?competitionId=1
+                              - generic "PSV" [ref=f10e1361]:
+                                - img "PSV" [ref=f10e1363]
+                          - gridcell [ref=f10e1364]:
+                            - link "PSV" [ref=f10e1365] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50062/?competitionId=1
+                          - gridcell "5" [ref=f10e1371]
+                          - gridcell "1" [ref=f10e1372]
+                          - gridcell "1" [ref=f10e1373]
+                          - gridcell "3" [ref=f10e1374]
+                          - gridcell "4" [ref=f10e1375]
+                          - gridcell "9" [ref=f10e1376]
+                          - gridcell "-5" [ref=f10e1377]
+                          - gridcell "4" [ref=f10e1378]
+                          - gridcell [ref=f10e1379]
+                        - row [ref=f10e1380]:
+                          - gridcell [ref=f10e1381]:
+                            - link [ref=f10e1383] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50129/?competitionId=1
+                              - generic "AEK Athens" [ref=f10e1387]:
+                                - img "AEK Athens" [ref=f10e1389]
+                          - gridcell [ref=f10e1390]:
+                            - link "AEK Athens" [ref=f10e1391] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/50129/?competitionId=1
+                          - gridcell "5" [ref=f10e1397]
+                          - gridcell "1" [ref=f10e1398]
+                          - gridcell "0" [ref=f10e1399]
+                          - gridcell "4" [ref=f10e1400]
+                          - gridcell "5" [ref=f10e1401]
+                          - gridcell "12" [ref=f10e1402]
+                          - gridcell "-7" [ref=f10e1403]
+                          - gridcell "3" [ref=f10e1404]
+                          - gridcell [ref=f10e1405]
+                        - row [ref=f10e1406]:
+                          - gridcell [ref=f10e1407]:
+                            - link [ref=f10e1409] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52749/?competitionId=1
+                              - generic "Feyenoord" [ref=f10e1413]:
+                                - img "Feyenoord" [ref=f10e1415]
+                          - gridcell [ref=f10e1416]:
+                            - link "Feyenoord" [ref=f10e1417] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52749/?competitionId=1
+                          - gridcell "5" [ref=f10e1423]
+                          - gridcell "1" [ref=f10e1424]
+                          - gridcell "0" [ref=f10e1425]
+                          - gridcell "4" [ref=f10e1426]
+                          - gridcell "4" [ref=f10e1427]
+                          - gridcell "12" [ref=f10e1428]
+                          - gridcell "-8" [ref=f10e1429]
+                          - gridcell "3" [ref=f10e1430]
+                          - gridcell [ref=f10e1431]
+                        - row [ref=f10e1432]:
+                          - gridcell [ref=f10e1433]:
+                            - link [ref=f10e1435] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/2609356/?competitionId=1
+                              - generic "Sabah" [ref=f10e1439]:
+                                - img "Sabah" [ref=f10e1441]
+                          - gridcell [ref=f10e1442]:
+                            - link "Sabah" [ref=f10e1443] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/2609356/?competitionId=1
+                          - gridcell "5" [ref=f10e1449]
+                          - gridcell "1" [ref=f10e1450]
+                          - gridcell "0" [ref=f10e1451]
+                          - gridcell "4" [ref=f10e1452]
+                          - gridcell "5" [ref=f10e1453]
+                          - gridcell "14" [ref=f10e1454]
+                          - gridcell "-9" [ref=f10e1455]
+                          - gridcell "3" [ref=f10e1456]
+                          - gridcell [ref=f10e1457]
+                        - row [ref=f10e1458]:
+                          - gridcell [ref=f10e1459]:
+                            - link [ref=f10e1461] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52277/?competitionId=1
+                              - generic "Lens" [ref=f10e1465]:
+                                - img "Lens" [ref=f10e1467]
+                          - gridcell [ref=f10e1468]:
+                            - link "Lens" [ref=f10e1469] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52277/?competitionId=1
+                          - gridcell "5" [ref=f10e1475]
+                          - gridcell "1" [ref=f10e1476]
+                          - gridcell "0" [ref=f10e1477]
+                          - gridcell "4" [ref=f10e1478]
+                          - gridcell "5" [ref=f10e1479]
+                          - gridcell "19" [ref=f10e1480]
+                          - gridcell "-14" [ref=f10e1481]
+                          - gridcell "3" [ref=f10e1482]
+                          - gridcell [ref=f10e1483]
+                        - row [ref=f10e1484]:
+                          - gridcell [ref=f10e1485]:
+                            - link [ref=f10e1487] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52498/?competitionId=1
+                              - generic "Slavia Praha" [ref=f10e1491]:
+                                - img "Slavia Praha" [ref=f10e1493]
+                          - gridcell [ref=f10e1494]:
+                            - link "Slavia Praha" [ref=f10e1495] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52498/?competitionId=1
+                          - gridcell "5" [ref=f10e1501]
+                          - gridcell "0" [ref=f10e1502]
+                          - gridcell "1" [ref=f10e1503]
+                          - gridcell "4" [ref=f10e1504]
+                          - gridcell "5" [ref=f10e1505]
+                          - gridcell "10" [ref=f10e1506]
+                          - gridcell "-5" [ref=f10e1507]
+                          - gridcell "1" [ref=f10e1508]
+                          - gridcell [ref=f10e1509]
+                        - row [ref=f10e1510]:
+                          - gridcell [ref=f10e1511]:
+                            - link [ref=f10e1513] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52797/?competitionId=1
+                              - generic "S. Bratislava" [ref=f10e1517]:
+                                - img "S. Bratislava" [ref=f10e1519]
+                          - gridcell [ref=f10e1520]:
+                            - link "S. Bratislava" [ref=f10e1521] [cursor=pointer]:
+                              - /url: /api/v1/linkrules/team/52797/?competitionId=1
+                          - gridcell "5" [ref=f10e1527]
+                          - gridcell "0" [ref=f10e1528]
+                          - gridcell "0" [ref=f10e1529]
+                          - gridcell "5" [ref=f10e1530]
+                          - gridcell "1" [ref=f10e1531]
+                          - gridcell "19" [ref=f10e1532]
+                          - gridcell "-18" [ref=f10e1533]
+                          - gridcell "0" [ref=f10e1534]
+                          - gridcell [ref=f10e1535]
+                      - rowgroup
+                      - rowgroup [ref=f10e1536]
+                      - rowgroup
+                    - text:    
+              - generic [ref=f10e1537]: R16 or Knockout play-off place confirmed
+              - generic [ref=f10e1542]:
+                - text: These coloured labels are updated at the end of every night when matches are played.Between MD1 and MD7, if teams are level on points, they are ranked based on Article 18 criteria a to e. If teams are still level on all those criteria, they are given equal ranking in the table, ordered alphabetically based on their abbreviated name. From MD8, teams are ranked based on the full criteria a to j.Want to learn more about the format? Check the
+                - link "competition regulations" [ref=f10e1543] [cursor=pointer]:
+                  - /url: https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-18-Equality-of-points-league-phase-Online
+                - text: Standings are provisional until all league phase matches have been played and officially validated by UEFA. Confirmations of qualification / elimination are based on the provisional standings and are therefore for guidance purposes only until all league phase matches are completed and final standings have been validated by UEFA.
+            - dialog "See how it might unfold!" [ref=f10e1544]:
+              - generic [ref=f10e1545]:
+                - generic [ref=f10e1546]:
+                  - generic [ref=f10e1547]: See how it might unfold!
+                  - paragraph [ref=f10e1550]: Enter scorelines in the simulator to see how they affect the table - and who plays who in the next rounds.
+                - generic "close" [ref=f10e1551]:
+                  - button "close" [ref=f10e1552] [cursor=pointer]:
+                    - generic:
+                      - img "close"
+              - generic [ref=f10e1554]:
+                - link "Try it out" [ref=f10e1556] [cursor=pointer]:
+                  - /url: /uefachampionsleague/simulator/
+                - generic "Not now" [ref=f10e1557]:
+                  - button "Not now" [ref=f10e1558] [cursor=pointer]
+        - region [ref=f10e1562]:
+          - generic [ref=f10e1567]:
+            - generic [ref=f10e1568]: Official global sponsors
+            - list [ref=f10e1569]:
+              - listitem [ref=f10e1570]:
+                - link [ref=f10e1571] [cursor=pointer]:
+                  - /url: http://www.heineken.com/
+                  - 'img "Image: Heineken" [ref=f10e1572]'
+              - listitem [ref=f10e1573]:
+                - link [ref=f10e1574] [cursor=pointer]:
+                  - /url: https://www.playstation.com/en-gb/ps5/?emcid=di-ha-412734
+                  - 'img "Image: PlayStation" [ref=f10e1575]'
+              - listitem [ref=f10e1576]:
+                - link [ref=f10e1577] [cursor=pointer]:
+                  - /url: https://www.instagram.com/lays_football/?hl=en
+                  - 'img "Image: Lay''s" [ref=f10e1578]'
+              - listitem [ref=f10e1579]:
+                - link [ref=f10e1580] [cursor=pointer]:
+                  - /url: https://page.message.fedex.com/sponsorship-eu/
+                  - 'img "Image: FedEx" [ref=f10e1581]'
+              - listitem [ref=f10e1582]:
+                - link [ref=f10e1583] [cursor=pointer]:
+                  - /url: http://www.mastercard.com/
+                  - 'img "Image: Mastercard" [ref=f10e1584]'
+              - listitem [ref=f10e1585]:
+                - link [ref=f10e1586] [cursor=pointer]:
+                  - /url: https://crypto.onelink.me/xxPI/ajj3enuo
+                  - 'img "Image: crypto.com" [ref=f10e1587]'
+              - listitem [ref=f10e1588]:
+                - link [ref=f10e1589] [cursor=pointer]:
+                  - /url: https://www.bet365.com/hub/aff/champions-league-oao?affiliate=365_03452512
+                  - 'img "Image: bet365" [ref=f10e1590]'
+              - listitem [ref=f10e1591]:
+                - link [ref=f10e1592] [cursor=pointer]:
+                  - /url: https://hyundai.com/eu/en/about-hyundai/events-sponsoring/uefa-champions-league.html?utm_campaign=UCL2627&utm_medium=srp&utm_source=UEFA&utm_content=UCL
+                  - 'img "Image: Hyundai" [ref=f10e1593]'
+              - listitem [ref=f10e1594]:
+                - link [ref=f10e1595] [cursor=pointer]:
+                  - /url: https://www.qatarairways.com/
+                  - 'img "Image: Qatar Airways" [ref=f10e1596]'
+      - contentinfo [ref=f10e1597]:
+        - generic [ref=f10e1599]:
+          - generic [ref=f10e1600]:
+            - generic [ref=f10e1602]:
+              - link "UEFA Champions League" [ref=f10e1606] [cursor=pointer]:
+                - /url: /uefachampionsleague/
+              - generic [ref=f10e1608]:
+                - heading "Explore" [level=3] [ref=f10e1609]
+                - generic [ref=f10e1610]:
+                  - list [ref=f10e1611]:
+                    - listitem [ref=f10e1612]:
+                      - link "Matches" [ref=f10e1613] [cursor=pointer]:
+                        - /url: /uefachampionsleague/fixtures-results/
+                    - listitem [ref=f10e1614]:
+                      - link "Table" [ref=f10e1615] [cursor=pointer]:
+                        - /url: /uefachampionsleague/standings/
+                    - listitem [ref=f10e1616]:
+                      - link "UEFA.tv" [ref=f10e1617] [cursor=pointer]:
+                        - /url: /uefachampionsleague/uefatv/
+                    - listitem [ref=f10e1618]:
+                      - link "Draws" [ref=f10e1619] [cursor=pointer]:
+                        - /url: /uefachampionsleague/draws/
+                    - listitem [ref=f10e1620]:
+                      - link "Result simulator" [ref=f10e1621] [cursor=pointer]:
+                        - /url: /uefachampionsleague/simulator/
+                    - listitem [ref=f10e1622]:
+                      - link "Gaming" [ref=f10e1623] [cursor=pointer]:
+                        - /url: https://gaming.uefa.com/en/uefachampionsleague
+                  - list [ref=f10e1624]:
+                    - listitem [ref=f10e1625]:
+                      - link "Stats" [ref=f10e1626] [cursor=pointer]:
+                        - /url: /uefachampionsleague/statistics/
+                    - listitem [ref=f10e1627]:
+                      - link "Teams" [ref=f10e1628] [cursor=pointer]:
+                        - /url: /uefachampionsleague/clubs/
+                    - listitem [ref=f10e1629]:
+                      - link "News" [ref=f10e1630] [cursor=pointer]:
+                        - /url: /uefachampionsleague/news/
+                    - listitem [ref=f10e1631]:
+                      - link "History" [ref=f10e1632] [cursor=pointer]:
+                        - /url: /uefachampionsleague/history/
+                    - listitem [ref=f10e1633]:
+                      - link "About" [ref=f10e1634] [cursor=pointer]:
+                        - /url: /uefachampionsleague/about/
+                    - listitem [ref=f10e1635]:
+                      - link "Store (clubs)" [ref=f10e1636] [cursor=pointer]:
+                        - /url: https://clubcompetitions-shop.com/?utm_source=uefa&utm_medium=website&utm_campaign=UCL-store
+              - generic [ref=f10e1638]:
+                - heading "Also visit" [level=3] [ref=f10e1639]
+                - list [ref=f10e1640]:
+                  - listitem [ref=f10e1641]:
+                    - link "UEFA.com" [ref=f10e1642] [cursor=pointer]:
+                      - /url: https://en.uefa.com
+                  - listitem [ref=f10e1643]:
+                    - link "UEFA Foundation" [ref=f10e1644] [cursor=pointer]:
+                      - /url: https://uefafoundation.org
+            - generic [ref=f10e1645]:
+              - generic [ref=f10e1648]:
+                - heading "Change language" [level=3] [ref=f10e1649]
+                - generic [ref=f10e1651]:
+                  - button [ref=f10e1653]:
+                    - generic [ref=f10e1654]: English
+                    - img "navigation chevron down icon" [ref=f10e1657]
+                  - generic:
+                    - generic: Français
+                    - generic: Deutsch
+                    - generic: Русский
+                    - generic: Español
+                    - generic: Italiano
+                    - generic: Português
+                    - generic: العربية
+              - generic [ref=f10e1663]:
+                - heading "Follow us on" [level=3] [ref=f10e1664]
+                - list [ref=f10e1665]:
+                  - listitem [ref=f10e1666]:
+                    - link [ref=f10e1667] [cursor=pointer]:
+                      - /url: https://twitter.com/championsleague
+                      - button [ref=f10e1669]:
+                        - img "social twitter icon" [ref=f10e1670]
+                  - listitem [ref=f10e1674]:
+                    - link [ref=f10e1675] [cursor=pointer]:
+                      - /url: https://www.facebook.com/championsleague
+                      - button [ref=f10e1677]:
+                        - img "social facebook icon" [ref=f10e1678]
+                  - listitem [ref=f10e1682]:
+                    - link [ref=f10e1683] [cursor=pointer]:
+                      - /url: http://www.youtube.com/uefatv
+                      - button [ref=f10e1685]:
+                        - img "social youtube icon" [ref=f10e1686]
+                  - listitem [ref=f10e1690]:
+                    - link [ref=f10e1691] [cursor=pointer]:
+                      - /url: https://www.instagram.com/championsleague/
+                      - button [ref=f10e1693]:
+                        - img "social instagram icon" [ref=f10e1694]
+              - generic [ref=f10e1699]:
+                - heading "Download the official App" [level=3] [ref=f10e1700]
+                - list [ref=f10e1701]:
+                  - listitem [ref=f10e1702]:
+                    - link [ref=f10e1703] [cursor=pointer]:
+                      - /url: https://apps.apple.com/us/app/uefa-champions-league-official/id1024506667
+                      - img "App Store" [ref=f10e1704]
+                  - listitem [ref=f10e1705]:
+                    - link [ref=f10e1706] [cursor=pointer]:
+                      - /url: https://play.google.com/store/apps/details?id=com.uefa.ucl
+                      - img "Google Play" [ref=f10e1707]
+          - generic [ref=f10e1708]:
+            - generic [ref=f10e1713]:
+              - link "Privacy" [ref=f10e1715] [cursor=pointer]:
+                - /url: /privacypolicy/
+              - link "Terms and conditions" [ref=f10e1717] [cursor=pointer]:
+                - /url: /termsconditions/
+              - link "Cookie policy" [ref=f10e1719] [cursor=pointer]:
+                - /url: /cookiepolicy/
+              - link "Privacy settings" [ref=f10e1721] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=f10e1723]:
+              - paragraph [ref=f10e1724]: © 1998-2026 UEFA. All rights reserved
+              - paragraph [ref=f10e1725]: The UEFA word, the UEFA logo and all marks related to UEFA competitions, are protected by trademarks and/or copyright of UEFA. No use for commercial purposes may be made of such trademarks. Use of UEFA.com signifies your agreement to the Terms and Conditions and Privacy Policy.

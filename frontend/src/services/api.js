@@ -1,7 +1,88 @@
 
 const API_BASE_URL = "http://127.0.0.1:8000/api";
 
-// Tasks
+async function handleResponse(response, fallbackMessage) {
+  if (!response.ok) {
+    let message = fallbackMessage;
+
+    try {
+      const error = await response.json();
+      message = error.detail || message;
+    } catch {
+      // Keep fallback message.
+    }
+
+    throw new Error(message);
+  }
+
+  return response.json();
+}
+
+// --------------------------------------------------
+// SHARED SSE READER
+// --------------------------------------------------
+
+async function readEventStream(response, onEvent) {
+  if (!response.body) {
+    throw new Error("Streaming is not supported by this browser.");
+  }
+
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+
+  let buffer = "";
+  let finalResult = null;
+
+  function processEvent(rawEvent) {
+    const dataLines = rawEvent
+      .split(/\r?\n/)
+      .filter((line) => line.startsWith("data:"))
+      .map((line) => line.slice(5).trimStart());
+
+    if (dataLines.length === 0) return;
+
+    try {
+      const event = JSON.parse(dataLines.join("\n"));
+
+      if (event.type === "result") {
+        finalResult = event.result;
+      } else {
+        onEvent?.(event);
+      }
+    } catch (error) {
+      console.error("Could not parse agent event:", error);
+    }
+  }
+
+  while (true) {
+    const { value, done } = await reader.read();
+
+    if (done) break;
+
+    buffer += decoder.decode(value, { stream: true });
+
+    const events = buffer.split(/\r?\n\r?\n/);
+    buffer = events.pop() || "";
+
+    events.forEach(processEvent);
+  }
+
+  buffer += decoder.decode();
+
+  if (buffer.trim()) {
+    processEvent(buffer);
+  }
+
+  if (finalResult === null || finalResult === undefined) {
+    throw new Error("The agent stream ended without a final result.");
+  }
+
+  return finalResult;
+}
+
+// --------------------------------------------------
+// TASKS
+// --------------------------------------------------
 
 export async function createTask(instruction) {
   const response = await fetch(`${API_BASE_URL}/tasks`, {
@@ -12,15 +93,8 @@ export async function createTask(instruction) {
     body: JSON.stringify({ instruction }),
   });
 
-  if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.detail || "Failed to submit task.");
-  }
-
-  return await response.json();
+  return handleResponse(response, "Failed to submit task.");
 }
-
-// Stream a task and receive live agent activity
 
 export async function streamTask(instruction, onEvent) {
   const response = await fetch(`${API_BASE_URL}/tasks/stream`, {
@@ -32,76 +106,20 @@ export async function streamTask(instruction, onEvent) {
   });
 
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.detail || "Failed to start task.");
+    return handleResponse(response, "Failed to start task.");
   }
 
-  if (!response.body) {
-    throw new Error("Streaming is not supported by this browser.");
-  }
-
-  const reader = response.body.getReader();
-  const decoder = new TextDecoder();
-
-  let buffer = "";
-  let finalResult = null;
-
-  while (true) {
-    const { value, done } = await reader.read();
-
-    if (done) break;
-
-    buffer += decoder.decode(value, { stream: true });
-
-    const events = buffer.split("\n\n");
-    buffer = events.pop() || "";
-
-    for (const rawEvent of events) {
-      const dataLine = rawEvent
-        .split("\n")
-        .find((line) => line.startsWith("data: "));
-
-      if (!dataLine) continue;
-
-      try {
-        const event = JSON.parse(dataLine.slice(6));
-
-        if (event.type === "result") {
-          finalResult = event.result;
-        } else {
-          onEvent?.(event);
-        }
-      } catch (error) {
-        console.error("Could not parse agent event:", error);
-      }
-    }
-  }
-
-  if (finalResult === null) {
-    throw new Error("The task stream ended without a final result.");
-  }
-
-  return finalResult;
+  return readEventStream(response, onEvent);
 }
 
 export async function getTasks() {
   const response = await fetch(`${API_BASE_URL}/tasks`);
-
-  if (!response.ok) {
-    throw new Error("Failed to fetch tasks.");
-  }
-
-  return await response.json();
+  return handleResponse(response, "Failed to fetch tasks.");
 }
 
 export async function getScheduledTasks() {
   const response = await fetch(`${API_BASE_URL}/scheduled-tasks`);
-
-  if (!response.ok) {
-    throw new Error("Failed to fetch scheduled tasks.");
-  }
-
-  return await response.json();
+  return handleResponse(response, "Failed to fetch scheduled tasks.");
 }
 
 export async function getTaskDetails(taskId) {
@@ -118,16 +136,101 @@ export async function getTaskDetails(taskId) {
   return task;
 }
 
-// Notes
+// --------------------------------------------------
+// CONVERSATIONS
+// --------------------------------------------------
+
+export async function createConversation(title = "New conversation") {
+  const response = await fetch(`${API_BASE_URL}/conversations`, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ title }),
+  });
+
+  return handleResponse(response, "Failed to create conversation.");
+}
+
+export async function getConversations() {
+  const response = await fetch(`${API_BASE_URL}/conversations`);
+  return handleResponse(response, "Failed to fetch conversations.");
+}
+
+export async function getConversation(conversationId) {
+  const response = await fetch(
+    `${API_BASE_URL}/conversations/${conversationId}`
+  );
+
+  return handleResponse(response, "Failed to load conversation.");
+}
+
+export async function streamConversationMessage(
+  conversationId,
+  message,
+  onEvent
+) {
+  const response = await fetch(
+    `${API_BASE_URL}/conversations/${conversationId}/messages/stream`,
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ message }),
+    }
+  );
+
+  if (!response.ok) {
+    return handleResponse(response, "Failed to send message.");
+  }
+
+  return readEventStream(response, onEvent);
+}
+
+export async function respondToDriveApproval(
+  conversationId,
+  approvalId,
+  optionValue
+) {
+  const response = await fetch(
+    `${API_BASE_URL}/conversations/${conversationId}/approvals/drive`,
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        approval_id: approvalId,
+        option_value: optionValue,
+      }),
+    }
+  );
+
+  return handleResponse(response, "Could not submit Drive approval.");
+}
+
+// Request cancellation of the active agent run.
+// This does not abort the browser's SSE connection.
+
+export async function stopConversation(conversationId) {
+  const response = await fetch(
+    `${API_BASE_URL}/conversations/${conversationId}/stop`,
+    {
+      method: "POST",
+    }
+  );
+
+  return handleResponse(response, "Failed to stop the agent.");
+}
+
+// --------------------------------------------------
+// NOTES
+// --------------------------------------------------
 
 export async function getNotes() {
   const response = await fetch(`${API_BASE_URL}/notes`);
-
-  if (!response.ok) {
-    throw new Error("Failed to fetch notes.");
-  }
-
-  return await response.json();
+  return handleResponse(response, "Failed to fetch notes.");
 }
 
 export async function createNote(data) {
@@ -142,22 +245,14 @@ export async function createNote(data) {
     }),
   });
 
-  if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.detail || "Failed to create note.");
-  }
-
-  return await response.json();
+  return handleResponse(response, "Failed to create note.");
 }
 
-// Scripts
+// --------------------------------------------------
+// SCRIPTS
+// --------------------------------------------------
 
 export async function getScripts() {
   const response = await fetch(`${API_BASE_URL}/scripts`);
-
-  if (!response.ok) {
-    throw new Error("Failed to fetch scripts.");
-  }
-
-  return await response.json();
+  return handleResponse(response, "Failed to fetch scripts.");
 }

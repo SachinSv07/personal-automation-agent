@@ -1,0 +1,59 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - link "Sachin S V" [ref=f1e5]:
+      - /url: "#home"
+    - generic [ref=f1e6]:
+      - generic [ref=f1e7]: Software Engineer
+      - generic [ref=f1e8]: Available for interesting problems
+    - button "Open menu" [ref=f1e9] [cursor=pointer]
+  - generic [aria-hidden]:
+    - complementary:
+      - paragraph
+      - navigation
+      - generic
+  - main [ref=f1e11]:
+    - generic [ref=f1e12]:
+      - generic [ref=f1e14]
+      - generic [ref=f1e26]
+      - generic [ref=f1e34]
+    - generic [ref=f1e38]:
+      - generic [ref=f1e39]
+      - generic [ref=f1e41]
+      - generic [ref=f1e43]
+      - generic [ref=f1e45]
+      - generic [ref=f1e47]
+      - generic [ref=f1e49]
+      - generic [ref=f1e51]
+      - generic [ref=f1e53]
+      - generic [ref=f1e55]
+      - generic [ref=f1e57]
+    - generic [ref=f1e59]:
+      - generic [ref=f1e60]
+      - generic [ref=f1e97]
+    - generic [ref=f1e101]:
+      - generic [ref=f1e102]
+      - generic [ref=f1e106]
+    - generic [ref=f1e154]:
+      - generic [ref=f1e155]
+      - generic [ref=f1e176]: “The interesting part is rarely the tool. It is the decision about where the tool belongs.”
+    - generic [ref=f1e177]:
+      - generic [ref=f1e178]
+      - generic [ref=f1e182]
+    - generic [ref=f1e676]:
+      - generic [ref=f1e677]
+      - generic [ref=f1e681]
+      - generic [ref=f1e696]
+    - generic [ref=f1e703]:
+      - generic [ref=f1e704]
+      - generic [ref=f1e708]
+      - generic [ref=f1e728]
+    - generic [ref=f1e734]:
+      - generic [ref=f1e735]: LET'S BUILD
+      - paragraph [ref=f1e736]
+      - generic [ref=f1e738]
+      - generic [ref=f1e751]
+  - contentinfo [ref=f1e757]:
+    - generic [ref=f1e758]: © 2026 Sachin S V
+    - generic [ref=f1e759]: Designed and developed with curiosity and care
+    - link "Back to top ↑" [ref=f1e760]:
+      - /url: "#home"
