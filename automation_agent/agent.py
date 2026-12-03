@@ -295,6 +295,11 @@ def get_drive_compact_history(history):
 
 DRIVE_SYSTEM_PROMPT = """You are a personal automation agent handling a Google Drive request.
 Use only the supplied Drive tools. Follow the user's exact scope and request.
+For a specifically named document, search by its title and open only a result
+whose title matches that requested name. Search results may include files shared
+by other people. Never read or edit an unrelated result, especially one owned by
+a different email address. If there is no clear title match, stop and ask the
+user; do not broaden or repeat the search with unrelated terms.
 For searches, use Google's query fields title, fullText, mimeType, and parentId;
 never use a name field. Search results are already paginated and contain
 totalFound, hasMore, and truncated. Be transparent if results are partial.
@@ -362,11 +367,24 @@ def get_drive_search_reply(user_request, tool_result):
     return "\n".join(lines)
 
 
-def get_relevant_tool_schemas(messages):
-    user_messages = [
+def get_relevant_tool_schemas(messages, attachments_present=False):
+    raw_user_messages = [
         message.get("content", "")
         for message in messages
         if message.get("role") == "user" and isinstance(message.get("content"), str)
+    ]
+    has_attachment_reference = attachments_present or any(
+        re.search(r"\bAttached files:", content, re.IGNORECASE)
+        for content in raw_user_messages
+    )
+    user_messages = [
+        re.sub(
+            r"\s*\bAttached files:\s*.*$",
+            "",
+            content,
+            flags=re.IGNORECASE | re.DOTALL,
+        ).strip()
+        for content in raw_user_messages
     ]
     request_text = user_messages[-1] if user_messages else ""
     follow_up = (
@@ -399,11 +417,17 @@ def get_relevant_tool_schemas(messages):
             categories.add(category)
 
     if not categories:
-        return tools
+        return [] if has_attachment_reference else tools
+
+    explicit_drive_request = bool(re.search(
+        r"\b(google\s+drive|drive)\b",
+        intent_text,
+        re.IGNORECASE,
+    ))
 
     def is_relevant(name):
         return (
-            ("drive" in categories and name.startswith("drive_"))
+            ("drive" in categories and name.startswith("drive_") and (not has_attachment_reference or explicit_drive_request))
             or ("docs" in categories and name.startswith("docs_"))
             or ("sheets" in categories and name.startswith("sheets_"))
             or ("calendar" in categories and name.startswith("calendar_"))
@@ -445,6 +469,7 @@ GENERAL RULES:
 13. Do not call tools just because they are available.
 14. Do not mix unrelated tool categories in one task.
 15. Do not inspect local files unless explicitly requested.
+16. When a conversation includes an uploaded file, answer questions about it from the supplied context and conversation. Do not search Google Drive unless the user explicitly requests Drive.
 
 CONVERSATION RULES:
 
@@ -1129,7 +1154,8 @@ def run_agent(
     user_input,
     on_progress=None,
     conversation_id=None,
-    cancel_event=None
+    cancel_event=None,
+    attachment_context=None,
 ):
     from .graph_agent import run_graph_agent
 
@@ -1138,4 +1164,5 @@ def run_agent(
         on_progress=on_progress,
         conversation_id=conversation_id,
         cancel_event=cancel_event,
+        attachment_context=attachment_context,
     )

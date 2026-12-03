@@ -2,6 +2,7 @@ import asyncio
 import contextvars
 import json
 import os
+import re
 
 import httpx2
 from dotenv import load_dotenv
@@ -229,7 +230,11 @@ def drive_search_files(query, pageSize=20, pageToken=None):
                     "fileSize",
                     "modifiedTime",
                     "parentId",
-                    "viewUrl"
+                    "viewUrl",
+                    "owners",
+                    "shared",
+                    "ownedByMe",
+                    "driveId"
                 )
                 if key in item
             }
@@ -241,6 +246,26 @@ def drive_search_files(query, pageSize=20, pageToken=None):
         has_more = bool(current_page_token)
 
     all_files = list(files_by_id.values())
+    title_constraint = re.search(
+        r"\btitle\s*(contains|=)\s*(['\"])(.*?)\2",
+        query,
+        re.IGNORECASE,
+    )
+    if title_constraint:
+        operator, _, requested_title = title_constraint.groups()
+        normalized_query = _normalize_title(requested_title)
+        if normalized_query:
+            if operator.lower() == "=":
+                all_files = [
+                    item for item in all_files
+                    if _normalize_title(item.get("title", "")) == normalized_query
+                ]
+            else:
+                all_files = [
+                    item for item in all_files
+                    if normalized_query in _normalize_title(item.get("title", ""))
+                ]
+
     max_returned_files = 30
     returned_files = all_files[:max_returned_files]
 
@@ -259,6 +284,10 @@ def drive_search_files(query, pageSize=20, pageToken=None):
             )
         }
     }
+
+
+def _normalize_title(value):
+    return "".join(character.lower() for character in str(value) if character.isalnum())
 
 
 def drive_copy_file(fileId, parentId=None, title=None, pregeneratedId=None):

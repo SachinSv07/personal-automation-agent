@@ -112,6 +112,17 @@ def initialize_database():
         ON conversation_messages(conversation_id, id)
     """)
 
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS conversation_attachment_context (
+            conversation_id INTEGER PRIMARY KEY,
+            content TEXT NOT NULL,
+            updated_at TEXT NOT NULL,
+            FOREIGN KEY (conversation_id)
+                REFERENCES conversations(id)
+                ON DELETE CASCADE
+        )
+    """)
+
     task_columns = {
         row[1] for row in cursor.execute(
             "PRAGMA table_info(tasks)"
@@ -765,3 +776,43 @@ def fetch_conversation_messages(conversation_id):
         json.loads(row[0])
         for row in rows
     ]
+
+
+def save_conversation_attachment_context(conversation_id, content):
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute("""
+        INSERT INTO conversation_attachment_context (
+            conversation_id,
+            content,
+            updated_at
+        )
+        VALUES (?, ?, ?)
+        ON CONFLICT(conversation_id) DO UPDATE SET
+            content = excluded.content,
+            updated_at = excluded.updated_at
+    """, (
+        conversation_id,
+        content,
+        datetime.now().isoformat()
+    ))
+
+    conn.commit()
+    conn.close()
+
+
+def fetch_conversation_attachment_context(conversation_id):
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute("""
+        SELECT content
+        FROM conversation_attachment_context
+        WHERE conversation_id = ?
+    """, (conversation_id,))
+
+    row = cursor.fetchone()
+    conn.close()
+
+    return row[0] if row else None

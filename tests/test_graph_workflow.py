@@ -77,6 +77,8 @@ class GraphWorkflowTests(unittest.TestCase):
         self.patches = [
             patch.object(graph_agent, "CHECKPOINT_PATH", self.checkpoint_path),
             patch.object(graph_agent, "fetch_conversation_messages", return_value=[]),
+            patch.object(graph_agent, "fetch_conversation_attachment_context", return_value=None),
+            patch.object(graph_agent, "save_conversation_attachment_context"),
             patch.object(graph_agent, "fetch_waiting_task", return_value=None),
             patch.object(graph_agent, "create_task", return_value=701),
             patch.object(graph_agent, "update_task"),

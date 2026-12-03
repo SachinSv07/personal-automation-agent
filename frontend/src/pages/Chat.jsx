@@ -15,7 +15,10 @@ import {
   Sun,
   Volume2,
   VolumeX,
-  ArrowUp
+  ArrowUp,
+  Paperclip,
+  FileText,
+  X
 } from 'lucide-react'
 
 import {
@@ -50,6 +53,10 @@ const SUGGESTIONS = [
   'Find the latest updates about AI.',
   'Help me organize my tasks.'
 ]
+
+const MAX_ATTACHMENTS = 5
+const MAX_FILE_BYTES = 5 * 1024 * 1024
+const ATTACHMENT_ACCEPT = '.txt,.md,.csv,.json,.pdf,.docx'
 
 function cleanMessage(content) {
   if (typeof content !== 'string') return ''
@@ -231,6 +238,7 @@ export default function Chat({
 }) {
   const [messages, setMessages] = useState([])
   const [text, setText] = useState('')
+  const [files, setFiles] = useState([])
   const [streamingResponse, setStreamingResponse] = useState('')
   const [activities, setActivities] = useState([])
   const [busy, setBusy] = useState(false)
@@ -244,6 +252,7 @@ export default function Chat({
 
   const bottomRef = useRef(null)
   const textareaRef = useRef(null)
+  const fileInputRef = useRef(null)
   const pollingRef = useRef(false)
   const soundEnabledRef = useRef(soundEnabled)
 
@@ -304,6 +313,8 @@ export default function Chat({
   useEffect(() => {
     setMessages([])
     setStreamingResponse('')
+    setFiles([])
+    if (fileInputRef.current) fileInputRef.current.value = ''
     setActivities([])
     setError('')
     setLoading(true)
@@ -498,11 +509,14 @@ export default function Chat({
     event?.preventDefault()
 
     const message = text.trim()
+    const attachedFiles = files
 
-    if (!message || busy || loading) return
+    if ((!message && attachedFiles.length === 0) || busy || loading) return
 
     setText('')
+    setFiles([])
     if (textareaRef.current) textareaRef.current.style.height = 'auto'
+    if (fileInputRef.current) fileInputRef.current.value = ''
     setError('')
     setStreamingResponse('')
     setBusy(true)
@@ -515,7 +529,12 @@ export default function Chat({
       {
         id: `temporary-${Date.now()}`,
         role: 'user',
-        content: message
+        content: [
+          message,
+          attachedFiles.length > 0
+            ? `Attached files: ${attachedFiles.map((file) => file.name).join(', ')}`
+            : ''
+        ].filter(Boolean).join('\n\n')
       }
     ])
 
@@ -523,6 +542,7 @@ export default function Chat({
       const finalResult = await streamConversationMessage(
         conversationId,
         message,
+        attachedFiles,
         handleProgress
       )
 
@@ -630,6 +650,25 @@ export default function Chat({
     setText(event.target.value)
     event.target.style.height = 'auto'
     event.target.style.height = `${Math.min(event.target.scrollHeight, 160)}px`
+  }
+
+  const handleFilesSelected = (event) => {
+    const selectedFiles = Array.from(event.target.files || [])
+    event.target.value = ''
+
+    if (files.length + selectedFiles.length > MAX_ATTACHMENTS) {
+      setError(`Attach no more than ${MAX_ATTACHMENTS} files at once.`)
+      return
+    }
+
+    const oversizedFile = selectedFiles.find((file) => file.size > MAX_FILE_BYTES)
+    if (oversizedFile) {
+      setError(`${oversizedFile.name} exceeds the 5 MB per-file limit.`)
+      return
+    }
+
+    setError('')
+    setFiles((previous) => [...previous, ...selectedFiles])
   }
 
   const taskFailed = activities.some(
@@ -911,51 +950,97 @@ export default function Chat({
 
       <form
         onSubmit={submit}
-        className="safe-area-bottom mx-auto mt-2 flex w-full max-w-[50rem] shrink-0 items-end gap-2 rounded-[18px] border border-[#383836] bg-[#30302d] px-3 py-2 shadow-sm transition-colors focus-within:border-[#555550] sm:mt-3"
+        className="safe-area-bottom mx-auto mt-2 flex w-full max-w-[50rem] shrink-0 flex-col gap-2 rounded-[18px] border border-[#383836] bg-[#30302d] px-3 py-2 shadow-sm transition-colors focus-within:border-[#555550] sm:mt-3"
       >
-        <textarea
-          ref={textareaRef}
-          value={text}
-          onChange={handleTextChange}
-          onKeyDown={handleKeyDown}
-          placeholder={waitingForInput ? 'Answer the agent to continue...' : 'Message your agent...'}
-          rows={1}
-          enterKeyHint="send"
-          disabled={busy || loading}
-          className="max-h-40 min-h-8 min-w-0 flex-1 resize-none overflow-y-auto bg-transparent text-[15px] leading-7 text-white outline-none placeholder:text-[#aaa9a3] disabled:opacity-50"
-        />
+        {files.length > 0 && (
+          <div className="flex max-w-full flex-wrap gap-2" aria-label="Selected attachments">
+            {files.map((file, index) => (
+              <span
+                key={`${file.name}-${file.lastModified}-${index}`}
+                className="flex max-w-full items-center gap-1.5 rounded-md border border-[#4a4a46] px-2 py-1 text-xs text-[#e2e1dc]"
+              >
+                <FileText className="h-3.5 w-3.5 shrink-0 text-[#aaa9a3]" />
+                <span className="max-w-48 truncate">{file.name}</span>
+                <button
+                  type="button"
+                  onClick={() => setFiles((previous) => previous.filter((_, fileIndex) => fileIndex !== index))}
+                  aria-label={`Remove ${file.name}`}
+                  title={`Remove ${file.name}`}
+                  className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[#aaa9a3] hover:bg-[#4a4a46] hover:text-white"
+                >
+                  <X className="h-3 w-3" />
+                </button>
+              </span>
+            ))}
+          </div>
+        )}
 
-        <div className="flex shrink-0 items-center gap-2">
-          {busy && (
+        <div className="flex min-w-0 items-end gap-2">
+          <input
+            ref={fileInputRef}
+            type="file"
+            accept={ATTACHMENT_ACCEPT}
+            multiple
+            onChange={handleFilesSelected}
+            disabled={busy || loading}
+            className="sr-only"
+            tabIndex={-1}
+          />
+          <button
+            type="button"
+            onClick={() => fileInputRef.current?.click()}
+            disabled={busy || loading || files.length >= MAX_ATTACHMENTS}
+            aria-label="Attach files"
+            title="Attach files"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[#d0cfca] transition-colors hover:bg-[#3c3c38] hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            <Paperclip className="h-4 w-4" />
+          </button>
+
+          <textarea
+            ref={textareaRef}
+            value={text}
+            onChange={handleTextChange}
+            onKeyDown={handleKeyDown}
+            placeholder={waitingForInput ? 'Answer the agent to continue...' : 'Message your agent...'}
+            rows={1}
+            enterKeyHint="send"
+            disabled={busy || loading}
+            className="max-h-40 min-h-8 min-w-0 flex-1 resize-none overflow-y-auto bg-transparent text-[15px] leading-7 text-white outline-none placeholder:text-[#aaa9a3] disabled:opacity-50"
+          />
+
+          <div className="flex shrink-0 items-center gap-2">
+            {busy && (
+              <button
+                type="button"
+                onClick={handleStop}
+                disabled={stopping}
+                aria-label={stopping ? 'Stopping response' : 'Stop response'}
+                title={stopping ? 'Stopping' : 'Stop response'}
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-[#4a4a46] text-[#d0cfca] transition-colors hover:bg-[#3c3c38] hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                {stopping ? (
+                  <LoaderCircle className="h-4 w-4 animate-spin" />
+                ) : (
+                  <Square className="h-3.5 w-3.5" />
+                )}
+              </button>
+            )}
+
             <button
-              type="button"
-              onClick={handleStop}
-              disabled={stopping}
-              aria-label={stopping ? 'Stopping response' : 'Stop response'}
-              title={stopping ? 'Stopping' : 'Stop response'}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-[#4a4a46] text-[#d0cfca] transition-colors hover:bg-[#3c3c38] hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
+              type="submit"
+              disabled={(!text.trim() && files.length === 0) || busy || loading}
+              aria-label="Send message"
+              title="Send message"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-[#e8e7e2] text-[#252525] transition-opacity hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-30"
             >
-              {stopping ? (
+              {busy ? (
                 <LoaderCircle className="h-4 w-4 animate-spin" />
               ) : (
-                <Square className="h-3.5 w-3.5" />
+                <ArrowUp className="h-4 w-4" />
               )}
             </button>
-          )}
-
-          <button
-            type="submit"
-            disabled={!text.trim() || busy || loading}
-            aria-label="Send message"
-            title="Send message"
-            className="flex h-9 w-9 items-center justify-center rounded-full bg-[#e8e7e2] text-[#252525] transition-opacity hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-30"
-          >
-            {busy ? (
-              <LoaderCircle className="h-4 w-4 animate-spin" />
-            ) : (
-              <ArrowUp className="h-4 w-4" />
-            )}
-          </button>
+          </div>
         </div>
       </form>
 

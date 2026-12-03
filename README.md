@@ -12,6 +12,7 @@ Built with Python, Groq, FastAPI, and React, the agent can interact with files, 
 - **Notes Management** – Create and retrieve notes through natural-language instructions.
 - **Script Generation** – Generate and manage multiple script versions.
 - **File Management** – Create, read, search, and write files.
+- **Chat File Attachments** – Attach up to five UTF-8 text, Markdown, CSV, JSON, PDF, or DOCX files (5 MB each) for read-only analysis. The latest upload's extracted text is kept in local SQLite storage for follow-up questions and replaced by the next upload in that conversation.
 - **Task Scheduling** – Schedule instructions for future execution, with a background scheduler.
 - **Task History** – Track executions, results, and scheduled tasks through a React dashboard.
 - **Google Calendar MCP** – Manage calendars and events, find availability, and respond to invitations.
@@ -127,7 +128,7 @@ python -m venv venv
 Install Python dependencies:
 
 ```powershell
-pip install groq python-dotenv fastapi uvicorn requests beautifulsoup4 ddgs httpx2 mcp google-auth google-auth-oauthlib langgraph==1.2.25 langgraph-checkpoint-sqlite==3.1.3
+pip install groq python-dotenv fastapi uvicorn python-multipart pypdf python-docx requests beautifulsoup4 ddgs httpx2 mcp google-auth google-auth-oauthlib langgraph==1.2.25 langgraph-checkpoint-sqlite==3.1.3
 ```
 
 ### 3. Configure environment variables

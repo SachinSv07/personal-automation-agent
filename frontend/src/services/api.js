@@ -170,16 +170,18 @@ export async function getConversation(conversationId) {
 export async function streamConversationMessage(
   conversationId,
   message,
+  files,
   onEvent
 ) {
+  const body = new FormData()
+  body.append("message", message)
+  files.forEach((file) => body.append("files", file))
+
   const response = await fetch(
     `${API_BASE_URL}/conversations/${conversationId}/messages/stream`,
     {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ message }),
+      body,
     }
   );
 

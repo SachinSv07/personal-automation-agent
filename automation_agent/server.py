@@ -6,7 +6,7 @@ import os
 from queue import Queue, Empty
 from threading import Thread, Event, Lock
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
@@ -35,6 +35,11 @@ from .mcp_approvals import (
     validate_mcp_approval_content
 )
 from .graph_agent import get_graph_pending_approval, resume_graph_agent
+from .file_attachments import (
+    MAX_ATTACHMENT_COUNT,
+    MAX_FILE_BYTES,
+    extract_attachments,
+)
 
 
 app = FastAPI(title="Personal Automation Agent")
@@ -237,7 +242,8 @@ def format_activity(activity):
 
 def create_agent_stream(
     instruction,
-    conversation_id=None
+    conversation_id=None,
+    attachment_context=None,
 ):
 
     event_queue = Queue()
@@ -271,7 +277,8 @@ def create_agent_stream(
                 instruction,
                 on_progress=progress_callback,
                 conversation_id=conversation_id,
-                cancel_event=cancel_event
+                cancel_event=cancel_event,
+                attachment_context=attachment_context,
             )
 
             event_queue.put({
@@ -498,17 +505,57 @@ def get_conversation_details(conversation_id: int):
 @app.post("/api/conversations/{conversation_id}/messages/stream")
 async def send_conversation_message(
     conversation_id: int,
-    request: MessageRequest
+    request: Request
 ):
+    attachments = []
+    if request.headers.get("content-type", "").startswith("multipart/form-data"):
+        form = await request.form()
+        message = form.get("message", "")
+        uploaded_files = form.getlist("files")
+        if len(uploaded_files) > MAX_ATTACHMENT_COUNT:
+            raise HTTPException(
+                status_code=400,
+                detail=f"Attach no more than {MAX_ATTACHMENT_COUNT} files at once.",
+            )
+        for uploaded_file in uploaded_files:
+            if not hasattr(uploaded_file, "filename") or not hasattr(uploaded_file, "read"):
+                raise HTTPException(status_code=400, detail="Invalid attachment upload.")
+            try:
+                content = await uploaded_file.read(MAX_FILE_BYTES + 1)
+            finally:
+                await uploaded_file.close()
+            attachments.append((uploaded_file.filename, content))
+    else:
+        try:
+            request_data = MessageRequest.model_validate(await request.json())
+        except (TypeError, ValueError):
+            raise HTTPException(status_code=400, detail="Invalid message request.")
+        message = request_data.message
 
-    message = request.message.strip()
+    if not isinstance(message, str):
+        raise HTTPException(status_code=400, detail="Message must be text.")
 
-    if not message:
+    message = message.strip()
+
+    if not message and not attachments:
 
         raise HTTPException(
             status_code=400,
-            detail="Message cannot be empty."
+            detail="Message or at least one attachment is required."
         )
+
+    try:
+        extracted = extract_attachments(attachments)
+    except ValueError as error:
+        raise HTTPException(status_code=400, detail=str(error)) from error
+
+    attachment_names = [item["name"] for item in extracted["files"]]
+    stored_message = message
+    if attachment_names:
+        stored_message = "\n\n".join(part for part in (
+            message,
+            "Attached files: " + ", ".join(attachment_names),
+        ) if part)
 
     conversation = fetch_conversation(
         conversation_id
@@ -533,7 +580,7 @@ async def send_conversation_message(
 
     conversation_title = None
     if conversation[1] == "New conversation":
-        conversation_title = conversation_title_from_message(message)
+        conversation_title = conversation_title_from_message(stored_message)
 
     update_conversation(
         conversation_id,
@@ -542,8 +589,9 @@ async def send_conversation_message(
     )
 
     return create_agent_stream(
-        message,
-        conversation_id=conversation_id
+        stored_message,
+        conversation_id=conversation_id,
+        attachment_context=extracted["context"] or None,
     )
 
 

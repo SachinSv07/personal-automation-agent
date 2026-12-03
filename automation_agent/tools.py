@@ -450,6 +450,12 @@ TOOL_REGISTRY = {
                 "description": (
                     "Search Google Drive using its query language. Use "
                     "title contains 'name' to find a file or folder by name. "
+                    "For a specifically named file, include the most distinctive "
+                    "part of its title in this title clause. Results may include "
+                    "files shared by other people; never open a result whose title "
+                    "does not match the user's requested document. If no matching "
+                    "title is found, stop and ask instead of broadening the search "
+                    "to unrelated full-text or owner queries. "
                     "To search only inside a folder, first find the folder ID, "
                     "then include parentId = 'FOLDER_ID' in the query. Use "
                     "mimeType to filter by file type. Search results contain "
